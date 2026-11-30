@@ -1894,7 +1894,7 @@
     <tags>low_vat_rate</tags>
     <price>32.69</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <quantity>0</quantity>
     <handle>b-complex-plus-60-capsules</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/PUR_0003-BComplex-Plus-60s.jpg?v=1764586497</image>
@@ -4830,7 +4830,7 @@
     <tags>low_vat_rate</tags>
     <price>56.67</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <quantity>0</quantity>
     <handle>flora-symmetry-60-capsules</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/Flora-Symmetry-front_b795f30e-8cba-43e8-ac02-294d48a29b94.png?v=1764585675</image>
@@ -8473,7 +8473,7 @@
     <tags>low_vat_rate</tags>
     <price>44.68</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <quantity>0</quantity>
     <handle>dha-830mg-strawberry-flavour-90-softgels</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/NORD_07-DHA-90s_d05f845e-12b5-4e8e-941a-ab2861527ae8.jpg?v=1764585715</image>
@@ -10496,7 +10496,7 @@
     <tags>low_vat_rate</tags>
     <price>56.67</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>mucosa-formula-60-capsules</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/Mucosa-Smart-Formula-UK-Biogena-60Kps-125cc-2012_low_ef631c2c-8846-42e4-81c0-2419d27dc38d.jpg?v=1764585737</image>
@@ -18407,7 +18407,7 @@
     <tags>low_vat_rate</tags>
     <price>43.59</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>organic-apple-peel-powder-layer-origin</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/61my2Y9I5kL.webp?v=1781606125</image>
@@ -22070,7 +22070,7 @@
     <tags>all_products_tag, low_vat_rate</tags>
     <price>79.45</price>
     <compare_at_price>88.28</compare_at_price>
-    <available>true</available>
+    <available>false</available>
     <quantity>0</quantity>
     <handle>nuaepa-1200-90-caps</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/nuaepa-1200-30caps.webp?v=1772752871</image>
