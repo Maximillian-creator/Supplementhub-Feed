@@ -508,7 +508,7 @@
     <product_type/>
     <sku>SH_144</sku>
     <barcode>810007521398</barcode>
-    <price>47.03</price>
+    <price>42.61</price>
     <compare_at_price>50.13</compare_at_price>
     <available>false</available>
     <quantity/>
@@ -906,8 +906,8 @@
     <product_type>Health &amp; Wellness &gt; Condition &gt; Gut Health</product_type>
     <sku>KBS_01</sku>
     <barcode>8437024519355</barcode>
-    <price>51.22</price>
-    <compare_at_price/>
+    <price>48.49</price>
+    <compare_at_price>51.22</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;p&gt;Atrantil is a food supplement made of high-quality ingredients: quebracho extract, horse chestnut and peppermint leaf, combined in a blend designed for everyday use with meals.&lt;/p&gt;&lt;p&gt;Quebracho is a South American tree, and horse chestnut and peppermint are well-known botanicals with a long history in European herbal tradition. Peppermint can contribute to normal digestion&lt;sup&gt;1&lt;/sup&gt;. Atrantil is gluten-free, non-GMO and vegan. KBS Research is an American brand based in Dallas, Texas, that develops nutraceuticals.&lt;/p&gt;&lt;p&gt;&lt;small&gt;&lt;sup&gt;1&lt;/sup&gt;Health claim pending European authorisation (ID 2092)&lt;/small&gt;&lt;/p&gt;</description>
@@ -1056,40 +1056,6 @@
       </image>
     </images>
     <image_links>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/LTYG_17-Unsweetened-Choc_1_47773fcf-095f-4da9-8d3d-bee37a813291.png?v=1764585982,https://cdn.shopify.com/s/files/1/0589/9078/8776/files/LTYG_17-Unsweetened-Choc-ING_8c955cbb-6863-4eb1-b364-b08065ad9403.png?v=1764585982</image_links>
-  </product>
-  <product>
-    <handle>restorflora-50-capsules</handle>
-    <title>RestorFlora - 50 Capsules | Microbiome Labs</title>
-    <vendor>Microbiome Labs</vendor>
-    <product_type/>
-    <sku>MBL_05</sku>
-    <barcode/>
-    <price>59.94</price>
-    <compare_at_price/>
-    <available>false</available>
-    <quantity/>
-    <description>&lt;p&gt;RestorFlora™ is a probiotic that combines three well-studied and widely used probiotic strains – Saccharomyces boulardii, Bacillus subtilis, and Bacillus clausii.&lt;br data-mce-fragment=&quot;1&quot;&gt;This combination of clinically studied friendly probiotic yeast and probiotic bacteria offers comprehensive digestive flora support with an advanced, dual-action approach. RestorFlora™ has the ability to effectively colonize in the digestive tract.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;More information about this product&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Unfortunately, due to legislation concerning supplements, we are not allowed to provide (complete) information about this product. For more information we refer you to a library of medicine&lt;/p&gt;&lt;p&gt;&lt;em&gt;You may receive the old packaging - see images&lt;/em&gt;&lt;/p&gt;</description>
-    <tags>low_vat_rate</tags>
-    <option1>Default Title</option1>
-    <option2/>
-    <option1_name>Title</option1_name>
-    <option2_name/>
-    <variant_title>Default Title</variant_title>
-    <weight>64.0</weight>
-    <weight_unit>GRAMS</weight_unit>
-    <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/MBL-RestorFlora-UK-Bottle-FRONT_20_281_29_20_281_29.jpg?v=1774909084</image>
-    <images>
-      <image>
-        <src>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/MBL-RestorFlora-UK-Bottle-FRONT_20_281_29_20_281_29.jpg?v=1774909084</src>
-      </image>
-      <image>
-        <src>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/MBL-RestorFlora-UK-Bottle-RIGHT_20_281_29_20_281_29.jpg?v=1774909084</src>
-      </image>
-      <image>
-        <src>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/MBL-RestorFlora-UK-Bottle-LEFT_20_281_29_20_281_29.jpg?v=1774909084</src>
-      </image>
-    </images>
-    <image_links>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/MBL-RestorFlora-UK-Bottle-FRONT_20_281_29_20_281_29.jpg?v=1774909084,https://cdn.shopify.com/s/files/1/0589/9078/8776/files/MBL-RestorFlora-UK-Bottle-RIGHT_20_281_29_20_281_29.jpg?v=1774909084,https://cdn.shopify.com/s/files/1/0589/9078/8776/files/MBL-RestorFlora-UK-Bottle-LEFT_20_281_29_20_281_29.jpg?v=1774909084</image_links>
   </product>
   <product>
     <handle>lauricidin-monolaurin-227g</handle>
@@ -1498,8 +1464,8 @@
     <product_type/>
     <sku>NUR_01</sku>
     <barcode>628747600781</barcode>
-    <price>58.85</price>
-    <compare_at_price/>
+    <price>50.02</price>
+    <compare_at_price>58.85</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;p&gt;Candisan helps tackle yeast and candida infections. It also helps build the body’s defences to Candisan is a synergetic formula consisting of caprylic acid in various forms, highly concentrated plant extracts (odourless garlic, grapefruit seed, oregano extract, suma root, echinacea, pau d'arco, walnut) and selenium.&lt;/p&gt;</description>
@@ -1526,8 +1492,8 @@
     <product_type/>
     <sku>NUR_02</sku>
     <barcode>628747620130</barcode>
-    <price>43.21</price>
-    <compare_at_price/>
+    <price>36.72</price>
+    <compare_at_price>43.21</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;p data-mce-fragment=&quot;1&quot;&gt;Digestive Enzymes with Betaine Hydrochloride and contains bile extract.&lt;/p&gt;&lt;p data-mce-fragment=&quot;1&quot;&gt;&lt;br&gt;&lt;/p&gt;&lt;p data-mce-fragment=&quot;1&quot;&gt;More information about this product&lt;/p&gt;&lt;p data-mce-fragment=&quot;1&quot;&gt;&lt;br&gt;&lt;/p&gt;&lt;p data-mce-fragment=&quot;1&quot;&gt;Unfortunately, due to legislation concerning supplements, we are not allowed to provide (complete) information about this product. For more information we refer you to a library of medicine.&lt;/p&gt;&lt;p data-mce-fragment=&quot;1&quot;&gt;&lt;br&gt;&lt;/p&gt;</description>
@@ -1554,8 +1520,8 @@
     <product_type/>
     <sku>NUR_07</sku>
     <barcode>628747602327</barcode>
-    <price>65.39</price>
-    <compare_at_price/>
+    <price>55.58</price>
+    <compare_at_price>65.39</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;p data-mce-fragment=&quot;1&quot;&gt;&lt;span style=&quot;font-family: Arial; font-size: 13px; white-space-collapse: preserve;&quot;&gt;Menopeace is a food supplement consisting of a combination of 6 standardised, high-quality plant extracts such as Red Clover, Black Cohosh and Caste Tree Berry.&lt;/span&gt;&lt;br&gt;&lt;/p&gt;</description>
@@ -1582,8 +1548,8 @@
     <product_type/>
     <sku>NUR_08</sku>
     <barcode>628747611886</barcode>
-    <price>57.75</price>
-    <compare_at_price/>
+    <price>49.08</price>
+    <compare_at_price>57.75</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;p&gt;Parasit consists of a combination of 10 selected plants, of which most notable are walnut, Artemisia, garlic, clove or grapefruit seed extract, to help fight intestinal parasites. &lt;br data-mce-fragment=&quot;1&quot;&gt;&lt;br data-mce-fragment=&quot;1&quot;&gt;• Contains grapefruit seed extract, as a potent antibacterial &lt;br data-mce-fragment=&quot;1&quot;&gt;• Contains garlic extract to help fight unwanted pathogens&lt;br data-mce-fragment=&quot;1&quot;&gt;• Contains wormwood, a potent antiparasitic&lt;br data-mce-fragment=&quot;1&quot;&gt;• Contains ginger to help lower inflammation&lt;br data-mce-fragment=&quot;1&quot;&gt;• It can be effective on a broad range of intestinal parasites&lt;br data-mce-fragment=&quot;1&quot;&gt;• 100% natural formulation&lt;/p&gt;&lt;p&gt;Parasit can be used as part of an antiparasitic protocol to help support the body in the elimination of intestinal parasites. The herbal ingredients in this formulation have powerful anti-parasitic properties and help support healthy gut bacteria to ensure the body can outnumber parasitic bacteria and fungi.&lt;/p&gt;&lt;p&gt;Suggested use is 2 capsules 3 times daily before meals.&lt;/p&gt;</description>
@@ -1610,8 +1576,8 @@
     <product_type/>
     <sku>NUR_10</sku>
     <barcode>628747620161</barcode>
-    <price>53.40</price>
-    <compare_at_price/>
+    <price>45.39</price>
+    <compare_at_price>53.40</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;p data-mce-fragment=&quot;1&quot;&gt;Pro Boulardii Plus is a powerful and advanced probiotic providing a combination of 11 selected bacterial strains including S. Boulardii, Inulin and A.O.S., providing a minimum of 21 billion of viable bacteria per enteric coated capsule to ensure an excellent protection from acid stomach secretion. &lt;/p&gt;&lt;p data-mce-fragment=&quot;1&quot;&gt;&lt;br&gt;&lt;/p&gt;&lt;p data-mce-fragment=&quot;1&quot;&gt;Suggested use is 1-2 capsules daily.&lt;/p&gt;</description>
@@ -1638,8 +1604,8 @@
     <product_type/>
     <sku>NUR_11</sku>
     <barcode>628747619332</barcode>
-    <price>71.93</price>
-    <compare_at_price/>
+    <price>61.14</price>
+    <compare_at_price>71.93</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;p&gt;Resilience Mushroom Blend is an exclusive combination of 6 highly concentrated (8:1 extract) medicinal fungi to offer many health benefits.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;letter-spacing: 0px;&quot;&gt;The mushrooms included in this formulation come from controlled and sustainable cultivation, since they are grown in greenhouses in controlled climatic conditions, free of heavy metals, herbicides and pesticides in order to guarantee the strength and purity of the extract. Each plant capsule contains 400mg of a combination of medicinal fungi - Reishi, Maitake, Shiitake, Chaga, Lion's mane, and Cordyceps. Suitable for vegetarians, vegans, and people with celiac disease.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;letter-spacing: 0px;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;More information about this product&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Unfortunately, due to legislation concerning supplements, we are not allowed to provide (complete) information about this product. For more information we refer you to a library of medicine&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;letter-spacing: 0px;&quot;&gt;&lt;/span&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;</description>
@@ -1666,8 +1632,8 @@
     <product_type/>
     <sku>NUR_12</sku>
     <barcode>628747617895</barcode>
-    <price>49.90</price>
-    <compare_at_price/>
+    <price>42.41</price>
+    <compare_at_price>49.90</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;p&gt;&lt;span style=&quot;font-family: Arial; font-size: 13px; white-space-collapse: preserve;&quot;&gt;Seabuckthorn Oil softgels contains sea buckthorn oil and goji seed oil. The oils in this formulation are organically cultivated and obtained by supercritical extraction technology with CO2 which gives as a result a high-quality oil, 100% natural, free of solvents and exempt from oxidation. Sea Buckthorn oil contains 18 of the 22 amino acids which form the building blocks of protein; it is also rich in many naturally ocurring vitamins.Suggested use is 1 softgel daily.&lt;/span&gt;&lt;br&gt;&lt;/p&gt;</description>
@@ -1694,8 +1660,8 @@
     <product_type/>
     <sku>NUR_14</sku>
     <barcode>628747602976</barcode>
-    <price>76.06</price>
-    <compare_at_price/>
+    <price>64.65</price>
+    <compare_at_price>76.06</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;p&gt;Strong Bones is a food supplement that contains an array of vitamins, minerals, plant extracts and amino acids along with co factors to offer complete support of the skeletal system.&lt;/p&gt;&lt;p&gt;• Contributes to the normal functioning of bones&lt;/p&gt;&lt;p&gt;• Contributes to the normal functioning of cartilage&lt;/p&gt;&lt;p&gt;• Contributes to the natural formation of collagen&lt;/p&gt;&lt;p&gt;• Contains calcium and magnesium to help maintain strong bones and teeth&lt;/p&gt;&lt;p&gt;• Contains vitamin D and K necessary for directing calcium into bones&lt;/p&gt;&lt;p&gt;• Contains vitamin C for collagen synthesis&lt;/p&gt;&lt;p&gt;This formula includes an array of bone supportive ingredients including microcrystalline hydroxyapatite, a specific compound that can have a direct effect on bone growth. It encourages bone to be rebuilt at cellular level. Lycopene boosts activity of bone building cells and reduces the activity of bone degrading cells. Vitamins D3 and K2 ensure that calcium is properly absorbed in the bone matrix.&lt;/p&gt;</description>
@@ -1722,8 +1688,8 @@
     <product_type/>
     <sku>NUR_16</sku>
     <barcode>628747600774</barcode>
-    <price>45.77</price>
-    <compare_at_price/>
+    <price>38.90</price>
+    <compare_at_price>45.77</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;p data-mce-fragment=&quot;1&quot;&gt;Ultra Purifiant Cleanse, is a meticulously crafted blend and contains high quality plant extracts. It delivers generous quantities of Psyllium husks, grapefruit seed, plantain, red clover, clove, black walnut, bentonite, golden seal, garlic, and a myriad of other remarkable ingredients, each carefully selected, drawing upon centuries of traditional use.&lt;/p&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;p data-mce-fragment=&quot;1&quot;&gt;Suggested use is 3-5 capsules daily morning and evening for 21 days.&lt;/p&gt;</description>
@@ -1750,8 +1716,8 @@
     <product_type/>
     <sku>NUR_19</sku>
     <barcode>628747615846</barcode>
-    <price>28.33</price>
-    <compare_at_price/>
+    <price>24.08</price>
+    <compare_at_price>28.33</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;p data-mce-fragment=&quot;1&quot; style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;IMMX Immune is an immune support formula that contains a synergistic blend of high quality plant extracts.&lt;br data-mce-fragment=&quot;1&quot;&gt;&lt;br data-mce-fragment=&quot;1&quot;&gt;• Echinacea supports &lt;span style=&quot;letter-spacing: 0px;&quot;&gt;the body´s defence &amp;amp; &lt;/span&gt;&lt;span style=&quot;letter-spacing: 0px;&quot;&gt;contributes to&lt;/span&gt;&lt;span style=&quot;letter-spacing: 0px;&quot;&gt; the immune system***&lt;/span&gt;&lt;/p&gt;&lt;p data-mce-fragment=&quot;1&quot; style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;• Echinacea contributes to the oral well-being; is a valid and efficient help during the cool season, a relief for the throat and helps the upper respiratory tract..**&lt;br data-mce-fragment=&quot;1&quot;&gt;• Astragalus contributes to the  adaptogenic activity. Traditionally wellknown for its tonic and stimulating activities. Contributes to recover  physical  and mental well-being and elps the physical and mental resistance.*&lt;br data-mce-fragment=&quot;1&quot;&gt;&lt;br&gt;&lt;/p&gt;&lt;p data-mce-fragment=&quot;1&quot; style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;*Health claim&lt;span style=&quot;letter-spacing: 0px;&quot;&gt; &lt;/span&gt;&lt;span style=&quot;letter-spacing: 0px;&quot;&gt;ID 3255&lt;/span&gt;&lt;span style=&quot;letter-spacing: 0px;&quot;&gt; pending European approval.&lt;/span&gt;&lt;/p&gt;&lt;p data-mce-fragment=&quot;1&quot; style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;**Health claim&lt;span style=&quot;letter-spacing: 0px;&quot;&gt; &lt;/span&gt;&lt;span style=&quot;letter-spacing: 0px;&quot;&gt;ID 3751&lt;/span&gt;&lt;span style=&quot;letter-spacing: 0px;&quot;&gt; pending European approval.&lt;/span&gt;&lt;/p&gt;&lt;p data-mce-fragment=&quot;1&quot; style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;***Health claim&lt;span style=&quot;letter-spacing: 0px;&quot;&gt; &lt;/span&gt;&lt;span style=&quot;letter-spacing: 0px;&quot;&gt;ID 4257&lt;/span&gt;&lt;span style=&quot;letter-spacing: 0px;&quot;&gt; pending European approval.&lt;/span&gt;&lt;/p&gt;&lt;p data-mce-fragment=&quot;1&quot; style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;br&gt;&lt;/p&gt;&lt;b&gt;*Disclaimer:&lt;/b&gt; Our supplements are trusted and selected by practitioners. Legislation limits the information we can share. For complete details, please refer to a medical library.</description>
@@ -1778,8 +1744,8 @@
     <product_type/>
     <sku>NUR_22</sku>
     <barcode>628747618687</barcode>
-    <price>42.27</price>
-    <compare_at_price/>
+    <price>35.93</price>
+    <compare_at_price>42.27</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;p data-mce-fragment=&quot;1&quot;&gt;Lion's Mane is a supplement consisting of a pure and potent (8:1) extract of the medicinal mushroom Hericium erinaceus. The extraction method has been validated and ensures 40% polysaccharides. The mushrooms used in this formula are validated and guarantee a 40% extract. They come from controlled and sustainable cultivation in greenhouses, free from heavy metals, herbicides, and pesticides to ensure the strength and purity of the extract. Each plant capsule contains 500 mg of Lion's Mane in extract form, suitable for vegetarians, vegans, and individuals with celiac disease. More information about this product: Due to regulations regarding supplements, we are unfortunately not allowed to provide (complete) information about this product. For more information, we refer you to a knowledge center.&lt;br&gt;&lt;/p&gt;</description>
@@ -1806,8 +1772,8 @@
     <product_type/>
     <sku>NUR_27</sku>
     <barcode>628747616416</barcode>
-    <price>17.64</price>
-    <compare_at_price/>
+    <price>14.99</price>
+    <compare_at_price>17.64</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>Grapefruit Seed Extract is a highly concentrated extract with active ingredients extracted from the seeds of the grapefruit. It can be added to water and gargled or can be diluted in water and taken internally. It can also be conveniently applied to the skin, as well on areas affected by bites or breakouts.</description>
@@ -1834,8 +1800,8 @@
     <product_type/>
     <sku>NUR_32</sku>
     <barcode>628747618212</barcode>
-    <price>50.13</price>
-    <compare_at_price/>
+    <price>42.61</price>
+    <compare_at_price>50.13</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;p&gt;Children's Pro is an advanced and highly concentrated formula of 12 selected bacterial strains, F.O.S. (chicory) and A.O.S. (larch-tree). It contains a minimum of 10 billion viable bacteria for early colonisation per use. An easy administration powdered formula to add to foods without modifying the flavour or texture.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Suggested use is 2 rounded scoops daily.&lt;/p&gt;</description>
@@ -2814,7 +2780,7 @@
     <barcode>766298018393</barcode>
     <price>32.69</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <quantity/>
     <description>&lt;p data-sanitized-data-mce-fragment=&quot;1&quot; style='margin-bottom: 1rem; color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1f2124&quot; face=&quot;-apple-system, BlinkMacSystemFont, San Francisco, Segoe UI, Roboto, Helvetica Neue, sans-serif&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;B Complex Plus by Pure Encapsulations is a comprehensive blend of B vitamins. The B vitamins provided are in their active form.&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;ul&gt;
 &lt;li style='margin-bottom: 1rem; color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1f2124&quot; face=&quot;-apple-system, BlinkMacSystemFont, San Francisco, Segoe UI, Roboto, Helvetica Neue, sans-serif&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Biotin, Vitamin B12, B6 &amp;amp; Riboflavin contribute to normal energy-yielding metabolism&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;
@@ -3701,8 +3667,8 @@
     <product_type/>
     <sku>QSL_006</sku>
     <barcode>653341620408</barcode>
-    <price>139.51</price>
-    <compare_at_price/>
+    <price>118.58</price>
+    <compare_at_price>139.51</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;p&gt;IMD (Intestinal Metals Detox) by Quicksilver Scientific is a convient powder providing high quality Silica Extract.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;More information about this product&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Unfortunately, due to legislation concerning supplements, we are not allowed to provide (complete) information about this product. For more information we refer you to a library of medicine.&lt;/p&gt;</description>
@@ -3729,8 +3695,8 @@
     <product_type/>
     <sku>QSL_014</sku>
     <barcode>653341621009</barcode>
-    <price>57.76</price>
-    <compare_at_price/>
+    <price>49.09</price>
+    <compare_at_price>57.76</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;p&gt;Nanoemulsified D3K2 by Quicksilver Scientific provides a highly absorbable, liposomal form of vitamins D and K. In their most active forms as D3 and K2, they work together in the body to support the health and strength of our bones. Vitamin D is especially important for a healthy immune system, however deficiency is common especially in those with darker skin, limited sun exposure or general poor health.&lt;/p&gt;&lt;p&gt;- Provides 2500 IU of vitamin D, in its active form as D3&lt;/p&gt;&lt;p&gt;- Vitamin D supports a healthy immune system&lt;/p&gt;&lt;p&gt;- Vitamin K contributes to normal blood clotting&lt;/p&gt;&lt;p&gt;- Vitamin K &amp;amp; D contribute to the maintenance of normal bones&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;letter-spacing: 0px;&quot;&gt;- &lt;/span&gt;Vitamin D contributes to normal blood calcium levels&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;letter-spacing: 0px;&quot;&gt;- &lt;/span&gt;Vitamin D contributes to normal absorption/utilisation of calcium and phosphorus&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;letter-spacing: 0px;&quot;&gt;- &lt;/span&gt;Vitamin D has a role in the process of cell division&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;letter-spacing: 0px;&quot;&gt;- &lt;/span&gt;Vitamin D contributes to the maintenance of normal muscle function&lt;br&gt;&lt;/p&gt;&lt;p&gt;Vitamins D and K can be beneficial when taken together, as they work together in the body to support bone health. Nanoemulsified D3K2 provides these vitamins in their most beneficial forms as K2 and D3. Ensuring optimal vitamin D levels is important for health. It is a key vitamin for immune health and can help to lower inflammation levels. It is also needed for many other function in the body, and is beneficial for brain health and mental health. The best source of vitamin D comes from sunlight exposure during the warmer months only. It is found in small amounts in very few foods. As a result, deficiency can be common, therefore a supplement can be beneficial for many.&lt;/p&gt;</description>
@@ -3760,8 +3726,8 @@
     <product_type/>
     <sku>QSL_053</sku>
     <barcode>644216047505</barcode>
-    <price>78.47</price>
-    <compare_at_price/>
+    <price>66.70</price>
+    <compare_at_price>78.47</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;p&gt;Immune Charge+ by Quicksilver Scientific comes in 12 portable shots, providing key vitamins and elderberry. &lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;- Contains vitamins A, C, D, E and K, in highly absorbable liposomal forms&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;- Provides elderberry, without the sugar&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Immune Charge+ is a great year round supplement.&lt;/p&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;</description>
@@ -4000,7 +3966,7 @@
     <product_type/>
     <sku>SH_004</sku>
     <barcode>810007520087</barcode>
-    <price>28.94</price>
+    <price>25.76</price>
     <compare_at_price>30.30</compare_at_price>
     <available>false</available>
     <quantity/>
@@ -4040,7 +4006,7 @@
     <product_type/>
     <sku>SH_005</sku>
     <barcode>810007520070</barcode>
-    <price>26.96</price>
+    <price>24.55</price>
     <compare_at_price>28.87</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -4087,8 +4053,8 @@
     <product_type/>
     <sku>SH_006</sku>
     <barcode>810007520049</barcode>
-    <price>39.77</price>
-    <compare_at_price/>
+    <price>33.81</price>
+    <compare_at_price>39.77</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;p&gt;&lt;strong&gt;*Available at a discounted price due to its short expiry date.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Active B12 5000 by Seeking Health is a potent dose of vitamin B12 in methylcobalamin and adenosylcobalamin forms. It comes in a tasty lozenge which is highly absorbable and provides fast-acting support. &lt;/b&gt;&lt;strong style='letter-spacing: 0px; color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;Each serving contains a 5,000 mcg mixture of methylcobalamin and adenosylcobalamin&lt;/strong&gt;&lt;span style='letter-spacing: 0px; color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;. &lt;/span&gt;&lt;span style=&quot;letter-spacing: 0px;&quot;&gt;B12 is an important nutrient.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;ul&gt;
@@ -4134,7 +4100,7 @@
     <product_type/>
     <sku>SH_007</sku>
     <barcode>810007520063</barcode>
-    <price>29.72</price>
+    <price>26.47</price>
     <compare_at_price>31.13</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -4186,8 +4152,8 @@
     <product_type/>
     <sku>SH_009</sku>
     <barcode>810007520650</barcode>
-    <price>27.08</price>
-    <compare_at_price/>
+    <price>23.01</price>
+    <compare_at_price>27.08</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;p&gt;Magnesium Malate Chewable provides a well-absorbed form of magnesium.&lt;/p&gt;&lt;ul&gt;
@@ -4235,7 +4201,7 @@
     <product_type/>
     <sku>SH_010</sku>
     <barcode>810007520100</barcode>
-    <price>23.97</price>
+    <price>20.37</price>
     <compare_at_price>29.42</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -4282,9 +4248,9 @@
     <product_type/>
     <sku>SH_011</sku>
     <barcode>810007520094</barcode>
-    <price>20.15</price>
+    <price>17.13</price>
     <compare_at_price>25.60</compare_at_price>
-    <available>true</available>
+    <available>false</available>
     <quantity/>
     <description>&lt;div&gt;Adrenal Cortex by Seeking Health provides 50 mg of bovine adrenal cortex per capsule. The adrenal cortex tissue in this formula is freeze-dried to preserve biological activity and freshness. It is sourced from high-quality, free-range, synthetic hormone-free Argentinian cows.&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;b&gt;*Disclaimer: &lt;/b&gt;Our supplements are trusted and selected by practitioners. Legislation limits the information we can share. For complete details, please refer to a medical library.</description>
     <tags>low_vat_rate</tags>
@@ -4322,7 +4288,7 @@
     <product_type/>
     <sku>SH_014</sku>
     <barcode>810007520148</barcode>
-    <price>31.16</price>
+    <price>28.71</price>
     <compare_at_price>33.78</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -4366,7 +4332,7 @@
     <product_type/>
     <sku>SH_015</sku>
     <barcode>810007520162</barcode>
-    <price>33.78</price>
+    <price>30.24</price>
     <compare_at_price>35.58</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -4406,7 +4372,7 @@
     <product_type/>
     <sku>SH_016</sku>
     <barcode>810007520193</barcode>
-    <price>35.49</price>
+    <price>32.42</price>
     <compare_at_price>38.14</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -4467,7 +4433,7 @@
     <product_type/>
     <sku>SH_024</sku>
     <barcode>810007520278</barcode>
-    <price>48.05</price>
+    <price>40.84</price>
     <compare_at_price>59.94</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -4507,7 +4473,7 @@
     <product_type/>
     <sku>SH_027</sku>
     <barcode>810007520360</barcode>
-    <price>25.94</price>
+    <price>22.23</price>
     <compare_at_price>26.15</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -4559,7 +4525,7 @@
     <product_type/>
     <sku>SH_029</sku>
     <barcode>810007520469</barcode>
-    <price>55.63</price>
+    <price>55.58</price>
     <compare_at_price>65.39</compare_at_price>
     <available>false</available>
     <quantity/>
@@ -4599,9 +4565,9 @@
     <product_type/>
     <sku>SH_032</sku>
     <barcode>810007520490</barcode>
-    <price>24.35</price>
+    <price>22.23</price>
     <compare_at_price>26.15</compare_at_price>
-    <available>true</available>
+    <available>false</available>
     <quantity/>
     <description>&lt;p&gt;Hydrox-Adeno B12 contains bioavailable methyl-free vitamin B12 to support energy and detoxification.&lt;/p&gt;&lt;ul&gt;
 &lt;li&gt;Helps to improve energy levels&lt;/li&gt;
@@ -4646,7 +4612,7 @@
     <product_type/>
     <sku>SH_033</sku>
     <barcode>810007520506</barcode>
-    <price>27.24</price>
+    <price>25.00</price>
     <compare_at_price>29.42</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -4693,7 +4659,7 @@
     <product_type/>
     <sku>SH_034</sku>
     <barcode>810007520438</barcode>
-    <price>30.09</price>
+    <price>26.86</price>
     <compare_at_price>31.60</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -4740,7 +4706,7 @@
     <product_type/>
     <sku>SH_037</sku>
     <barcode>810007520575</barcode>
-    <price>20.75</price>
+    <price>17.64</price>
     <compare_at_price>26.15</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -4787,7 +4753,7 @@
     <product_type/>
     <sku>SH_042</sku>
     <barcode>810007520629</barcode>
-    <price>26.15</price>
+    <price>25.93</price>
     <compare_at_price>30.51</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -4827,7 +4793,7 @@
     <product_type/>
     <sku>SH_043</sku>
     <barcode>810007529998</barcode>
-    <price>39.49</price>
+    <price>36.12</price>
     <compare_at_price>42.50</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -4867,7 +4833,7 @@
     <product_type/>
     <sku>SH_044</sku>
     <barcode>810007520667</barcode>
-    <price>29.51</price>
+    <price>25.93</price>
     <compare_at_price>30.51</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -4919,7 +4885,7 @@
     <product_type/>
     <sku>SH_047</sku>
     <barcode>810007520711</barcode>
-    <price>21.79</price>
+    <price>19.93</price>
     <compare_at_price>23.45</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -4959,8 +4925,8 @@
     <product_type/>
     <sku>SH_048</sku>
     <barcode>810007520728</barcode>
-    <price>29.42</price>
-    <compare_at_price/>
+    <price>25.00</price>
+    <compare_at_price>29.42</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;p&gt;N-Acetyl-L-Cysteine (NAC) is an a sulphur containing amino acid that facilitates glutathione production.&lt;/p&gt;&lt;p&gt;N-Acetyl-L-cysteine (NAC) forms part of our body’s major antioxidant, glutathione, together with glycine and glutamic acid. &lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;b&gt;*Disclaimer: &lt;/b&gt;Our supplements are trusted and selected by practitioners. Legislation limits the information we can share. For complete details, please refer to a medical library.</description>
@@ -4999,7 +4965,7 @@
     <product_type/>
     <sku>SH_049</sku>
     <barcode>810007521909</barcode>
-    <price>14.46</price>
+    <price>12.30</price>
     <compare_at_price>30.01</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -5039,7 +5005,7 @@
     <product_type/>
     <sku>SH_052</sku>
     <barcode>810007520759</barcode>
-    <price>25.06</price>
+    <price>21.77</price>
     <compare_at_price>25.60</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -5085,7 +5051,7 @@
     <product_type/>
     <sku>SH_064</sku>
     <barcode>810007520308</barcode>
-    <price>43.59</price>
+    <price>38.56</price>
     <compare_at_price>45.37</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -5141,8 +5107,8 @@
     <product_type/>
     <sku>SH_065</sku>
     <barcode>810007520292</barcode>
-    <price>46.31</price>
-    <compare_at_price/>
+    <price>39.37</price>
+    <compare_at_price>46.31</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;p&gt;Optimal Electrolyte Sticks are a natural electrolyte supplement that supports optimal hydration. Easy single-dose sticks. Berry flavour.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Supports all-day hydration and fluid balance&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Single dose for convenient use, easily dissolves in water. Unlike many other electrolytes available, Optimal Electrolyte contains no artificial sweeteners and is flavoured naturally with monk fruit. They offer a more effective way to support hydration than consuming water alone.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;ul style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;
@@ -5197,7 +5163,7 @@
     <product_type/>
     <sku>SH_066</sku>
     <barcode>810007520322</barcode>
-    <price>44.72</price>
+    <price>39.81</price>
     <compare_at_price>46.83</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -5253,8 +5219,8 @@
     <product_type/>
     <sku>SH_067</sku>
     <barcode>810007520315</barcode>
-    <price>46.31</price>
-    <compare_at_price/>
+    <price>39.37</price>
+    <compare_at_price>46.31</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;p&gt;Optimal Electrolyte Sticks is a natural electrolyte supplement that supports optimal hydration. Easy single-dose. Refreshing Orange flavour.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Supports optimal hydration and fluid balance&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Optimal Electrolyte Orange Flavour single dose sticks is formulated to promote all-day hydration. The single dose sticks are convenient and easy to use.The powder has a delicious orange flavour that is free from fillers, artificial sweeteners or preservatives.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;ul style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;
@@ -5309,7 +5275,7 @@
     <product_type/>
     <sku>SH_072</sku>
     <barcode>810007520544</barcode>
-    <price>21.60</price>
+    <price>18.37</price>
     <compare_at_price>26.15</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -5349,7 +5315,7 @@
     <product_type/>
     <sku>SH_084</sku>
     <barcode>810007521305</barcode>
-    <price>43.31</price>
+    <price>38.54</price>
     <compare_at_price>45.34</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -5389,7 +5355,7 @@
     <product_type/>
     <sku>SH_090</sku>
     <barcode>810007520933</barcode>
-    <price>42.11</price>
+    <price>35.80</price>
     <compare_at_price>51.22</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -5437,7 +5403,7 @@
     <product_type/>
     <sku>SH_091</sku>
     <barcode>810007520926</barcode>
-    <price>39.90</price>
+    <price>33.92</price>
     <compare_at_price>50.13</compare_at_price>
     <available>false</available>
     <quantity/>
@@ -5477,8 +5443,8 @@
     <product_type/>
     <sku>SH_097</sku>
     <barcode>810007520834</barcode>
-    <price>67.02</price>
-    <compare_at_price/>
+    <price>56.97</price>
+    <compare_at_price>67.02</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;p&gt;Prenatal Essentials Chewable provides foundational nutrients for preconception, pregnancy and breastfeeding in a delicious, easy-to-chew tablet. It combines bioavailable forms of folate and vitamin B12 with chelated minerals and added antioxidant vitamins, making it a convenient option for women who find capsules difficult to swallow or prefer an on-the-go format.&lt;/p&gt;&lt;p&gt;Folate contributes to maternal tissue growth during pregnancy and, together with vitamins B6 and B12, to normal homocysteine metabolism. Zinc contributes to normal fertility and reproduction and to normal cognitive function, as does iodine. Vitamin D contributes to the normal function of the immune system and to the maintenance of normal bones. Vitamin A contributes to the maintenance of normal vision, and vitamins C and E and zinc contribute to the protection of cells from oxidative stress. Vitamins B6, B12, riboflavin and folate also contribute to the reduction of tiredness and fatigue.&lt;/p&gt;</description>
@@ -5517,7 +5483,7 @@
     <product_type/>
     <sku>SH_105</sku>
     <barcode>810007521299</barcode>
-    <price>45.53</price>
+    <price>41.68</price>
     <compare_at_price>49.04</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -5594,8 +5560,8 @@
     <product_type/>
     <sku>SH_106</sku>
     <barcode>810007521336</barcode>
-    <price>32.48</price>
-    <compare_at_price/>
+    <price>27.61</price>
+    <compare_at_price>32.48</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;p&gt;Vitamin D Drops is a potent, daily single droplet vitamin D sup&lt;span style=&quot;font-size: 12px;&quot;&gt;plement. &lt;/span&gt;&lt;span style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif; letter-spacing: 0px; font-size: 12px;'&gt;This formula is perfect for individuals with low sun exposure, a diet that doesn’t include seafood, those who cannot swallow capsules, or are looking for an easy, bioavailable delivery method&lt;/span&gt;&lt;/p&gt;&lt;ul&gt;
@@ -5646,7 +5612,7 @@
     <product_type/>
     <sku>SH_108</sku>
     <barcode>810007521381</barcode>
-    <price>22.58</price>
+    <price>20.37</price>
     <compare_at_price>23.97</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -5686,7 +5652,7 @@
     <product_type/>
     <sku>SH_113</sku>
     <barcode>810007521183</barcode>
-    <price>53.40</price>
+    <price>47.24</price>
     <compare_at_price>55.58</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -5730,8 +5696,8 @@
     <product_type/>
     <sku>SH_114</sku>
     <barcode>810007521169</barcode>
-    <price>46.86</price>
-    <compare_at_price/>
+    <price>39.83</price>
+    <compare_at_price>46.86</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;div&gt;PQQ Lozenge contains Pyrroloquinoline Quinone Disodium Salt (PQQ), an antioxidant-like nutrient. PQQ is a compound that the body cannot produce by itself. &lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;
@@ -5766,8 +5732,8 @@
     <product_type/>
     <sku>SH_117</sku>
     <barcode>810007521121</barcode>
-    <price>46.86</price>
-    <compare_at_price/>
+    <price>39.83</price>
+    <compare_at_price>46.86</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;p&gt;Digestive Enzymes is a high-strength vegetarian digestive enzyme complex that promotes proper food breakdown and digestive system health.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;</description>
@@ -5806,7 +5772,7 @@
     <product_type/>
     <sku>SH_121</sku>
     <barcode>810007521022</barcode>
-    <price>51.22</price>
+    <price>46.31</price>
     <compare_at_price>54.49</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -5846,7 +5812,7 @@
     <product_type/>
     <sku>SH_123</sku>
     <barcode>810007521015</barcode>
-    <price>43.59</price>
+    <price>38.79</price>
     <compare_at_price>45.64</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -5886,7 +5852,7 @@
     <product_type/>
     <sku>SH_131</sku>
     <barcode>810007521190</barcode>
-    <price>28.83</price>
+    <price>26.40</price>
     <compare_at_price>31.05</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -5933,8 +5899,8 @@
     <product_type/>
     <sku>SH_132</sku>
     <barcode>810007521220</barcode>
-    <price>27.24</price>
-    <compare_at_price/>
+    <price>23.15</price>
+    <compare_at_price>27.24</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;p&gt;Saccharomyces boulardii is a high quality probiotic supplement.&lt;/p&gt;&lt;p&gt; &lt;/p&gt;&lt;p style=&quot;line-height: 2;&quot;&gt;• Shelf stable, can be used when travelling&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;More information about this product&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Unfortunately, due to legislation concerning supplements, we are not allowed to provide (complete) information about this product. For more information we refer you to a library of medicine.&lt;/p&gt;</description>
@@ -5973,7 +5939,7 @@
     <product_type/>
     <sku>SH_138</sku>
     <barcode>810007521275</barcode>
-    <price>25.64</price>
+    <price>23.15</price>
     <compare_at_price>27.24</compare_at_price>
     <available>false</available>
     <quantity/>
@@ -6013,7 +5979,7 @@
     <product_type/>
     <sku>SH_139</sku>
     <barcode>810007521268</barcode>
-    <price>26.00</price>
+    <price>24.08</price>
     <compare_at_price>28.33</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -6053,8 +6019,8 @@
     <product_type/>
     <sku>SH_140</sku>
     <barcode>810007521282</barcode>
-    <price>33.57</price>
-    <compare_at_price/>
+    <price>28.54</price>
+    <compare_at_price>33.57</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;p&gt;Vitamin A Drops by Seeking Health is an easy and convenient way to increase vitamin A intake. Vitamin A is important for many aspects of health, including the immune system, skin health and vision. These drops provide vitamin A in the retinyl palmitate form, which is a highly bioavailable form that the body can use straight away.&lt;/p&gt;&lt;p&gt;- Helps to support the immune system and provides a source of antioxidants&lt;/p&gt;&lt;p&gt;- Helps to support healthy skin and may help to reduce dry skin or acne and speed up wound healing&lt;/p&gt;&lt;p&gt;- Supports eye health and vision and may help to reduce symptoms of dry eyes&lt;/p&gt;&lt;p&gt;- May support dental health and promote normal saliva production&lt;/p&gt;&lt;p&gt;- May be beneficial for both male and female fertility&lt;/p&gt;&lt;p&gt;- May be beneficial for vegetarians or vegans, whose diets are typically low in the active form of vitamin A&lt;/p&gt;&lt;p&gt;Vitamin A Drops is a highly-absorbable supplement with 100% preformed vitamin A as retinyl palmitate in liquid form. Vitamin A can come in two forms: either as beta-carotene, found in fruit and vegetables, or retinyl palmitate, found predominantly in animal products. The retinyl palmitate form is already biologically active, so it is better absorbed by the body, whereas beta-carotene needs to be converted in the body before it can be absorbed. A large proportion of people may have a gene variation that can affect their ability to convert beta-carotene into the active form. As a result, deficiency can occur, particularly in those who do not consume animal products. Symptoms of vitamin A deficiency include dry or flaky skin, acne, dry eyes, infertility, immune issues, poor wound healing, birth defects or foetal heart disease or abnormality.&lt;/p&gt;&lt;p&gt;Vitamin A is important for many different aspects of health. It can help to support normal growth and development and helps to support wound healing and is important for healthy skin. Vitamin A may also help to support inflammation levels as it is a powerful antioxidant. Antioxidants are important for protecting cells from damage by free radicals, which can contribute to ill health and ageing.&lt;/p&gt;&lt;p&gt;Suggested use is one drop by mouth daily.&lt;/p&gt;</description>
@@ -6093,8 +6059,8 @@
     <product_type/>
     <sku>SH_141</sku>
     <barcode>810007521367</barcode>
-    <price>28.33</price>
-    <compare_at_price/>
+    <price>24.08</price>
+    <compare_at_price>28.33</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;p&gt;Vitamin D3 + K2 by Seeking Health is a supplement that works together to support different aspects of health. It provides a high dose of vitamin D to help to maintain high levels. Taking vitamin D alongside vitamin K is particularly beneficial for calcium absorption and bone health, as the two work together in the body.&lt;/p&gt;&lt;p&gt;- Provides a high 5000 IU (125 mcg) dose of vitamin D, in its preferred for as vitamin D3&lt;/p&gt;&lt;p&gt;- Provides vitamin K in its most bioavailable form as vitamin K2&lt;/p&gt;&lt;p&gt;- Supports bone health by supporting healthy calcium absorption&lt;/p&gt;&lt;p&gt;- May help to support the immune system&lt;/p&gt;&lt;p&gt;- Can support healthy growth and development&lt;/p&gt;&lt;p&gt;- May be beneficial for circulatory health and may help to prevent cardiovascular disease&lt;/p&gt;&lt;p&gt;Vitamin D3 + K2 provides vitamin D and K in their most optimal forms, meaning the body can easily utilise them. Together, the two vitamins help to support bone health. Vitamin D helps to increase the absorption of calcium from foods into the blood, and Vitamin K helps to ensure calcium is deposited in the bones rather than the arteries. This may help to prevent the calcification of the arteries and reduce the risk of cardiovascular disease. Keeping levels of calcium regulated in the blood is also beneficial for the health of the kidneys. Vitamin D is important for the immune system and works alongside vitamin C and zinc to support it. Vitamin D deficiency is common, especially in those who live in countries where the sun is not strong enough in the winter, those with darker skin tones and the elderly.&lt;/p&gt;&lt;p&gt;Suggested use is 1 capsule daily.&lt;/p&gt;</description>
@@ -6133,7 +6099,7 @@
     <product_type/>
     <sku>SH_145</sku>
     <barcode>810007521350</barcode>
-    <price>33.82</price>
+    <price>29.36</price>
     <compare_at_price>34.54</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -6173,7 +6139,7 @@
     <product_type/>
     <sku>SH_146</sku>
     <barcode>810007520537</barcode>
-    <price>26.15</price>
+    <price>23.15</price>
     <compare_at_price>27.24</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -6213,7 +6179,7 @@
     <product_type/>
     <sku>SH_150</sku>
     <barcode>810007521466</barcode>
-    <price>57.40</price>
+    <price>51.87</price>
     <compare_at_price>61.03</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -6318,8 +6284,8 @@
     <product_type/>
     <sku>SH_152</sku>
     <barcode>810007521459</barcode>
-    <price>95.91</price>
-    <compare_at_price/>
+    <price>81.52</price>
+    <compare_at_price>95.91</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;p&gt;Glutathione with Cofactors provides S-Acetyl-L-Glutathione, an acetylated form of glutathione, alongside three nutrient cofactors: riboflavin, selenium, and molybdenum.&lt;/p&gt;&lt;p&gt;Riboflavin (vitamin B2) contributes to the protection of cells from oxidative stress, delivered here at 5 mg per capsule. Selenium likewise contributes to the protection of cells from oxidative stress, and to normal immune function, provided at 5 µg per capsule. Molybdenum contributes to the normal metabolism of sulphur-containing amino acids, delivered at 25 µg per capsule.&lt;/p&gt;&lt;p&gt;Each capsule provides 100 mg of S-Acetyl-L-Glutathione in a small, taste-free, travel-friendly format.&lt;/p&gt;</description>
@@ -6358,8 +6324,8 @@
     <product_type/>
     <sku>SH_154</sku>
     <barcode>810007521596</barcode>
-    <price>37.16</price>
-    <compare_at_price/>
+    <price>31.59</price>
+    <compare_at_price>37.16</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;p data-mce-fragment=&quot;1&quot;&gt;Prenatal Essentials Methyl-Free by Seeking Health is a high quality prenatal multivitamin that includes all the essential nutrients and is suitable for those who experience side effects from taking methylated nutrients.&lt;/p&gt;&lt;ul&gt;
@@ -6521,7 +6487,7 @@
     <product_type/>
     <sku>SH_155</sku>
     <barcode>810007521527</barcode>
-    <price>34.32</price>
+    <price>31.49</price>
     <compare_at_price>37.05</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -6680,7 +6646,7 @@
     <product_type/>
     <sku>SH_159</sku>
     <barcode>810007521626</barcode>
-    <price>44.72</price>
+    <price>39.81</price>
     <compare_at_price>46.83</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -6720,7 +6686,7 @@
     <product_type/>
     <sku>SH_160</sku>
     <barcode>810007521510</barcode>
-    <price>40.97</price>
+    <price>34.83</price>
     <compare_at_price>51.22</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -6848,8 +6814,8 @@
     <product_type/>
     <sku>SH_161</sku>
     <barcode>810007521589</barcode>
-    <price>72.47</price>
-    <compare_at_price/>
+    <price>61.61</price>
+    <compare_at_price>72.47</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;p&gt;Histamine Nutrients can benefit those with histamine sensitivity, experiencing seasonal discomfort or reacting to high histamine foods.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Contains natural cofactors like riboflavin&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;More information about this product&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Unfortunately, due to legislation concerning supplements, we are not allowed to provide (complete) information about this product. For more information we refer you to a library of medicine&lt;/p&gt;</description>
@@ -6879,9 +6845,9 @@
     <product_type/>
     <sku>SH_163</sku>
     <barcode>810007521602</barcode>
-    <price>35.49</price>
+    <price>31.49</price>
     <compare_at_price>37.05</compare_at_price>
-    <available>true</available>
+    <available>false</available>
     <quantity/>
     <description>&lt;p&gt;B Complex MF is a potent vitamin B complex containing the 8 essential B vitamins featuring non methylated B12 and folate.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;B Complex MF contains folate and vitamin B12 in non-methylated forms. It features folate as folinic acid and B12 as adenosylcobalamin and hydroxocobalamin. These methyl-free forms do not convert so rapidly to their active forms in the body. We need B vitamins on a daily basis. &lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;</description>
     <tags>low_vat_rate</tags>
@@ -7397,7 +7363,7 @@
     <barcode>708118013171</barcode>
     <price>56.67</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <quantity/>
     <description>&lt;p&gt;Flora Symmetry™ is a blend of probiotic cultures. &lt;span style=&quot;letter-spacing: 0px;&quot;&gt;Flora Symmetry™ contains strains of Lactobacilli and Bifidobacteria. The capsules offer 10 billion live organisms delivered by HOWARU Bifido®, which is tested to ensure intestinal delivery and colonization.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;letter-spacing: 0px;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;More information about this product&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Unfortunately, due to legislation concerning supplements, we are not allowed to provide (complete) information about this product. For more information we refer you to a library of medicine.&lt;/p&gt;</description>
     <tags>low_vat_rate</tags>
@@ -7589,7 +7555,7 @@
     <barcode>693465258217</barcode>
     <price>67.57</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <quantity/>
     <description>&lt;p&gt;Blood Sugar Support by Vital Nutrients has been formulated to support optimal pancreatic function with a combination of eight powerful, natural ingredients. Pancreatic function naturally declines with age, but can also be affected by a diet high in carbohydrates and sugar, as well as frequent eating and snacking.&lt;/p&gt;&lt;p&gt;- Supports optimal function of the pancreas&lt;/p&gt;&lt;p&gt;- May promote healthy blood sugar levels&lt;/p&gt;&lt;p&gt;- May help to maintain healthy HDL cholesterol levels&lt;/p&gt;&lt;p&gt;- May help to maintain lean muscle mass&lt;/p&gt;&lt;p&gt;- May help to maintain healthy blood sugar levels post eating&lt;/p&gt;&lt;p&gt;- May help to support energy levels&lt;/p&gt;&lt;p&gt;The pancreas releases insulin to balance blood sugar levels after eating. However, eating too frequently, or eating a high carbohydrate diet makes the pancreas have to work harder, which, over time, can become fatigued and therefore less effective. This can also lead to an imbalance of blood sugar levels and insulin resistance. Blood Sugar Support contains a blend of ingredients designed to support the health of the pancreas and promote healthy blood sugar levels. Cinnamon has been included for its effect on already healthy blood sugar levels in healthy people. Chromium can help to maintain already lean muscle mass and already healthy levels of HDL cholesterol, aka the &quot;good&quot; cholesterol. American ginseng, holy basil and gymnema sylvestre have been included for their effect on minimising blood sugar spikes after eating.&lt;/p&gt;&lt;p&gt;Suggested use is 2 capsules, 2 times daily.&lt;/p&gt;</description>
     <tags>low_vat_rate</tags>
@@ -7702,7 +7668,7 @@
     <barcode>693465248119</barcode>
     <price>41.08</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <quantity/>
     <description>&lt;p&gt;DGL Powder by Vital Nutrients is a safe and effective form of liquorice, as deglycyrrhised liquorice root (DGL)&lt;br&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;*Disclaimer: Our supplements are trusted and selected by practitioners. Legislation limits the information we can share. For complete details, please refer to a medical library.&lt;/p&gt;</description>
     <tags>low_vat_rate</tags>
@@ -12397,8 +12363,8 @@
     <product_type/>
     <sku>SH_166</sku>
     <barcode>810007520872</barcode>
-    <price>45.22</price>
-    <compare_at_price/>
+    <price>38.44</price>
+    <compare_at_price>45.22</compare_at_price>
     <available>false</available>
     <quantity/>
     <description>&lt;p&gt;Stress Nutrients by Seeking Health™ provides nutrients, adaptogens, plant extracts and herbs. It contains vitamin B5. &lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Suggested use is 3 capsules in the morning.&lt;/p&gt;</description>
@@ -13019,7 +12985,7 @@
     <barcode>768990017438</barcode>
     <price>44.68</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <quantity/>
     <description>&lt;p data-mce-fragment=&quot;1&quot;&gt;DHA by Nordic Naturals is a potent formula of 480 mg of pure Omega 3 DHA. DHA contributes to maintaining normal brain function, vision, and riglyceride levels in the blood. It also contains EPA and in combination with DHA this contributes to normal heart function, and maintenance of normal blood pressure.&lt;/p&gt;&lt;p data-mce-fragment=&quot;1&quot;&gt;&lt;br&gt;&lt;/p&gt;&lt;p data-mce-fragment=&quot;1&quot;&gt;*Made exclusively from 100% wild-caught anchovies and sardines, in the triglyceride molecular form, the form naturally found in fish, and the form your body most easily absorbs. In a delicious strawberry flavour.&lt;/p&gt;&lt;p data-mce-fragment=&quot;1&quot;&gt;&lt;br&gt;&lt;/p&gt;&lt;p data-mce-fragment=&quot;1&quot;&gt;Suggested use is 2 softgels daily.&lt;/p&gt;</description>
     <tags>low_vat_rate</tags>
@@ -13592,8 +13558,8 @@
     <product_type/>
     <sku>QSL_004</sku>
     <barcode>653341621306</barcode>
-    <price>67.57</price>
-    <compare_at_price/>
+    <price>57.43</price>
+    <compare_at_price>67.57</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;p&gt;Nanoemulsified CoQ10 (Coenzyme Q10) by Quicksilver Scientific provides CoQ10 in its more active ubiquinone form. In nanoemulsified form, it is more absorbable than other forms of CoQ10, which allows it to be absorbed directly into the bloodstream.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;More information about this product&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Unfortunately, due to legislation concerning supplements, we are not allowed to provide (complete) information about this product. For more information we refer you to a library of medicine&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;</description>
@@ -13623,8 +13589,8 @@
     <product_type/>
     <sku>QSL_009</sku>
     <barcode>019962509117</barcode>
-    <price>57.76</price>
-    <compare_at_price/>
+    <price>49.09</price>
+    <compare_at_price>57.76</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;div&gt;Liposomal Glutathione with Lemon Mint by Quicksilver Scientific is a liquid antioxidant formulation that contains glutathione and phosphatidylcholine.&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Liposomal Glutathione with Lemon Mint is a fast-acting, highly absorbable supplement in liposomal form. Glutathione is the body's master antioxidant. &lt;span style=&quot;letter-spacing: 0px;&quot;&gt;Quicksilver nutraceuticals utilize modern science to unleash the curative power of nature. With the world's most advanced phospholipid delivery systems, Quicksilver Scientific supplements nourish your cells as they deliver their core effective ingredients faster and more effectively.&lt;/span&gt;
@@ -13659,8 +13625,8 @@
     <product_type/>
     <sku>QSL_011</sku>
     <barcode>653341621108</barcode>
-    <price>42.50</price>
-    <compare_at_price/>
+    <price>36.12</price>
+    <compare_at_price>42.50</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;p&gt;Liposomal Vitamin C by Quicksilver Scientific contains the beneficial antioxidant and vitamin, vitamin C, in a liposomal formulation, which ensures optimal absorption directly into the bloodstream. It is provided in the buffered form which is widely well tolerated. Vitamine C is a key vitamin and contributes to:&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;- the normal functioning of the immune system&lt;/p&gt;&lt;p&gt;- normal collagen formation for normal skin function&lt;/p&gt;&lt;p&gt;- normal energetic metabolism&lt;/p&gt;&lt;p&gt;- the reduction of fatigue and tiredness&lt;/p&gt;&lt;p&gt;- the normal functioning of the nervous system&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;More information about this product&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Unfortunately, due to legislation concerning supplements, we are not allowed to provide (complete) information about this product. For more information we refer you to a library of medicine&lt;/p&gt;</description>
@@ -13690,8 +13656,8 @@
     <product_type/>
     <sku>QSL_038</sku>
     <barcode>752830006584</barcode>
-    <price>77.38</price>
-    <compare_at_price/>
+    <price>65.77</price>
+    <compare_at_price>77.38</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;p&gt;&lt;span style=&quot;letter-spacing: 0px;&quot;&gt;Ultra Energy by Quicksilver Scientific is a blend of adaptogenic herbs. Adaptogenic herbs have been used in both Ayurvedic and Chinese medicine for thousands of years.&lt;/span&gt;&lt;/p&gt;&lt;ul style=&quot;&quot;&gt;
@@ -14983,7 +14949,7 @@
     <barcode>4260591790551</barcode>
     <price>52.31</price>
     <compare_at_price>65.39</compare_at_price>
-    <available>true</available>
+    <available>false</available>
     <quantity/>
     <description>&lt;p&gt;BART+ is a part of MakeWell's innovative Herbal Range, designed by Dr. Carsten Nicolaus, the world renowned Lyme expert and their Chief Medical Advisor.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;This vegan food supplement amalgamates potent plant extracts and powders rooted in Traditional Chinese Medicine and Ayurvedic Medicine.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;BART+ utilises only the highest-grade plant-based ingredients such as Cistus incanus extract, Sarsaparilla Root extract, Clove extract and Beard Lichen powder.&lt;/p&gt;</description>
     <tags>low_vat_rate</tags>
@@ -15307,8 +15273,8 @@
     <product_type/>
     <sku>NUR_40</sku>
     <barcode>0628747620321</barcode>
-    <price>43.59</price>
-    <compare_at_price/>
+    <price>37.05</price>
+    <compare_at_price>43.59</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;p&gt;&lt;span data-mce-fragment=&quot;1&quot;&gt;New Roots Herbal’s Magnesium Bisglycinate Plus delivers magnesium as an amino-acid chelate to maximize intestinal absorption and reduce upset stomach.&lt;/span&gt;&lt;/p&gt;&lt;p style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;The chelated form (bound to two glycine molecules) of magnesium in New Roots Herbal’s Magnesium Bisglycinate Plus has proven to be the most bioavailable form of this micronutrient, with rates of absorption in excess of 200% higher than other forms such as magnesium chloride.&lt;/p&gt;&lt;p style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;Each capsule of New Roots Herbal’s Magnesium Bisglycinate Plus contains 150 mg of magnesium in its elemental form. The formula includes an additional 30 mg of the amino acid ʟ-⁠taurine to improve the assimilation of magnesium at the cellular level. Supplementation with New Roots Herbal’s Magnesium Bisglycinate Plus can help meet the recommended daily allowance for adults of 300 mg of elemental magnesium.&lt;/p&gt;&lt;p style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;span data-mce-fragment=&quot;1&quot;&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span data-mce-fragment=&quot;1&quot;&gt;&lt;/span&gt;&lt;/p&gt;&lt;p style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;Magnesium is among the most important minerals essential to our wellbeing. It participates in more than 300 enzymatic reactions that affect all aspects of metabolic function.&lt;/p&gt;&lt;p&gt;&lt;span data-mce-fragment=&quot;1&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/p&gt;&lt;ul&gt;
@@ -15346,8 +15312,8 @@
     <product_type/>
     <sku>NUR_41</sku>
     <barcode>628747613101</barcode>
-    <price>46.86</price>
-    <compare_at_price/>
+    <price>39.83</price>
+    <compare_at_price>46.86</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;p&gt;&lt;span data-mce-fragment=&quot;1&quot;&gt;New Roots Herbal’s Plant Digestive Enzymes helps resupply your body with natural plant-digestive enzyme, lost from cooked and processed food. These enzymes digest fats, proteins, carbohydrates, sugars, minerals, grains, and fibres.&lt;/span&gt;&lt;/p&gt;&lt;p style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;When it is in its natural state, raw and unprocessed, the food you eat contains—along with its many nutrients—the enzymes you need to break down that food. But many of us exist on a diet of primarily cooked food, and digestive enzymes are extremely sensitive to heat. In fact, they are more sensitive to heat than vitamins, and are destroyed by any heat above 48 °C (118 °F); imagine what cooking does to digestive enzymes and to your digestion! Not only cooking, but also pasteurization, canning, and microwaving destroy digestive enzymes.&lt;/p&gt;&lt;p style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;Our plant enzymes possess four major benefits over enzymes derived from the pancreas of animals.&lt;/p&gt;&lt;p style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;Firstly—and obviously—, they are suitable for vegetarians.&lt;/p&gt;&lt;p style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;Secondly, they are active over a broader range of foods than animal-derived enzymes.&lt;/p&gt;&lt;p style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;Thirdly, they begin their work earlier in the digestive process than animal enzymes. Plant enzymes begin working in the stomach; animal enzymes begin working only later, in the intestines. So plant enzymes spare the body a lot of work by predigesting food before it is exposed to your body’s own pancreatic enzymes.&lt;/p&gt;&lt;p&gt;&lt;span data-mce-fragment=&quot;1&quot;&gt;&lt;/span&gt;&lt;/p&gt;&lt;p style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;Finally, plant enzymes avoid the possible risk inherent in animal-derived enzymes that your body will recognize them as its own pancreatic enzymes and diminish its own production.&lt;/p&gt;</description>
@@ -15636,8 +15602,8 @@
     <product_type/>
     <sku>QSL_012</sku>
     <barcode>019962509018</barcode>
-    <price>43.59</price>
-    <compare_at_price/>
+    <price>37.05</price>
+    <compare_at_price>43.59</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;p&gt;Liposomal Vitamin C with R-Lipoic Acid by Quicksilver Scientific provides a buffered, well-tolerated form of Vitamin C, in a liposomal formulation, which improves its absorption and takes it directly into the bloodstream. This formula also provides the inclusion of the antioxidant R-lipoic acid (as highly bioavailable sodium R-lipoate). Vitamine C is a key vitamin and contributes to:&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;- the normal functioning of the immune system&lt;/p&gt;&lt;p&gt;- normal collagen formation for normal skin function&lt;/p&gt;&lt;p&gt;- normal energetic metabolism&lt;/p&gt;&lt;p&gt;- the reduction of fatigue and tiredness&lt;/p&gt;&lt;p&gt;- the normal functioning of the nervous system&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;More information about this product&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Unfortunately, due to legislation concerning supplements, we are not allowed to provide (complete) information about this product. For more information we refer you to a library of medicine&lt;/p&gt;</description>
@@ -15667,8 +15633,8 @@
     <product_type/>
     <sku>QSL_013</sku>
     <barcode>19962509315</barcode>
-    <price>62.12</price>
-    <compare_at_price/>
+    <price>52.80</price>
+    <compare_at_price>62.12</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;p&gt;Liposomal Methyl B12 provides a premium, fast acting, highly bioactive form of vitamin B12.&lt;/p&gt;&lt;p&gt;• Contributes to the normal function of the immune system&lt;/p&gt;&lt;p&gt;• Contributes to normal functioning of the nervous system &amp;amp; psychological function&lt;/p&gt;&lt;p&gt;• Contributes to the reduction of tiredness and fatigue&lt;/p&gt;&lt;p&gt;• Has a role in the process of cell division&lt;/p&gt;&lt;p&gt;• Contributes to the formation of red blood cells&lt;/p&gt;&lt;p&gt;• Can support healthy levels of homocysteine&lt;/p&gt;&lt;p&gt;Methyl B12 is present in foods of animal origin, with vegans and vegetarians being at a risk of insufficient intake. Older adults and those with reduced levels of stomach acidity (particularly if using proton pump inhibitors, or antacids) have limited absorption of vitamin B12 and should consider supplementing. Vitamin B12 supplements may not absorbed very well in the gut but this formula, with liposomal delivery is better utilised by the body. The liquid format starts acting as soon as it hits the mouth. This delivery technology is very quick to act.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;More information about this product&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Unfortunately, due to legislation concerning supplements, we are not allowed to provide (complete) information about this product. For more information we refer you to a library of medicine&lt;/p&gt;</description>
@@ -15698,8 +15664,8 @@
     <product_type/>
     <sku>QSL_021</sku>
     <barcode>653341624604</barcode>
-    <price>56.67</price>
-    <compare_at_price/>
+    <price>48.17</price>
+    <compare_at_price>56.67</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;p&gt;Dr Shade's Bitter X by Quicksilver Scientific provides a great source of bitter herbs. It comes in liposomal form, which allows for faster and superior absorption, compared with standard bitters.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Suggested use is 1-2 pumps by mouth three times daily.&lt;/p&gt;</description>
@@ -15729,8 +15695,8 @@
     <product_type/>
     <sku>QSL_022</sku>
     <barcode>653341624505</barcode>
-    <price>77.38</price>
-    <compare_at_price/>
+    <price>65.77</price>
+    <compare_at_price>77.38</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;p&gt;&lt;span style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif; letter-spacing: 0px;'&gt;Thrivagen by Quicksilver Scientific is a blend of botanical herbs and adaptogens that has been formulated specifically for women&lt;/span&gt;&lt;/p&gt;&lt;ul&gt;&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;Liposomal formula, for rapid and superior absorption&lt;/li&gt;&lt;/ul&gt;&lt;ul&gt;
@@ -15769,8 +15735,8 @@
     <product_type/>
     <sku>QSL_031</sku>
     <barcode>752830988880</barcode>
-    <price>42.50</price>
-    <compare_at_price/>
+    <price>36.12</price>
+    <compare_at_price>42.50</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;p&gt;Milk Thistle Liver Support by Quicksilver Scientific provides a highly absorbable, liposomal form of milk thistle extract (highly standardized to 80% Silymarin), which is a herb that has been used for over 2000 years.&lt;/p&gt;&lt;p&gt;The liver plays an important role in detoxifying the body from toxins found in alcohol, drugs, medications, food or the environment. Modern lifestyles can place the liver under immense strain. Without optimal detoxification, the body can become toxic, which can lead to ill health. Milk thistle has been used traditionally to support liver health.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;ul&gt;
@@ -15808,8 +15774,8 @@
     <product_type/>
     <sku>QSL_033</sku>
     <barcode>752830989085</barcode>
-    <price>58.85</price>
-    <compare_at_price/>
+    <price>50.02</price>
+    <compare_at_price>58.85</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;p&gt;Nanoemulsified Cat's Claw by Quicksilver Scientific is a proprietary blend of natural ingrediednts providing 350 mg Liquid Cat's Claw bark extract, Phospholipids, Monolaurin, Lemon Balm leaf, Rose flower oil, Natural Mint oil. It also contains vitamin D which contributes to normal immune system function.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;It is a Liposomal formula, designed for rapid absorption&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;More information about this product&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Unfortunately, due to legislation concerning supplements, we are not allowed to provide (complete) information about this product. For more information we refer you to a library of medicine&lt;/p&gt;</description>
@@ -15839,8 +15805,8 @@
     <product_type/>
     <sku>QSL_039</sku>
     <barcode>752830989689</barcode>
-    <price>49.04</price>
-    <compare_at_price/>
+    <price>41.68</price>
+    <compare_at_price>49.04</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;p&gt;LipoCalm® by Quicksilver Scientific contains a premium blend of naturally sourced PharmaGABA® and powerful botanicals.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;- Passionflower &lt;span style=&quot;letter-spacing: 0px;&quot;&gt;helps to induce calm rest and sleep, helps to calm down after excitedness and is recommended to people feeling week and fatigued helps to induce relaxation*&lt;/span&gt;&lt;/p&gt;&lt;p&gt;- Chamomile c&lt;span style=&quot;letter-spacing: 0px;&quot;&gt;ontributes to optimal relaxation&lt;/span&gt;&lt;span style=&quot;letter-spacing: 0px;&quot;&gt; and mental and physical wel-being, &lt;/span&gt;&lt;span style=&quot;letter-spacing: 0px;&quot;&gt;helps to maintain a healthy sleep**&lt;/span&gt;&lt;/p&gt;&lt;p&gt;- Contains PharmaGABA®&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;letter-spacing: 0px;&quot;&gt;LipoCalm® is a highly bioavailable formulation, thanks to its use of liposomal ingredients, which have increased bioavailability compared with other oral botanicals.&lt;/span&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;*Health claim&lt;span style=&quot;letter-spacing: 0px;&quot;&gt; &lt;/span&gt;&lt;span style=&quot;letter-spacing: 0px;&quot;&gt;ID 2636&lt;/span&gt;&lt;span style=&quot;letter-spacing: 0px;&quot;&gt; pending European approval.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;**Health claim&lt;span style=&quot;letter-spacing: 0px;&quot;&gt; &lt;/span&gt;&lt;span style=&quot;letter-spacing: 0px;&quot;&gt;ID 2088&lt;/span&gt;&lt;span style=&quot;letter-spacing: 0px;&quot;&gt; pending European approval.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;letter-spacing: 0px;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;More information about this product&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Unfortunately, due to legislation concerning supplements, we are not allowed to provide (complete) information about this product. For more information we refer you to a library of medicine&lt;/p&gt;</description>
@@ -15870,8 +15836,8 @@
     <product_type/>
     <sku>QSL_065</sku>
     <barcode>644216048502</barcode>
-    <price>79.56</price>
-    <compare_at_price/>
+    <price>67.62</price>
+    <compare_at_price>79.56</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;h4 class=&quot;a-size-large a-spacing-none&quot;&gt;&lt;span id=&quot;productTitle&quot; class=&quot;a-size-large product-title-word-break&quot;&gt;Zinc Supplement Complexed with Quercetin, Luteolin, Hesperetin Immune + GI Support (60 Softgels)&lt;/span&gt;&lt;/h4&gt;&lt;ul class=&quot;a-unordered-list a-vertical a-spacing-mini&quot;&gt;
@@ -15911,8 +15877,8 @@
     <product_type/>
     <sku>SH_172</sku>
     <barcode>9798218111427</barcode>
-    <price>10.89</price>
-    <compare_at_price/>
+    <price>9.25</price>
+    <compare_at_price>10.89</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;p data-mce-fragment=&quot;1&quot;&gt;Overwhelmed with histamine intolerance or mast cell activation? There is a lot to know. The issue with histamine is that it’s extremely complex.&lt;/p&gt;&lt;p data-mce-fragment=&quot;1&quot;&gt;Dr. Lynch, and his research team, are unleashing a new piece to the Dirty Genes puzzle. Whether you read the original Dirty Genes or are just getting acquainted,&lt;span data-mce-fragment=&quot;1&quot;&gt; &lt;/span&gt;&lt;strong data-mce-fragment=&quot;1&quot;&gt;Dirty Genes: The Histamine Workbook&lt;span data-mce-fragment=&quot;1&quot;&gt; &lt;/span&gt;&lt;/strong&gt;will undoubtedly help you optimize your histamine levels, and your life.&lt;/p&gt;&lt;p data-mce-fragment=&quot;1&quot;&gt;Filled with resources which pinpoint your unique symptoms and triggers, you become an active participant rather than a passive reader. This is a self-empowering guide. No one knows your body like you do. With this handy workbook, you can finally identify, and manage, your histamine symptoms with confidence.&lt;/p&gt;&lt;p data-mce-fragment=&quot;1&quot;&gt;&lt;br&gt;&lt;/p&gt;&lt;p data-mce-fragment=&quot;1&quot;&gt;&lt;strong&gt;Total Pages: 54&lt;/strong&gt;&lt;/p&gt;</description>
@@ -15972,7 +15938,7 @@
     <barcode>9008740009735</barcode>
     <price>40.37</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity/>
     <description>&lt;div&gt;
 &lt;div style='color: rgb(124, 115, 135); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif; font-size: 11px;'&gt;7-Salt Magnesium delivers seven magnesium compounds. With this, Biogena product development has created a capsule with an ideal mixture of various soluble and magnesium-rich compounds. This provides a good magnesium supply.&lt;/div&gt;
@@ -16042,7 +16008,7 @@
     <barcode>9008740009902</barcode>
     <price>56.67</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <quantity/>
     <description>&lt;p data-mce-fragment=&quot;1&quot; style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;Biogena Mucosa Formula® contains a perfect composition of the amino acid L-glutamine (Kyowa Quality®), special plant extracts and relevant micronutrients.&lt;/p&gt;&lt;ul style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;
 &lt;li&gt;With Vitamin A for supporting the function of the mucous membranes and the immune system.&lt;/li&gt;
@@ -16403,8 +16369,8 @@
     <product_type/>
     <sku>QSL_068</sku>
     <barcode>644216049301</barcode>
-    <price>161.31</price>
-    <compare_at_price/>
+    <price>137.11</price>
+    <compare_at_price>161.31</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;h4 class=&quot;a-size-large a-spacing-none&quot;&gt;
@@ -16490,7 +16456,7 @@
     <product_type/>
     <sku>SH_167</sku>
     <barcode>810007521787</barcode>
-    <price>51.40</price>
+    <price>45.75</price>
     <compare_at_price>53.82</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -17468,7 +17434,7 @@
     <barcode>693465104118</barcode>
     <price>65.66</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <quantity/>
     <description>&lt;div&gt;NAC (N-Acetyl-l-Cysteine) by Vital Nutrients is a powerful antioxidant supplement.&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Suggested use is 1 or 2 capsules, 1 -2 times daily.&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;</description>
     <tags>low_vat_rate</tags>
@@ -17812,7 +17778,7 @@
     <product_type/>
     <sku>SH_175</sku>
     <barcode>810007529523</barcode>
-    <price>51.22</price>
+    <price>48.17</price>
     <compare_at_price>56.67</compare_at_price>
     <available>false</available>
     <quantity/>
@@ -18035,7 +18001,7 @@
     <barcode>4260591790452</barcode>
     <price>56.67</price>
     <compare_at_price>70.84</compare_at_price>
-    <available>true</available>
+    <available>false</available>
     <quantity/>
     <description>&lt;div&gt;AVP+ is MakeWell’s powerful antiviral product, included in their innovative Herbal Range. Guided by decades of expertise from Dr. Carsten Nicolaus, the world renowned Lyme expert and MakeWell’s Chief Medical Advisor, AVP+ addresses the link between tick-borne diseases and viral reactivation.&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;The plant-based formula offers targeted support for viral infections, including COVID-19 and can complement conventional medication under professional guidance.&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;AVP+ utilises only the highest-grade plant-based ingredients such as Chinese Skullcap Root (Scutellaria baicalensis), Elderberry Fruit (Sambucus nigra), Monolaurin and Ginger &amp;amp;amp; Liquorice.&lt;/div&gt;</description>
     <tags>low_vat_rate</tags>
@@ -18064,8 +18030,8 @@
     <product_type/>
     <sku>SH_177</sku>
     <barcode>810007521879</barcode>
-    <price>94.82</price>
-    <compare_at_price/>
+    <price>80.59</price>
+    <compare_at_price>94.82</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;div&gt;&lt;b&gt;Who Needs Joint Nutrients?&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;Your joints are a complex system of bone, muscle, cartilage, ligaments, and fluid. &lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;They give your skeleton its shape and help you to hop, skip, jump, and stand. When they are functioning optimally that is.&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;With all these pieces involved and movements required, joints are susceptible to a number of issues. &lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Pain, stiffness, and inflammation of the joints affect 1 in 4 American adults, and this number only increases with age.&lt;/div&gt;</description>
@@ -18572,8 +18538,8 @@
     <product_type/>
     <sku>PO1_08</sku>
     <barcode>815354021607</barcode>
-    <price>63.21</price>
-    <compare_at_price/>
+    <price>55.03</price>
+    <compare_at_price>63.21</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;div style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;strong&gt;An exclusive product formulated by Dr. Paul S. Anderson&lt;/strong&gt;&lt;/div&gt;&lt;div style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt; &lt;br&gt;Priority One's Biofilm Phase-2 Advanced supplement is specifically formulated&lt;br&gt;&lt;br&gt;Biofilms form and evolve from early ( Phase-1 weaker) to later ( Phase-2 stronger) forms. This supplement was formulated using the most recent scientific data on biofilm disruption in advanced (Phase-2) cases.&lt;br&gt;
@@ -18729,8 +18695,8 @@
     <product_type/>
     <sku>QSL_005</sku>
     <barcode>653341620705</barcode>
-    <price>55.58</price>
-    <compare_at_price/>
+    <price>47.24</price>
+    <compare_at_price>55.58</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;h4 class=&quot;a-size-large a-spacing-none&quot; style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;span id=&quot;productTitle&quot; class=&quot;a-size-large product-title-word-break&quot;&gt;Bitters No. 9 – Digestive Bitters – Fast Acting Liposomal Bitter Herbs with Advanced Delivery (1.7oz / 50ml)&lt;/span&gt;&lt;/h4&gt;&lt;ul class=&quot;a-unordered-list a-vertical a-spacing-mini&quot; style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;
@@ -18907,7 +18873,7 @@
     <product_type/>
     <sku>SH_069</sku>
     <barcode>810007521176</barcode>
-    <price>44.68</price>
+    <price>39.83</price>
     <compare_at_price>46.86</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -18951,8 +18917,8 @@
     <product_type/>
     <sku>QSL_016</sku>
     <barcode>653341620309</barcode>
-    <price>64.30</price>
-    <compare_at_price/>
+    <price>54.65</price>
+    <compare_at_price>64.30</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;ul class=&quot;a-unordered-list a-vertical a-spacing-mini&quot;&gt;
@@ -18990,8 +18956,8 @@
     <product_type/>
     <sku>QSL_029</sku>
     <barcode>653341624703</barcode>
-    <price>61.03</price>
-    <compare_at_price/>
+    <price>51.87</price>
+    <compare_at_price>61.03</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;h4 class=&quot;a-size-large a-spacing-none&quot;&gt;&lt;span class=&quot;a-size-large product-title-word-break&quot; id=&quot;productTitle&quot;&gt;Molecular Hydrogen Water Additive for Energy + Metabolism Support, Perfect for Open Containers – High-Dose Antioxidant Hydrating Drink&lt;/span&gt;&lt;/h4&gt;&lt;ul class=&quot;a-unordered-list a-vertical a-spacing-mini&quot;&gt;
@@ -19030,8 +18996,8 @@
     <product_type/>
     <sku>QSL_030</sku>
     <barcode>752830006089</barcode>
-    <price>97.00</price>
-    <compare_at_price/>
+    <price>82.45</price>
+    <compare_at_price>97.00</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>Liposomal Glutathione Complex by Quicksilver Scientific is a formulation that contains glutathione, B vitamins and milk thistle, as well as other beneficial ingredients.&lt;h4 class=&quot;a-size-large a-spacing-none&quot;&gt;&lt;/h4&gt;&lt;p&gt;&lt;/p&gt;&lt;h4 class=&quot;a-size-large a-spacing-none&quot;&gt;&lt;/h4&gt;&lt;p&gt;&lt;span style=&quot;letter-spacing: 0px; font-weight: normal;&quot;&gt;Liposomal Glutathione Complex is a fast-acting, highly absorbable supplement in liposomal form. &lt;/span&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Riboflavin, Vitamin B6 &amp;amp; B12 contribute to normal red blood cells formation&lt;p&gt;&lt;/p&gt;
@@ -19354,8 +19320,8 @@
     <product_type/>
     <sku>SH_178</sku>
     <barcode>810007521480</barcode>
-    <price>54.49</price>
-    <compare_at_price/>
+    <price>46.31</price>
+    <compare_at_price>54.49</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;div&gt;
@@ -19970,8 +19936,8 @@
     <product_type/>
     <sku>QSL_076</sku>
     <barcode>810147500505</barcode>
-    <price>71.93</price>
-    <compare_at_price/>
+    <price>61.14</price>
+    <compare_at_price>71.93</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;div&gt;Magnesium Hydroxide capsules are designed to support GI regularity in those prone to occasional constipation. Two capsules provide 700 mg of magnesium hydroxide to aid healthy bowel motility. &lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Magnesium hydroxide is a form of magnesium that has long been used to support the regularity of bowel movements. Unlike other stimulants, magnesium hydroxide helps bowel movement regularity by drawing water into the intestines to help increase hydration and volume of stool.&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;GI regularity is essential for a healthy gut. Constipation may disrupt the balance of microbes in the gut, promoting an unhealthy gut microbiome. An unhealthy gut microbiome can drive unwanted immune activity and associated health challenges. &lt;/div&gt;</description>
@@ -20077,7 +20043,7 @@
     <product_type/>
     <sku>SH_179</sku>
     <barcode>810007521992</barcode>
-    <price>33.18</price>
+    <price>31.49</price>
     <compare_at_price>37.05</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -20244,7 +20210,7 @@
     <product_type/>
     <sku>SH_180</sku>
     <barcode>810007529820</barcode>
-    <price>26.54</price>
+    <price>22.56</price>
     <compare_at_price>37.05</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -21271,7 +21237,7 @@
     <barcode>743474993378</barcode>
     <price>24.02</price>
     <compare_at_price>54.49</compare_at_price>
-    <available>true</available>
+    <available>false</available>
     <quantity/>
     <description>&lt;div style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;
 &lt;div&gt;Evening primrose oil is extracted from the seeds of evening primrose, which contains gamma-linolenic acid (GLA), an omega-6 fatty acid.&lt;/div&gt;
@@ -21968,8 +21934,8 @@
     <product_type/>
     <sku>CLY_001</sku>
     <barcode>860009045538</barcode>
-    <price>94.82</price>
-    <compare_at_price/>
+    <price>90.08</price>
+    <compare_at_price>94.82</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;p&gt;&lt;strong&gt;Arterosil HP®&lt;/strong&gt; with &lt;strong&gt;MonitumRS®&lt;/strong&gt; is a leading supplement.&lt;/p&gt;&lt;p&gt;Each bottle contains 60 capsules, providing a 1-month supply when taken as recommended, a&lt;span style=&quot;letter-spacing: 0px;&quot;&gt;s demonstrated in an independent third-party laboratory in &lt;/span&gt;&lt;a href=&quot;https://7072026.fs1.hubspotusercontent-na1.net/hubfs/7072026/2023%20Mar%20Rhamnan%20sulfate%20from%20Monostroma%20nitidum%20EGX%20Microfluidic%20Chip%20Study.pdf&quot; target=&quot;_blank&quot; style=&quot;background-color: rgb(255, 255, 255); font-family: sans-serif; font-weight: 400; letter-spacing: 0px;&quot;&gt;vitro study.&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;b&gt;*Disclaimer: &lt;/b&gt;Our supplements are trusted and selected by practitioners. Legislation limits the information we can share. For complete details, please refer to a medical library.</description>
@@ -22043,7 +22009,7 @@
     <product_type/>
     <sku>VTL_100</sku>
     <barcode>693465437216</barcode>
-    <price>0.00</price>
+    <price>34.01</price>
     <compare_at_price/>
     <available>true</available>
     <quantity/>
@@ -22642,8 +22608,8 @@
     <product_type/>
     <sku>QSL_077</sku>
     <barcode>810147500574</barcode>
-    <price>51.22</price>
-    <compare_at_price/>
+    <price>43.53</price>
+    <compare_at_price>51.22</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>Our best-selling Liposomal Glutathione is now available in a new flavor, Cacao Mint! Please make your flavor selection below.Help detox and rejuvenate your body with Liposomal Glutathione, a highly bioavailable form of the body's master antioxidant supporting healthy aging, immunity, and detoxification.Glutathione is present in virtually every single cell of the body with concentrations highest in the liver. And you can probably guess why – the liver is constantly processing and removing toxins and needs glutathione to support these detoxification efforts.With this much glutathione activity, the body’s glutathione levels are constantly being challenged. That's why it makes sense to include supplemental glutathione as a foundational part of your wellness routine.</description>
@@ -22676,8 +22642,8 @@
     <product_type/>
     <sku>NAC_001</sku>
     <barcode>7629999511699</barcode>
-    <price>76.29</price>
-    <compare_at_price/>
+    <price>64.84</price>
+    <compare_at_price>76.29</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;p data-start=&quot;198&quot; data-end=&quot;383&quot;&gt;&lt;strong data-start=&quot;198&quot; data-end=&quot;224&quot;&gt;&lt;span style=&quot;color: rgb(32, 26, 50); font-family: Figtree; font-size: 16px;&quot;&gt;Augmented NAC is a potentiated version of N-Acetylcysteine. &lt;/span&gt;N-Acetylcysteine (NAC)&lt;/strong&gt; is a well-known derivative of the amino acid cysteine, valued for its role as a stable and convenient source of this important building block within the body.&lt;/p&gt;&lt;p data-start=&quot;385&quot; data-end=&quot;669&quot;&gt;As a precursor to cysteine, NAC is involved in normal metabolic processes and contributes to the body’s natural biochemical pathways related to protein synthesis. Amino acids like cysteine play a fundamental role in maintaining the structure and function of cells throughout the body.&lt;/p&gt;&lt;p data-start=&quot;671&quot; data-end=&quot;910&quot;&gt;NAC has been widely used in food supplements due to its stability and ease of use compared to other forms of cysteine. This makes it a practical choice for those looking to include this amino acid as part of their daily nutritional intake.&lt;/p&gt;&lt;hr data-start=&quot;912&quot; data-end=&quot;915&quot;&gt;&lt;h3 data-section-id=&quot;1eaqe7i&quot; data-start=&quot;917&quot; data-end=&quot;958&quot;&gt;🧬 A foundational amino acid approach&lt;/h3&gt;&lt;p data-start=&quot;960&quot; data-end=&quot;1210&quot;&gt;Amino acids are essential components of proteins and are involved in a wide range of physiological processes. NAC provides a reliable and consistent way to supplement cysteine intake, particularly in modern lifestyles where dietary patterns may vary.&lt;/p&gt;&lt;p data-start=&quot;1212&quot; data-end=&quot;1354&quot;&gt;By delivering cysteine in a stable form, NAC supplements are commonly included in routines focused on maintaining overall nutritional balance.&lt;/p&gt;&lt;hr data-start=&quot;1356&quot; data-end=&quot;1359&quot;&gt;&lt;h3 data-section-id=&quot;kt64bq&quot; data-start=&quot;1361&quot; data-end=&quot;1408&quot;&gt;⚙️ Designed for consistency and convenience&lt;/h3&gt;&lt;p data-start=&quot;1410&quot; data-end=&quot;1589&quot;&gt;NAC is typically used in structured supplementation routines where consistency is key. Its stable form allows for easy dosing and integration into daily habits without complexity.&lt;/p&gt;&lt;p data-start=&quot;1591&quot; data-end=&quot;1738&quot;&gt;Whether used alongside other nutrients or as part of a broader nutritional strategy, NAC offers a straightforward way to support amino acid intake.&lt;/p&gt;&lt;hr data-start=&quot;1740&quot; data-end=&quot;1743&quot;&gt;&lt;h3 data-section-id=&quot;qmo94n&quot; data-start=&quot;1745&quot; data-end=&quot;1780&quot;&gt;🌿 Clean and simple formulation&lt;/h3&gt;&lt;p data-start=&quot;1782&quot; data-end=&quot;1848&quot;&gt;High-quality NAC supplements are designed with simplicity in mind:&lt;/p&gt;&lt;ul data-start=&quot;1850&quot; data-end=&quot;2004&quot;&gt;
@@ -22804,8 +22770,8 @@
     <product_type/>
     <sku>SH_182</sku>
     <barcode>810007521619</barcode>
-    <price>46.31</price>
-    <compare_at_price/>
+    <price>39.37</price>
+    <compare_at_price>46.31</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;p&gt;Optimal Electrolyte Sticks is a natural electrolyte supplement that supports optimal hydration. Easy single-dose. Refreshing Orange flavour.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Supports optimal hydration and fluid balance&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Optimal Electrolyte Orange Flavour single dose sticks is formulated to promote all-day hydration. The single dose sticks are convenient and easy to use.The powder has a delicious orange flavour that is free from fillers, artificial sweeteners or preservatives.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;ul style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;
@@ -23239,8 +23205,8 @@
     <product_type/>
     <sku>QSL_078</sku>
     <barcode>653341620804</barcode>
-    <price>55.58</price>
-    <compare_at_price/>
+    <price>47.24</price>
+    <compare_at_price>55.58</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;h4 class=&quot;a-size-large a-spacing-none&quot; style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;b style=&quot;color: rgb(0, 0, 0); font-family: sans-serif; letter-spacing: 0px;&quot;&gt;&lt;span style=&quot;font-family: noto-sans;&quot;&gt;Our best-selling Methyl B-Complex just got better, now Lemon Raspberry flavor!&lt;/span&gt;&lt;/b&gt;&lt;/h4&gt;&lt;p style=&quot;color: rgb(0, 0, 0); font-family: sans-serif;&quot;&gt;&lt;span style=&quot;font-family: noto-sans; letter-spacing: 0px;&quot;&gt;We understand that B vitamins are not always known for their taste. That’s why we re-formulated this foundational B vitamin with a great tasting Lemon Raspberry flavor.&lt;/span&gt;&lt;/p&gt;&lt;p style=&quot;color: rgb(0, 0, 0); font-family: sans-serif;&quot;&gt;&lt;span style=&quot;font-family: noto-sans; letter-spacing: 0px;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;span style=&quot;font-family: noto-sans; letter-spacing: 0px;&quot;&gt;&lt;b&gt;Methylated B-Complex Liquid Vitamins – Milk Thistle, Folate + Methylcobalamin – Detox, Immune, Mood, Liver + Energy Support. &lt;/b&gt;&lt;/span&gt;&lt;span style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif; letter-spacing: 0px;'&gt; &lt;b&gt;– Vegan (1.7oz / 50ml)&lt;/b&gt;&lt;/span&gt;&lt;/p&gt;&lt;p style=&quot;color: rgb(0, 0, 0); font-family: sans-serif;&quot;&gt;&lt;span style=&quot;font-family: noto-sans; letter-spacing: 0px;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/p&gt;&lt;p style=&quot;color: rgb(0, 0, 0); font-family: sans-serif;&quot;&gt;&lt;span style=&quot;font-family: noto-sans; letter-spacing: 0px;&quot;&gt;Because age, low stomach acid, and genetic variation can impair absorption of B complex vitamins, this liposomal formulation is designed to deliver B12 faster &amp;amp; more efficiently. Each 1 mL delivers B1 (Thiamin), B2 (Riboflavin), B3 (Niacin), B5 (Pantothenic Acid), B6, B7 (Biotin), B9 (Folate), and B12 (Methylcobalamin). &lt;/span&gt;&lt;/p&gt;&lt;ul class=&quot;a-unordered-list a-vertical a-spacing-mini&quot; style=&quot;&quot;&gt;
@@ -23567,7 +23533,7 @@
     <product_type/>
     <sku>SH_003</sku>
     <barcode>810007521893</barcode>
-    <price>77.16</price>
+    <price>65.59</price>
     <compare_at_price>128.61</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -23790,8 +23756,8 @@
     <product_type/>
     <sku>NUR_42</sku>
     <barcode>628747612531</barcode>
-    <price>69.84</price>
-    <compare_at_price/>
+    <price>59.36</price>
+    <compare_at_price>69.84</compare_at_price>
     <available>true</available>
     <quantity/>
     <description/>
@@ -23894,28 +23860,21 @@
     <product_type/>
     <sku>SH_143</sku>
     <barcode>810007520643</barcode>
-    <price>26.12</price>
+    <price>23.15</price>
     <compare_at_price>27.24</compare_at_price>
     <available>true</available>
     <quantity/>
-    <description>&lt;p style=&quot;color: rgb(27, 12, 49); font-family: noto-sans, 'Noto Sans', Helvetica, Arial, sans-serif;&quot;&gt;&lt;strong&gt;&lt;i&gt;Optimal Magnesium&lt;/i&gt; provides two well-tolerated forms of bioavailable magnesium in one simple capsule. The malate form supports natural energy, while the lysinate-glycinate form supports relaxation and GI comfort.&lt;/strong&gt;&lt;/p&gt;
-&lt;p style=&quot;color: rgb(27, 12, 49); font-family: noto-sans, 'Noto Sans', Helvetica, Arial, sans-serif;&quot;&gt;&lt;i&gt;Optimal Magnesium&lt;/i&gt; is ideal for those seeking the health benefits of magnesium from two different types of magnesium, in one easy-to-take capsule. Each serving provides 150 mg of magnesium in the superior lysinate-glycinate and malate forms.&lt;/p&gt;
-&lt;p style=&quot;color: rgb(27, 12, 49); font-family: noto-sans, 'Noto Sans', Helvetica, Arial, sans-serif;&quot;&gt;Compared to other types of magnesium (such as magnesium citrate, magnesium oxide, magnesium chloride, magnesium lactate, and magnesium sulfate) the lysinate-glycinate and malate forms are better absorbed. &lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;span style=&quot;color: #1b0c31; font-family: noto-sans, Noto Sans, Helvetica, Arial, sans-serif;&quot;&gt;Magnesium contributes to a reduction of tiredness and fatigue&lt;/span&gt;&lt;/li&gt;
-&lt;li&gt;&lt;span style=&quot;color: #1b0c31; font-family: noto-sans, Noto Sans, Helvetica, Arial, sans-serif;&quot;&gt;Magnesium contributes to normal muscle function&lt;/span&gt;&lt;/li&gt;
-&lt;li&gt;&lt;span style=&quot;color: #1b0c31; font-family: noto-sans, Noto Sans, Helvetica, Arial, sans-serif;&quot;&gt;Magnesium has a role in the process of cell division&lt;/span&gt;&lt;/li&gt;
-&lt;li&gt;&lt;span style=&quot;color: #1b0c31; font-family: noto-sans, Noto Sans, Helvetica, Arial, sans-serif;&quot;&gt;Magnesium contributes to normal psychological function&lt;/span&gt;&lt;/li&gt;
-&lt;li&gt;&lt;span style=&quot;color: #1b0c31; font-family: noto-sans, Noto Sans, Helvetica, Arial, sans-serif;&quot;&gt;Magnesium contributes to normal protein synthesis&lt;/span&gt;&lt;/li&gt;
-&lt;li&gt;&lt;span style=&quot;color: #1b0c31; font-family: noto-sans, Noto Sans, Helvetica, Arial, sans-serif;&quot;&gt;Magnesium contributes to the maintenance of normal bones &amp;amp; teeth&lt;/span&gt;&lt;/li&gt;
-&lt;li&gt;&lt;span style=&quot;color: #1b0c31; font-family: noto-sans, Noto Sans, Helvetica, Arial, sans-serif;&quot;&gt;Magnesium contributes to normal energy-yielding metabolism&lt;/span&gt;&lt;/li&gt;
-&lt;li&gt;&lt;span style=&quot;color: #1b0c31; font-family: noto-sans, Noto Sans, Helvetica, Arial, sans-serif;&quot;&gt;Magnesium contributes to electrolyte balance&lt;/span&gt;&lt;/li&gt;
-&lt;li&gt;&lt;span style=&quot;color: #1b0c31; font-family: noto-sans, Noto Sans, Helvetica, Arial, sans-serif;&quot;&gt;Magnesium contributes to normal functioning of the nervous system&lt;/span&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p style=&quot;color: rgb(27, 12, 49); font-family: noto-sans, 'Noto Sans', Helvetica, Arial, sans-serif;&quot;&gt;&lt;br&gt;&lt;/p&gt;
-&lt;p style=&quot;color: rgb(27, 12, 49); font-family: noto-sans, 'Noto Sans', Helvetica, Arial, sans-serif;&quot;&gt;&lt;i&gt;Optimal Magnesium&lt;/i&gt; offers the best health benefits of magnesium in one simple capsule. Now you can enjoy the best forms of magnesium in one easy capsule!&lt;/p&gt;
-&lt;p style=&quot;color: rgb(27, 12, 49); font-family: noto-sans, 'Noto Sans', Helvetica, Arial, sans-serif;&quot;&gt;&lt;br&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;*Disclaimer: &lt;/b&gt;Our supplements are trusted and selected by practitioners. Legislation limits the information we can share. For complete details, please refer to a medical library.&lt;/p&gt;</description>
+    <description>&lt;p style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;strong&gt;&lt;i&gt;Optimal Magnesium&lt;/i&gt; provides two well-tolerated forms of bioavailable magnesium in one simple capsule. The malate form supports natural energy, while the lysinate-glycinate form supports relaxation and GI comfort.&lt;/strong&gt;&lt;/p&gt;&lt;p style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;i&gt;Optimal Magnesium&lt;/i&gt; is ideal for those seeking the health benefits of magnesium from two different types of magnesium, in one easy-to-take capsule. Each serving provides 150 mg of magnesium in the superior lysinate-glycinate and malate forms.&lt;/p&gt;&lt;p style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;Compared to other types of magnesium (such as magnesium citrate, magnesium oxide, magnesium chloride, magnesium lactate, and magnesium sulfate) the lysinate-glycinate and malate forms are better absorbed. &lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Magnesium contributes to a reduction of tiredness and fatigue&lt;/font&gt;&lt;/li&gt;
+&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Magnesium contributes to normal muscle function&lt;/font&gt;&lt;/li&gt;
+&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Magnesium has a role in the process of cell division&lt;/font&gt;&lt;/li&gt;
+&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Magnesium contributes to normal psychological function&lt;/font&gt;&lt;/li&gt;
+&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Magnesium contributes to normal protein synthesis&lt;/font&gt;&lt;/li&gt;
+&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Magnesium contributes to the maintenance of normal bones &amp;amp; teeth&lt;/font&gt;&lt;/li&gt;
+&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Magnesium contributes to normal energy-yielding metabolism&lt;/font&gt;&lt;/li&gt;
+&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Magnesium contributes to electrolyte balance&lt;/font&gt;&lt;/li&gt;
+&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Magnesium contributes to normal functioning of the nervous system&lt;/font&gt;&lt;/li&gt;
+&lt;/ul&gt;&lt;p style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;br&gt;&lt;/p&gt;&lt;p style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;i&gt;Optimal Magnesium&lt;/i&gt; offers the best health benefits of magnesium in one simple capsule. Now you can enjoy the best forms of magnesium in one easy capsule!&lt;/p&gt;&lt;p style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;br&gt;&lt;/p&gt;&lt;b&gt;*Disclaimer: &lt;/b&gt;Our supplements are trusted and selected by practitioners. Legislation limits the information we can share. For complete details, please refer to a medical library.</description>
     <tags>low_vat_rate</tags>
     <option1>Default Title</option1>
     <option2/>
@@ -24054,8 +24013,8 @@
     <product_type/>
     <sku>QSL_079</sku>
     <barcode>810147500284</barcode>
-    <price>62.12</price>
-    <compare_at_price/>
+    <price>52.80</price>
+    <compare_at_price>62.12</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;h2 class=&quot;&quot;&gt;
@@ -24160,7 +24119,7 @@
     <barcode>793888531468</barcode>
     <price>59.94</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <quantity/>
     <description>&lt;p&gt;&lt;b&gt;Probiotic Support for Pregnancy &amp;amp; Beyond&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Microbiome Labs’ Pregnancy Support is an innovative probiotic-powered blend formulated to support a healthy mother and baby from preconception throughout pregnancy and beyond. by sharing essential beneficial bacteria through breast milk.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;*Disclaimer: &lt;/b&gt;Our supplements are trusted and selected by practitioners. Legislation limits the information we can share. For complete details, please refer to a medical library.&lt;/p&gt;</description>
     <tags>low_vat_rate</tags>
@@ -24386,8 +24345,8 @@
     <product_type/>
     <sku>QSL_008</sku>
     <barcode>653341620002</barcode>
-    <price>44.68</price>
-    <compare_at_price/>
+    <price>37.98</price>
+    <compare_at_price>44.68</compare_at_price>
     <available>true</available>
     <quantity/>
     <description/>
@@ -24417,8 +24376,8 @@
     <product_type/>
     <sku>QSL_080</sku>
     <barcode>810147501267</barcode>
-    <price>88.28</price>
-    <compare_at_price/>
+    <price>75.04</price>
+    <compare_at_price>88.28</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;p data-start=&quot;839&quot; data-end=&quot;1029&quot; class=&quot;&quot;&gt;&lt;strong data-start=&quot;839&quot; data-end=&quot;861&quot;&gt;Liposomal Magtein®&lt;/strong&gt; supports brain health, memory, and relaxation with highly absorbable Magnesium L-threonate delivered via advanced liposomal technology for enhanced cognitive benefits.&lt;/p&gt;</description>
@@ -24511,8 +24470,8 @@
     <product_type/>
     <sku>QSL_017</sku>
     <barcode>653341623003</barcode>
-    <price>98.09</price>
-    <compare_at_price/>
+    <price>83.37</price>
+    <compare_at_price>98.09</compare_at_price>
     <available>true</available>
     <quantity/>
     <description/>
@@ -24610,7 +24569,7 @@
     <product_type/>
     <sku>SH_183</sku>
     <barcode>810007520988</barcode>
-    <price>23.97</price>
+    <price>21.77</price>
     <compare_at_price>25.60</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -24678,8 +24637,8 @@
     <product_type/>
     <sku>QSL_071</sku>
     <barcode>644216049004</barcode>
-    <price>80.65</price>
-    <compare_at_price/>
+    <price>68.55</price>
+    <compare_at_price>80.65</compare_at_price>
     <available>true</available>
     <quantity/>
     <description/>
@@ -24706,8 +24665,8 @@
     <product_type/>
     <sku>QSL_070</sku>
     <barcode>793888084513</barcode>
-    <price>85.01</price>
-    <compare_at_price/>
+    <price>72.26</price>
+    <compare_at_price>85.01</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;p data-mce-fragment=&quot;1&quot; style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;Alongside the liver, our kidneys are responsible for filtering much of the toxins that we are exposed to throughout our lives. However, supporting kidney health is an often overlooked aspect of detoxification putting our delicate kidneys at risk of irreparable damage.&lt;/p&gt;&lt;p data-mce-fragment=&quot;1&quot; style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt; Kidney Care was developed to intentionally target the health and regeneration of the kidneys. Our proprietary blend of botanicals and nutraceuticals includes Astragaloside IV extract, Zhu Ling, Goldenrod, Dandelion Leaf, He Shou Wu root, Fu Ling, and Ferulic Acid to support healthy kidney function, drainage, and improved detoxification.&lt;/p&gt;&lt;p data-mce-fragment=&quot;1&quot; style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;span data-mce-fragment=&quot;1&quot;&gt;Nanoemulsified for fast-acting absorption and effect, this powerful formula may be used on its own for targeted kidney support or with Quicksilver's &lt;/span&gt;&lt;a href=&quot;https://amritanutrition.com/products/pushcatch-liver-detox-pack&quot; title=&quot;PushCatch Liver Detox&quot; style=&quot;text-decoration: none; color: rgb(133, 53, 212);&quot;&gt;PushCatch Liver Detox®&lt;/a&gt;&lt;span data-mce-fragment=&quot;1&quot;&gt; for a complete liver and kidney detoxification protocol.&lt;/span&gt;&lt;/p&gt;</description>
@@ -24734,8 +24693,8 @@
     <product_type/>
     <sku>QSL_060</sku>
     <barcode>644216048403</barcode>
-    <price>23.97</price>
-    <compare_at_price/>
+    <price>20.37</price>
+    <compare_at_price>23.97</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;p&gt;&lt;/p&gt;&lt;h4 class=&quot;a-size-large a-spacing-none&quot; style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;span id=&quot;productTitle&quot; class=&quot;a-size-large product-title-word-break&quot;&gt;Immune Support Liquid Zinc Supplement with Quercetin – ‘Throat Coat’ with Liposomal Absorption Technology (0.9oz / 27ml)&lt;/span&gt;&lt;/h4&gt;&lt;span style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif; letter-spacing: 0px;'&gt;A highly bioavailable zinc-based spray designed to provide immune support in the throat. Zinc combined with quercetin, luteolin, and propolis helps increase zinc levels in the throat. Perfect for travel, seasonal exposures, and year-round fortification of defenses.&lt;/span&gt;&lt;p&gt;&lt;/p&gt;&lt;ul&gt;
@@ -24773,8 +24732,8 @@
     <product_type/>
     <sku>QSL_072</sku>
     <barcode>793888084414</barcode>
-    <price>79.56</price>
-    <compare_at_price/>
+    <price>67.62</price>
+    <compare_at_price>79.56</compare_at_price>
     <available>true</available>
     <quantity/>
     <description/>
@@ -25363,8 +25322,8 @@
     <product_type/>
     <sku>QSL_081</sku>
     <barcode>653341620507</barcode>
-    <price>75.20</price>
-    <compare_at_price/>
+    <price>63.92</price>
+    <compare_at_price>75.20</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;p&gt;&lt;strong data-start=&quot;943&quot; data-end=&quot;980&quot;&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p style=&quot;&quot;&gt;&lt;span style=&quot;font-family: noto-sans;&quot;&gt;Liposomal EDTA with R-Lipoic Acid is a highly absorbable form of the universal chelating agent,ethylenediaminetetraacetic acid (EDTA), delivered together with R-lipoic acid.&lt;/span&gt;&lt;/p&gt;&lt;ul style=&quot;&quot;&gt;
@@ -25627,8 +25586,8 @@
     <product_type/>
     <sku>QSL_082</sku>
     <barcode>752830969094</barcode>
-    <price>34.87</price>
-    <compare_at_price/>
+    <price>29.64</price>
+    <compare_at_price>34.87</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;h2 class=&quot;&quot;&gt;H2 Elite® 30 Tablets&lt;/h2&gt;&lt;h3 class=&quot;&quot; style=&quot;letter-spacing: normal; color: rgb(124, 115, 135);&quot;&gt;Molecular Hydrogen&lt;/h3&gt;&lt;p&gt;H2 Elite delivers molecular hydrogen. This fast-dissolving tablet creates a refreshing, lightly effervescent drink.&lt;/p&gt;&lt;p&gt;Why H2 Elite?&lt;/p&gt;&lt;ul&gt;
@@ -26000,8 +25959,8 @@
     <product_type/>
     <sku>QSL_083</sku>
     <barcode>810147501342</barcode>
-    <price>63.21</price>
-    <compare_at_price/>
+    <price>53.73</price>
+    <compare_at_price>63.21</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;p&gt;GLP-1 Amplifier is a plant-based food supplement formulated to deliver a unique combination of botanicals and phytonutrients to complement a balanced daily nutrition routine. It features a targeted liquid blend of phytonutrients, including berberine, cinnamon bark oil, diindolylmethane (DIM), milk thistle seed extract, quercetin dihydrate, and resveratrol. &lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Cinnamon bark oil is a traditional spice that naturally contributes to normal glucose metabolism and helps maintain a healthy blood sugar level*. This is paired with milk thistle seed extract, which naturally contributes to maintaining the detoxifying potential of the liver, supports general digestive comfort, and contributes to maintain a healthy blood sugar level*. &lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Quicksilver Advantage&lt;/b&gt;&lt;/p&gt;&lt;p&gt;GLP-1 Amplifier uses an advanced nanoemulsion delivery system technology designed to optimize the physical stability and structural uniformness of these bioactive phytocompounds in a convenient liquid format. The rapid dispersibility of these highly soluble plant extracts ensures effortless integration into water or your favorite beverages. &lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;*Health claim pending European approval.&lt;/i&gt;&lt;/p&gt;</description>
@@ -26145,8 +26104,8 @@
     <product_type/>
     <sku>NUR_33</sku>
     <barcode>628747620314</barcode>
-    <price>28.33</price>
-    <compare_at_price/>
+    <price>24.08</price>
+    <compare_at_price>28.33</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;p&gt;Glutamine is an amino acid. &lt;span style=&quot;letter-spacing: 0px;&quot;&gt;L-Glutamine supplementation ensures that sufficient levels of glutamine are maintained within cells&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;letter-spacing: 0px;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/p&gt;&lt;b&gt;*Disclaimer: &lt;/b&gt;Our supplements are trusted and selected by practitioners. Legislation limits the information we can share. For complete details, please refer to a medical library.</description>
@@ -26262,7 +26221,7 @@
     <barcode>708118013393</barcode>
     <price>37.05</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <quantity/>
     <description>&lt;div style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;b&gt;Vaginal suppositories for microbial balance.&lt;/b&gt;&lt;/div&gt;&lt;div style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;
 &lt;p style=&quot;margin-bottom: 10px; color: rgb(56, 56, 56); font-family: Lato, sans-serif; font-size: 16px;&quot;&gt;&lt;span style=&quot;font-family: sans-serif; font-size: 12px;&quot;&gt;A multi-species probiotic blend formulated for intravaginal use, and from the brand you trust for female care needs. Formulated by Dr. Tori Hudson with the probiotic species relevant to overall vaginal balance and vibrance. Each capsule contains only 2 billion microorganisms, making them safe to insert daily, or as advised.&lt;/span&gt;&lt;/p&gt;
@@ -26430,7 +26389,7 @@
     <barcode>693465552117</barcode>
     <price>27.17</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <quantity/>
     <description>&lt;p style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;span style=&quot;font-family: sans-serif;&quot;&gt;Today’s active lifestyles and changing dietary practices often lead to nutrient deficiencies, lower energy levels, and poor health trajectories.&lt;/span&gt;&lt;/p&gt;&lt;p style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;span style=&quot;font-family: sans-serif;&quot;&gt;The 2020 USDA Dietary Guidelines found on average 30% of the US population have nutrient intake gaps and are at risk of at least one vitamin or mineral deficiency.&lt;/span&gt;&lt;br data-mce-fragment=&quot;1&quot; style='box-sizing: inherit; border-width: 0px; border-style: solid; border-color: currentcolor; --tw-shadow: 0 0 rgba(0,0,0,0); --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgba(59, 130, 246, .5); --tw-ring-offset-shadow: 0 0 rgba(0,0,0,0); --tw-ring-shadow: 0 0 rgba(0,0,0,0); margin: 0px; padding: 0px; font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 16px;'&gt;&lt;br data-mce-fragment=&quot;1&quot; style='box-sizing: inherit; border-width: 0px; border-style: solid; border-color: currentcolor; --tw-shadow: 0 0 rgba(0,0,0,0); --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgba(59, 130, 246, .5); --tw-ring-offset-shadow: 0 0 rgba(0,0,0,0); --tw-ring-shadow: 0 0 rgba(0,0,0,0); margin: 0px; padding: 0px; font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 16px;'&gt;&lt;span style=&quot;box-sizing: inherit; border-width: 0px; border-style: solid; border-color: currentcolor; --tw-shadow: 0 0 rgba(0,0,0,0); --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgba(59, 130, 246, .5); --tw-ring-offset-shadow: 0 0 rgba(0,0,0,0); --tw-ring-shadow: 0 0 rgba(0,0,0,0); margin: 0px; padding: 0px; font-weight: bolder; font-family: sans-serif;&quot;&gt;Vital Nutrients Once Daily Multivitamin &lt;/span&gt;&lt;span style=&quot;font-family: sans-serif;&quot;&gt;is a clean and easy-to-take, one-per-day multivitamin specifically formulated to provide essential nutrients needed for a healthy lifestyle and help fill the nutrient gaps in the daily diet. Once Daily is a completely vegan formula, even including vegan vitamin D.&lt;/span&gt;&lt;br data-mce-fragment=&quot;1&quot; style='box-sizing: inherit; border-width: 0px; border-style: solid; border-color: currentcolor; --tw-shadow: 0 0 rgba(0,0,0,0); --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgba(59, 130, 246, .5); --tw-ring-offset-shadow: 0 0 rgba(0,0,0,0); --tw-ring-shadow: 0 0 rgba(0,0,0,0); margin: 0px; padding: 0px; font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 16px;'&gt;&lt;br data-mce-fragment=&quot;1&quot; style='box-sizing: inherit; border-width: 0px; border-style: solid; border-color: currentcolor; --tw-shadow: 0 0 rgba(0,0,0,0); --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgba(59, 130, 246, .5); --tw-ring-offset-shadow: 0 0 rgba(0,0,0,0); --tw-ring-shadow: 0 0 rgba(0,0,0,0); margin: 0px; padding: 0px; font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 16px;'&gt;&lt;span style=&quot;font-family: sans-serif;&quot;&gt;This single-capsule serving is designed for overall wellness and contains 19 vitamins and minerals as well as additional nutrients for cellular energy, eye health, and antioxidant support for heart health.&lt;/span&gt;&lt;/p&gt;</description>
     <tags>low_vat_rate</tags>
@@ -27203,8 +27162,8 @@
     <product_type/>
     <sku>SH_184</sku>
     <barcode>810007520957</barcode>
-    <price>34.32</price>
-    <compare_at_price/>
+    <price>29.18</price>
+    <compare_at_price>34.32</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;p&gt;Multivitamin One Sensitive includes vitamin A, vitamin D, vitamin E, riboflavin, niacin, vitamin B6, biotin, and pantothenic acid, each of which contributes to normal energy-yielding metabolism, alongside zinc, selenium, chromium, and molybdenum. Riboflavin, niacin, and biotin also contribute to the maintenance of normal skin, and vitamin A and zinc to the normal function of the immune system. Vitamin E contributes to the protection of cells from oxidative stress. Vitamin K2 contributes to normal blood clotting and the maintenance of normal bones.&lt;/p&gt;&lt;p&gt;Folate, vitamin B12, copper, manganese, and calcium aren't included, giving you the flexibility to add your preferred form, dose, and timing of each alongside this foundational formula. The formula is also free from added herbs or botanicals, in a vegetarian capsule.&lt;/p&gt;</description>
@@ -27910,8 +27869,8 @@
     <product_type/>
     <sku>SH_173</sku>
     <barcode>810007521817</barcode>
-    <price>59.94</price>
-    <compare_at_price/>
+    <price>50.95</price>
+    <compare_at_price>59.94</compare_at_price>
     <available>false</available>
     <quantity/>
     <description>&lt;div&gt;&lt;b&gt;Glutathione Plus Lozenge&lt;/b&gt;&lt;/div&gt;&lt;div&gt;In today’s environment, we are exposed to a variety of external factors such as air pollution, household products, and certain dietary elements. Glutathione Plus Lozenge is a scientifically formulated supplement designed to complement your body’s natural processes and support healthy glutathione levels as part of your overall wellness routine.&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;
@@ -28739,8 +28698,8 @@
     <product_type/>
     <sku>QSL_075</sku>
     <barcode>810147500499</barcode>
-    <price>43.59</price>
-    <compare_at_price/>
+    <price>37.05</price>
+    <compare_at_price>43.59</compare_at_price>
     <available>true</available>
     <quantity/>
     <description/>
@@ -28773,8 +28732,8 @@
     <product_type/>
     <sku>QSL_074</sku>
     <barcode>810147500321</barcode>
-    <price>46.86</price>
-    <compare_at_price/>
+    <price>39.83</price>
+    <compare_at_price>46.86</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;div&gt;
@@ -28949,8 +28908,8 @@
     <product_type/>
     <sku>NUR_43</sku>
     <barcode>628747434140</barcode>
-    <price>47.95</price>
-    <compare_at_price/>
+    <price>40.76</price>
+    <compare_at_price>47.95</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;p class=&quot;pf0&quot; style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif; text-align: justify;'&gt;&lt;span class=&quot;cf0&quot;&gt;&lt;b&gt;&lt;span style=&quot;font-family: noto-sans;&quot;&gt;New Roots Herbal GI-Repair&lt;/span&gt;&lt;/b&gt;&lt;span style=&quot;font-family: noto-sans;&quot;&gt; is a synergistic formula of key evidence-based nutraceuticals that may help promote gastrointestinal health. With plants that help maintain the health of the mucous membranes of the digestive system.&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;&lt;ul&gt;
@@ -29037,11 +28996,15 @@
     <product_type/>
     <sku>NUR_45</sku>
     <barcode>628747433877</barcode>
-    <price>34.87</price>
-    <compare_at_price/>
+    <price>29.64</price>
+    <compare_at_price>34.87</compare_at_price>
     <available>true</available>
     <quantity/>
-    <description>&lt;p&gt;&lt;span style='font-family: &quot;Noto Sans&quot;;'&gt;﻿&lt;/span&gt;&lt;span class=&quot;cf0&quot; style=&quot;color: rgb(27, 12, 49); text-align: justify; letter-spacing: 0px; font-family: noto-sans;&quot;&gt;&lt;b&gt;Saffron &lt;/b&gt;is a spice derived from the dried stigmas and styles of the Crocus sativus flower. The main bioactive compounds in saffron stigmas are: &lt;/span&gt;&lt;span class=&quot;cf0&quot; style=&quot;color: rgb(27, 12, 49); text-align: justify; letter-spacing: 0px; font-family: noto-sans;&quot;&gt;crocins&lt;/span&gt;&lt;span class=&quot;cf0&quot; style=&quot;color: rgb(27, 12, 49); text-align: justify; letter-spacing: 0px; font-family: noto-sans;&quot;&gt;, crocetin, picrocrocin and &lt;/span&gt;&lt;span class=&quot;cf0&quot; style=&quot;color: rgb(27, 12, 49); text-align: justify; letter-spacing: 0px; font-family: noto-sans;&quot;&gt;safranal&lt;/span&gt;&lt;span class=&quot;cf0&quot; style=&quot;color: rgb(27, 12, 49); text-align: justify; letter-spacing: 0px; font-family: noto-sans;&quot;&gt;. In addition, saffron also contains other active components such as carotenoids, zeaxanthin, lycopene, beta-carotene and polysaccharides. Saffron, in addition to its culinary use, has been used in traditional medicine, among other uses, to promote a healthy mood balance.&lt;/span&gt;&lt;br&gt;&lt;/p&gt;&lt;p style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;/p&gt;&lt;p style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif; text-align: justify;'&gt;&lt;span class=&quot;cf0&quot; style=&quot;font-family: noto-sans;&quot;&gt;New Roots Herbal Saffron provides clinically studied saffron (Crocus sativus) stigmas extract (&lt;/span&gt;&lt;span class=&quot;cf0&quot; style=&quot;font-family: noto-sans;&quot;&gt;affron&lt;/span&gt;&lt;span class=&quot;cf0&quot; style=&quot;font-family: noto-sans;&quot;&gt;™) of the highest quality. Our saffron extract is standardised to 3.5% &lt;/span&gt;&lt;span class=&quot;cf0&quot; style=&quot;font-family: noto-sans;&quot;&gt;Lepticrosalides&lt;/span&gt;&lt;span class=&quot;cf0&quot; style=&quot;font-family: noto-sans;&quot;&gt;®, by HPLC. &lt;/span&gt;&lt;span class=&quot;cf0&quot; style=&quot;font-family: noto-sans;&quot;&gt;Lepticrosalides&lt;/span&gt;&lt;span class=&quot;cf0&quot; style=&quot;font-family: noto-sans;&quot;&gt;® is a patented combination of the active substances in saffron: crocin, &lt;/span&gt;&lt;span class=&quot;cf0&quot; style=&quot;font-family: noto-sans;&quot;&gt;safranal&lt;/span&gt;&lt;span class=&quot;cf0&quot; style=&quot;font-family: noto-sans;&quot;&gt; and picrocrocin.&lt;/span&gt;&lt;/p&gt;&lt;p style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;/p&gt;&lt;p style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif; text-align: justify;'&gt;&lt;span class=&quot;cf0&quot; style=&quot;font-family: noto-sans;&quot;&gt;The quality of &lt;/span&gt;&lt;span class=&quot;cf0&quot; style=&quot;font-family: noto-sans;&quot;&gt;affron&lt;/span&gt;&lt;span class=&quot;cf0&quot; style=&quot;font-family: noto-sans;&quot;&gt;® lies in its origins, cultivated in fields in Castilla-La Mancha, the selection of the Crocus sativus L. species and the exclusive patented low-temperature extraction process that allows the bioactive compounds to be preserved at a minimal energy cost.&lt;/span&gt;&lt;/p&gt;&lt;p style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;/p&gt;&lt;p style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif; text-align: justify;'&gt;&lt;br&gt;&lt;/p&gt;&lt;p style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif; text-align: justify;'&gt;&lt;span class=&quot;cf0&quot; style=&quot;font-family: noto-sans;&quot;&gt;Vegan. Ovo-lactovegetarian. Gluten free. Dairy free.&lt;/span&gt;&lt;/p&gt;&lt;p style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif; text-align: justify;'&gt;&lt;span class=&quot;cf0&quot; style=&quot;font-family: noto-sans;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/p&gt;&lt;span style=&quot;font-family: noto-sans;&quot;&gt;&lt;b&gt;*Disclaimer: &lt;/b&gt;Our supplements are trusted and selected by practitioners. Legislation limits the information we can share. For complete details, please refer to a medical library.&lt;/span&gt;</description>
+    <description>&lt;p&gt;&lt;span style='font-family: &quot;Noto Sans&quot;;'&gt;﻿&lt;/span&gt;&lt;span class=&quot;cf0&quot; style=&quot;color: rgb(27, 12, 49); text-align: justify; letter-spacing: 0px; font-family: noto-sans;&quot;&gt;&lt;b&gt;Saffron &lt;/b&gt;is a spice derived from the dried stigmas and styles of the Crocus sativus flower. The main bioactive compounds in saffron stigmas are: &lt;/span&gt;&lt;span class=&quot;cf0&quot; style=&quot;color: rgb(27, 12, 49); text-align: justify; letter-spacing: 0px; font-family: noto-sans;&quot;&gt;crocins&lt;/span&gt;&lt;span class=&quot;cf0&quot; style=&quot;color: rgb(27, 12, 49); text-align: justify; letter-spacing: 0px; font-family: noto-sans;&quot;&gt;, crocetin, picrocrocin and &lt;/span&gt;&lt;span class=&quot;cf0&quot; style=&quot;color: rgb(27, 12, 49); text-align: justify; letter-spacing: 0px; font-family: noto-sans;&quot;&gt;safranal&lt;/span&gt;&lt;span class=&quot;cf0&quot; style=&quot;color: rgb(27, 12, 49); text-align: justify; letter-spacing: 0px; font-family: noto-sans;&quot;&gt;. In addition, saffron also contains other active components such as carotenoids, zeaxanthin, lycopene, beta-carotene and polysaccharides. Saffron, in addition to its culinary use, has been used in traditional medicine, among other uses, to promote a healthy mood balance.&lt;/span&gt;&lt;br&gt;&lt;/p&gt;&lt;p style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;/p&gt;&lt;p style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif; text-align: justify;'&gt;&lt;span class=&quot;cf0&quot; style=&quot;font-family: noto-sans;&quot;&gt;New Roots Herbal Saffron provides clinically studied saffron (Crocus sativus) stigmas extract (&lt;/span&gt;&lt;span class=&quot;cf0&quot; style=&quot;font-family: noto-sans;&quot;&gt;affron&lt;/span&gt;&lt;span class=&quot;cf0&quot; style=&quot;font-family: noto-sans;&quot;&gt;™) of the highest quality. Our saffron extract is standardised to 3.5% &lt;/span&gt;&lt;span class=&quot;cf0&quot; style=&quot;font-family: noto-sans;&quot;&gt;Lepticrosalides&lt;/span&gt;&lt;span class=&quot;cf0&quot; style=&quot;font-family: noto-sans;&quot;&gt;®, by HPLC. &lt;/span&gt;&lt;span class=&quot;cf0&quot; style=&quot;font-family: noto-sans;&quot;&gt;Lepticrosalides&lt;/span&gt;&lt;span class=&quot;cf0&quot; style=&quot;font-family: noto-sans;&quot;&gt;® is a patented combination of the active substances in saffron: crocin, &lt;/span&gt;&lt;span class=&quot;cf0&quot; style=&quot;font-family: noto-sans;&quot;&gt;safranal&lt;/span&gt;&lt;span class=&quot;cf0&quot; style=&quot;font-family: noto-sans;&quot;&gt; and picrocrocin.&lt;/span&gt;&lt;/p&gt;&lt;p style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;/p&gt;&lt;p style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif; text-align: justify;'&gt;&lt;span class=&quot;cf0&quot; style=&quot;font-family: noto-sans;&quot;&gt;The quality of &lt;/span&gt;&lt;span class=&quot;cf0&quot; style=&quot;font-family: noto-sans;&quot;&gt;affron&lt;/span&gt;&lt;span class=&quot;cf0&quot; style=&quot;font-family: noto-sans;&quot;&gt;® lies in its origins, cultivated in fields in Castilla-La Mancha, the selection of the Crocus sativus L. species and the exclusive patented low-temperature extraction process that allows the bioactive compounds to be preserved at a minimal energy cost.&lt;/span&gt;&lt;/p&gt;&lt;p style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;/p&gt;&lt;p style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif; text-align: justify;'&gt;&lt;br&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li style=&quot;text-align: justify;&quot;&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Saffron contributes to emotional balance, helps to support the relaxation and maintain a positive mood.&lt;span style=&quot;white-space: pre;&quot;&gt;	&lt;/span&gt;Health claim ID 2038 pending European approval.&lt;/font&gt;&lt;/li&gt;
+&lt;li style=&quot;text-align: justify;&quot;&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Saffron helps to maintain good comfort before and during menstrual cycle&lt;span style=&quot;white-space:pre&quot;&gt;	&lt;/span&gt;Health claim ID 2251 pending European approval.&lt;/font&gt;&lt;/li&gt;
+&lt;li style=&quot;text-align: justify;&quot;&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Saffron stimulates the libido, improves erection, contributes to the increase of sperm volume and relaxes muscles&lt;span style=&quot;white-space: pre;&quot;&gt;	&lt;/span&gt;Health claim ID 2427 pending European approval.&lt;/font&gt;&lt;/li&gt;
+&lt;/ul&gt;&lt;p style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif; text-align: justify;'&gt;&lt;br&gt;&lt;/p&gt;&lt;p style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;/p&gt;&lt;p style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif; text-align: justify;'&gt;&lt;span class=&quot;cf0&quot; style=&quot;font-family: noto-sans;&quot;&gt;Vegan. Ovo-lactovegetarian. Gluten free. Dairy free.&lt;/span&gt;&lt;/p&gt;&lt;p style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif; text-align: justify;'&gt;&lt;span class=&quot;cf0&quot; style=&quot;font-family: noto-sans;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/p&gt;&lt;span style=&quot;font-family: noto-sans;&quot;&gt;&lt;b&gt;*Disclaimer: &lt;/b&gt;Our supplements are trusted and selected by practitioners. Legislation limits the information we can share. For complete details, please refer to a medical library.&lt;/span&gt;</description>
     <tags>low_vat_rate</tags>
     <option1>Default Title</option1>
     <option2/>
@@ -29065,8 +29028,8 @@
     <product_type/>
     <sku>NUR_44</sku>
     <barcode>628747427128</barcode>
-    <price>51.27</price>
-    <compare_at_price/>
+    <price>43.58</price>
+    <compare_at_price>51.27</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;p&gt;OvaPress is a food supplement with myo-inositol, L-citrulline and acetyl-L-carnitine, combined with zinc, folate and chromium, in a powder to dissolve in water or juice.&lt;/p&gt;&lt;p&gt;Zinc contributes to normal fertility and reproduction, to normal carbohydrate metabolism and has a role in the process of cell division. Folate also has a role in the process of cell division. Chromium contributes to the maintenance of normal blood glucose levels.&lt;/p&gt;</description>
@@ -29096,8 +29059,8 @@
     <product_type/>
     <sku>SH_185</sku>
     <barcode>810007521107</barcode>
-    <price>54.16</price>
-    <compare_at_price>50.13</compare_at_price>
+    <price>46.04</price>
+    <compare_at_price>54.16</compare_at_price>
     <available>false</available>
     <quantity/>
     <description>&lt;p style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;strong&gt;&lt;i&gt;Optimal PC&lt;/i&gt; softgels provide 800 mg of soy-free phospholipids from non-GMO sunflower lecithin.&lt;/strong&gt;&lt;/p&gt;&lt;p style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;br&gt;&lt;/p&gt;&lt;li&gt;
@@ -29345,8 +29308,8 @@
     <product_type/>
     <sku>NUR_46</sku>
     <barcode>0628747419468</barcode>
-    <price>24.15</price>
-    <compare_at_price/>
+    <price>20.54</price>
+    <compare_at_price>24.15</compare_at_price>
     <available>false</available>
     <quantity/>
     <description>&lt;p&gt;&lt;span class=&quot;cf0&quot;&gt;Melatonin is a hormone naturally synthesised by our body from tryptophan and serotonin, the concentrations of which decrease with age. Melatonin release follows a circadian rhythm: it increases in darkness and decreases in light.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;span class=&quot;cf0&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span class=&quot;cf0&quot;&gt;Our liquid melatonin is easy to administer, easy to dose and quickly absorbed, providing 1 mg of melatonin per 9 drops.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;span class=&quot;cf0&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span class=&quot;cf0&quot;&gt;HEALTH CLAIMS (EU Regulation 432/2012): Melatonin contributes to the alleviation of subjective feelings of jet lag with a minimum intake of 0,5 mg to be taken close to bedtime on the first day of travel and on the following few days after arrival at the destination; and to the reduction of time taken to fall asleep by consuming 1 mg of melatonin close to bedtime.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;span class=&quot;cf0&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span class=&quot;cf0&quot;&gt;Vegan. Ovo-lactovegetarian. Gluten free. Dairy free.&lt;/span&gt;&lt;/p&gt;</description>
@@ -29423,9 +29386,9 @@
     <product_type/>
     <sku>SH_186</sku>
     <barcode>810007520445</barcode>
-    <price>56.51</price>
-    <compare_at_price/>
-    <available>true</available>
+    <price>48.03</price>
+    <compare_at_price>56.51</compare_at_price>
+    <available>false</available>
     <quantity/>
     <description>&lt;p&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;&lt;b&gt;&lt;i&gt;DAO Enzyme (formerly Histamine Digest™)&lt;/i&gt;&lt;/b&gt;&lt;/font&gt;&lt;strong style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;i&gt; - you may receive the old packaging, no change in formulation.&lt;/i&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;strong&gt;&lt;i&gt;Histamine Digest&lt;/i&gt; contains a patented enzyme formula featuring diamine oxidase (DAO).&lt;/strong&gt;&lt;/p&gt;&lt;p style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;Normally, an enzyme in your gut breaks down histamine from your diet. This enzyme is called Diamine Oxidase or DAO. &lt;span data-mce-fragment=&quot;1&quot;&gt;Some people, due to genetics or other factors, do not produce enough DAO enzymes. As a result, they may experience uncomfortable symptoms when eating high-histamine foods.&lt;/span&gt;&lt;/p&gt;&lt;p style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;span data-mce-fragment=&quot;1&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/p&gt;&lt;b&gt;*Disclaimer: &lt;/b&gt;Our supplements are trusted and selected by practitioners. Legislation limits the information we can share. For complete details, please refer to a medical library.</description>
     <tags>low_vat_rate</tags>
@@ -29494,8 +29457,8 @@
     <product_type/>
     <sku>NUR_47</sku>
     <barcode>0628747602068</barcode>
-    <price>93.09</price>
-    <compare_at_price/>
+    <price>79.12</price>
+    <compare_at_price>93.09</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>&lt;p style='margin-bottom: 1rem; color: rgb(51, 51, 51); font-family: &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size: 14px;'&gt;A food supplement consisting of a combination of 8 high quality &lt;span style=&quot;font-weight: 700;&quot;&gt;plant extracts&lt;/span&gt; such as milk thistle (80% silymarin), beetroot, black radish, turmeric (95% curcuminoids), dandelion (3% flavonoids) artichoke leaves (5% cynarine), schizandra (9% schisandrins) and reishi (30% beta-glucans).&lt;/p&gt;&lt;p class=&quot;MsoNoSpacing&quot; style='margin-bottom: 1rem; color: rgb(51, 51, 51); font-family: &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size: 14px; text-align: justify;'&gt;&lt;span style=&quot;font-weight: 700;&quot;&gt;&lt;span lang=&quot;EN-US&quot; style=&quot;font-size: 10pt;&quot;&gt;HEALTH CLAIMS (EU Regulation 432/2012): &lt;/span&gt;&lt;/span&gt;&lt;em&gt;&lt;span lang=&quot;EN-US&quot; style=&quot;font-size: 10pt;&quot;&gt;Milk thistle, dandelion, artichoke, turmeric, and schizandra are plants which help maintain the health of the &lt;span style=&quot;font-weight: 700;&quot;&gt;liver&lt;/span&gt;. Artichoke contributes to &lt;span style=&quot;font-weight: 700;&quot;&gt;intestinal&lt;/span&gt; comfort, and curcumin helps reduce the inflammation and &lt;span style=&quot;font-weight: 700;&quot;&gt;oxidative stress&lt;/span&gt;.&lt;/span&gt;&lt;/em&gt;&lt;/p&gt;&lt;p style='color: rgb(51, 51, 51); font-family: &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size: 14px;'&gt;&lt;span style=&quot;font-weight: 700;&quot;&gt;Vegan. Ovo-lactovegetarian. Gluten free. Dairy free.&lt;/span&gt;&lt;/p&gt;</description>
@@ -30138,8 +30101,8 @@
     <product_type/>
     <sku>SH_189</sku>
     <barcode>810007520902</barcode>
-    <price>46.86</price>
-    <compare_at_price/>
+    <price>39.83</price>
+    <compare_at_price>46.86</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>Multivitamin One Chewable delivers a high-quality, great-tasting chewable multivitamin for adults, providing well-absorbed forms of essential vitamins, minerals, and trace elements in a convenient 1-per-day formula. Designed by Dr. Ben Lynch with bioavailability in mind, it features methylated nutrients such as folate as 5-MTHF (methylfolate) and vitamin B12 as methylcobalamin and adenosylcobalamin—active forms that support healthy methylation and homocysteine levels.†This comprehensive formula also includes chelated minerals and antioxidant support, with higher potencies of vitamins C and E than typically found in chewable multivitamins, plus lutein and zeaxanthin for eye and vision support—especially helpful with increased screen exposure.†Multivitamin One Chewable supports immune function, energy production, antioxidant defenses, cardiovascular health, nerve and muscle function, and overall daily nutritional foundation.† It is gluten-free and made without GMO markers, artificial colors, artificial flavors, preservatives, or magnesium stearate.</description>
@@ -31961,8 +31924,8 @@
     <product_type/>
     <sku>SH_190</sku>
     <barcode>810007529257</barcode>
-    <price>56.46</price>
-    <compare_at_price/>
+    <price>47.99</price>
+    <compare_at_price>56.46</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>Over 70% of your body's water is found inside your cells.1 Optimal Electrolyte is a uniquely formulated electrolyte designed to support healthy intracellular hydration. The intracellular hydration is made possible due to the higher ratio of potassium to sodium, added creatine and taurine along with the PeakATP.†</description>
@@ -32001,8 +31964,8 @@
     <product_type/>
     <sku>SH_191</sku>
     <barcode>810007529264</barcode>
-    <price>56.46</price>
-    <compare_at_price/>
+    <price>47.99</price>
+    <compare_at_price>56.46</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>Over 70% of your body's water is found inside your cells.1 Optimal Electrolyte is a uniquely formulated electrolyte designed to support healthy intracellular hydration. The intracellular hydration is made possible due to the higher ratio of potassium to sodium, added creatine and taurine along with the PeakATP.†</description>
@@ -32041,8 +32004,8 @@
     <product_type/>
     <sku>SH_192</sku>
     <barcode>810007529240</barcode>
-    <price>56.46</price>
-    <compare_at_price/>
+    <price>47.99</price>
+    <compare_at_price>56.46</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>Over 70% of your body's water is found inside your cells.1 Optimal Electrolyte is a uniquely formulated electrolyte designed to support healthy intracellular hydration. The intracellular hydration is made possible due to the higher ratio of potassium to sodium, added creatine and taurine along with the PeakATP.†</description>
@@ -32206,7 +32169,7 @@
     <product_type/>
     <sku>NUA_01</sku>
     <barcode>8437009953167</barcode>
-    <price>62.77</price>
+    <price>70.62</price>
     <compare_at_price>78.47</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -32254,7 +32217,7 @@
     <product_type/>
     <sku>NUA_06</sku>
     <barcode>8437009953099</barcode>
-    <price>33.13</price>
+    <price>37.27</price>
     <compare_at_price>41.41</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -32295,7 +32258,7 @@
     <product_type/>
     <sku>NUA_03</sku>
     <barcode>8437009953211</barcode>
-    <price>23.53</price>
+    <price>35.31</price>
     <compare_at_price>39.23</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -32326,7 +32289,7 @@
     <product_type/>
     <sku>NUA_17</sku>
     <barcode>8437009953402</barcode>
-    <price>33.13</price>
+    <price>37.27</price>
     <compare_at_price>41.41</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -32367,7 +32330,7 @@
     <product_type/>
     <sku>NUA_15</sku>
     <barcode>8437009953372</barcode>
-    <price>25.28</price>
+    <price>28.44</price>
     <compare_at_price>31.60</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -32398,7 +32361,7 @@
     <product_type/>
     <sku>NUA_13</sku>
     <barcode>8437009953495</barcode>
-    <price>27.89</price>
+    <price>31.38</price>
     <compare_at_price>34.87</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -32438,7 +32401,7 @@
     <product_type/>
     <sku>NUA_12</sku>
     <barcode>8437009953419</barcode>
-    <price>25.28</price>
+    <price>28.44</price>
     <compare_at_price>31.60</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -32469,7 +32432,7 @@
     <product_type/>
     <sku>NUA_05</sku>
     <barcode>8437009953426</barcode>
-    <price>37.49</price>
+    <price>42.17</price>
     <compare_at_price>46.86</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -32497,7 +32460,7 @@
     <product_type/>
     <sku>NUA_16</sku>
     <barcode>8437009953389</barcode>
-    <price>49.69</price>
+    <price>55.91</price>
     <compare_at_price>62.12</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -32528,7 +32491,7 @@
     <product_type/>
     <sku>NUA_11</sku>
     <barcode>8437009953457</barcode>
-    <price>27.02</price>
+    <price>30.40</price>
     <compare_at_price>33.78</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -32559,7 +32522,7 @@
     <product_type/>
     <sku>NUA_10</sku>
     <barcode>8437009953433</barcode>
-    <price>27.89</price>
+    <price>31.38</price>
     <compare_at_price>34.87</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -32590,7 +32553,7 @@
     <product_type/>
     <sku>NUA_08</sku>
     <barcode>8437009953303</barcode>
-    <price>27.02</price>
+    <price>30.40</price>
     <compare_at_price>33.78</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -32621,7 +32584,7 @@
     <product_type/>
     <sku>NUA_19</sku>
     <barcode>8437009953051</barcode>
-    <price>30.51</price>
+    <price>34.32</price>
     <compare_at_price>38.14</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -32652,7 +32615,7 @@
     <product_type/>
     <sku>NUA_20</sku>
     <barcode>8437009953273</barcode>
-    <price>37.49</price>
+    <price>42.17</price>
     <compare_at_price>46.86</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -32680,9 +32643,9 @@
     <product_type/>
     <sku>NUA_07</sku>
     <barcode>8437009953341</barcode>
-    <price>70.62</price>
+    <price>79.45</price>
     <compare_at_price>88.28</compare_at_price>
-    <available>true</available>
+    <available>false</available>
     <quantity/>
     <description>&lt;p data-start=&quot;47&quot; data-end=&quot;228&quot;&gt;&lt;strong data-start=&quot;47&quot; data-end=&quot;228&quot;&gt;NuaEPA® 1200 is a food supplement providing a highly concentrated source of omega-3 fatty acids, with eicosapentaenoic acid (EPA) as the main component, in softgel capsule form.&lt;/strong&gt;&lt;/p&gt;&lt;p data-start=&quot;230&quot; data-end=&quot;454&quot;&gt;Each softgel contains a high proportion of omega-3 fatty acids, with EPA representing the predominant component. The formulation delivers marine-derived omega-3 in a concentrated format, designed for consistent daily intake.&lt;/p&gt;&lt;p data-start=&quot;456&quot; data-end=&quot;622&quot;&gt;The oil is presented in a purified form and includes added vitamin E, which is commonly used in oil-based formulations to help maintain product stability and quality.&lt;/p&gt;&lt;p data-start=&quot;624&quot; data-end=&quot;830&quot;&gt;Omega-3 fatty acids such as EPA are often included in dietary patterns where intake of oily fish or marine-derived nutrients may be limited. The softgel format allows for convenient and straightforward use.&lt;/p&gt;&lt;p data-start=&quot;832&quot; data-end=&quot;925&quot; data-is-last-node=&quot;&quot; data-is-only-node=&quot;&quot;&gt;NuaEPA® 1200 is intended for use as part of a varied and balanced diet and healthy lifestyle.&lt;/p&gt;</description>
     <tags>all_products_tag, low_vat_rate</tags>
@@ -32711,7 +32674,7 @@
     <product_type/>
     <sku>NUA_09</sku>
     <barcode>8437009953358</barcode>
-    <price>31.38</price>
+    <price>35.31</price>
     <compare_at_price>39.23</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -32755,7 +32718,7 @@
     <product_type/>
     <sku>NUA_04</sku>
     <barcode>8437009953471</barcode>
-    <price>30.51</price>
+    <price>34.32</price>
     <compare_at_price>38.14</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -32786,7 +32749,7 @@
     <product_type/>
     <sku>NUA_18</sku>
     <barcode>8437009953037</barcode>
-    <price>21.79</price>
+    <price>24.51</price>
     <compare_at_price>27.24</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -32817,7 +32780,7 @@
     <product_type/>
     <sku>NUA_14</sku>
     <barcode>8437009953440</barcode>
-    <price>27.89</price>
+    <price>31.38</price>
     <compare_at_price>34.87</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -32848,7 +32811,7 @@
     <product_type/>
     <sku>NUA_02</sku>
     <barcode>8437009953150</barcode>
-    <price>25.28</price>
+    <price>28.44</price>
     <compare_at_price>31.60</compare_at_price>
     <available>true</available>
     <quantity/>
@@ -33052,7 +33015,7 @@
     <product_type/>
     <sku>SH_187</sku>
     <barcode>810007520452</barcode>
-    <price>107.83</price>
+    <price>107.01</price>
     <compare_at_price>125.88</compare_at_price>
     <available>false</available>
     <quantity/>
@@ -34956,8 +34919,8 @@
     <product_type/>
     <sku>SH_201</sku>
     <barcode>810007520049</barcode>
-    <price>35.10</price>
-    <compare_at_price/>
+    <price>29.83</price>
+    <compare_at_price>35.10</compare_at_price>
     <available>false</available>
     <quantity/>
     <description>Methyl B12 5000 delivers 5,000 mcg of vitamin B12 per lozenge as MECOBALACTIVE® methylcobalamin and adenosylcobalamin. These bioactive coenzyme forms are readily recognized and utilized by the body without requiring conversion. Vitamin B12 supports red blood cell formation, neurological function, DNA synthesis, methylation pathways, energy metabolism and cardiovascular health. This high-potency formula is particularly suitable for individuals with increased B12 requirements, impaired absorption, vegetarian or vegan diets, or those seeking methylation support.</description>
@@ -34984,8 +34947,8 @@
     <product_type/>
     <sku>SH_199</sku>
     <barcode>810007521886</barcode>
-    <price>46.36</price>
-    <compare_at_price/>
+    <price>39.40</price>
+    <compare_at_price>46.36</compare_at_price>
     <available>false</available>
     <quantity/>
     <description>Kids Optimal Focus provides citicoline (Xerenoos®), AlphaSize® Alpha-GPC, bacopa extract, uridine, huperzine, magnesium and pantothenic acid in a child-friendly chewable tablet. These nutrients are selected to support attention, focus, learning ability, memory consolidation, emotional balance and healthy cognitive development. The formula is designed for children who may benefit from additional support with concentration, school performance, mental clarity and emotional regulation.</description>
@@ -35018,8 +34981,8 @@
     <product_type/>
     <sku>SH_196</sku>
     <barcode>810007521848</barcode>
-    <price>30.66</price>
-    <compare_at_price/>
+    <price>26.06</price>
+    <compare_at_price>30.66</compare_at_price>
     <available>true</available>
     <quantity/>
     <description>Digestive Enzymes Chewable contains a comprehensive blend of vegetarian-derived enzymes active across a broad pH range to support proper food breakdown throughout the digestive tract. This formula helps support digestion of proteins, fats, carbohydrates, dairy sugars, legumes, grains, vegetables, and fiber-rich foods. It is ideal for individuals experiencing occasional bloating, gas, indigestion, nutrient malabsorption, food sensitivities, or digestive discomfort after meals. Suitable for adults and children who prefer chewable tablets over capsules. (Supplement Hub UK)</description>
