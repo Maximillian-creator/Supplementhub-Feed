@@ -175,7 +175,7 @@
     <tags>low_vat_rate</tags>
     <price>43.59</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <quantity>0</quantity>
     <handle>blue-heron-120-capsules</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/IT_03-Blue-Heron.png?v=1764585637</image>
@@ -907,7 +907,7 @@
     <tags>low_vat_rate</tags>
     <price>15.25</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>pau-darco-500-mg-100-capsules</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/NOW_34-Pau-D-Arco_03fe913c-7225-495e-9d44-b399ad17cd41.png?v=1764586066</image>
@@ -4294,7 +4294,7 @@
     <tags>low_vat_rate</tags>
     <price>31.49</price>
     <compare_at_price>37.05</compare_at_price>
-    <available>true</available>
+    <available>false</available>
     <quantity>0</quantity>
     <handle>prenatal-essentials-60-capsules</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/Prenatal_20Essentials_20-_2060_20Capsules_20_20Seeking_20Health_01.webp?v=1764586647</image>
@@ -5968,7 +5968,7 @@
     <tags>low_vat_rate</tags>
     <price>54.49</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <quantity>0</quantity>
     <handle>bio-me-barrier-90-capsules</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/Barrier90c_Web.png?v=1764586417</image>
@@ -6028,7 +6028,7 @@
     <tags>low_vat_rate</tags>
     <price>55.58</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <quantity>0</quantity>
     <handle>bio-revive-digestive-90-capsules</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/bio-revive-digestive-INVIVO_22_a44e735c-8d81-4fb3-ad54-dd377f14cdf8.png?v=1764585903</image>
@@ -6243,7 +6243,7 @@
     <tags>low_vat_rate</tags>
     <price>80.65</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>lactoferrin-250-mg-60-capsules</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/71-VQQprT3L._AC_SL1500_7b2d9291-6527-472e-bcc5-00da9617fc08.jpg?v=1764585911</image>
@@ -9412,7 +9412,7 @@
     <tags>low_vat_rate</tags>
     <price>20.70</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>taurine-1000mg-90-capsules</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/LE_122-Taurine.png?v=1764586673</image>
@@ -10020,7 +10020,7 @@
     <tags>low_vat_rate</tags>
     <price>39.83</price>
     <compare_at_price>46.86</compare_at_price>
-    <available>true</available>
+    <available>false</available>
     <quantity>0</quantity>
     <handle>plant-digestive-enzymes-60-capsules</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/NUR-41-Plant-Digestive-Enzymes-60-Capsules.png?v=1764586833</image>
@@ -10398,7 +10398,7 @@
     <tags/>
     <price>9.25</price>
     <compare_at_price>10.89</compare_at_price>
-    <available>true</available>
+    <available>false</available>
     <quantity>0</quantity>
     <handle>dirty-genes-the-histamine-workbook</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/SH_172-Dirty-Genes-Histamine-Workbook.jpg?v=1764586029</image>
@@ -12063,7 +12063,7 @@
     <tags>low_vat_rate</tags>
     <price>17.43</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <quantity>0</quantity>
     <handle>biotin-8-mg-60-capsules-pure-encapsulations</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/PUR_0135-Biotin_62bb028e-513b-48bf-9f8e-a9fd63bbee80.jpg?v=1764586543</image>
@@ -14544,7 +14544,7 @@
   <product>
     <sku>VTL_100</sku>
     <barcode>693465437216</barcode>
-    <title>Mannose Powder - 100 g | Vital Nutrients</title>
+    <title>Hyperbiotics Pro-15® Pre &amp; Probiotic – 60 Capsules | Vital Nutrients</title>
     <vendor>Vital Nutrients</vendor>
     <product_type/>
     <description>&lt;div style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;Leveraging proprietary BIO-tract® delivery technology, Hyperbiotics Pro-15® Pre + Probiotic is a perfect foundational probiotic for men &lt;span style=&quot;letter-spacing: 0px;&quot;&gt;and women. Uniquely formulated with 15 well-researched probiotic strains and prebiotic fructooligosaccharide, this formula replenishes beneficial bacteria throughout the gastrointestinal tract.&lt;/span&gt;
@@ -14558,7 +14558,7 @@
     <compare_at_price/>
     <available>true</available>
     <quantity>0</quantity>
-    <handle>mannose-powder-100-g-vital-nutrients</handle>
+    <handle>hyperbiotics-pro-15®-pre-probiotic-60-capsules-vital-nutrients</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/VN.HBP1560.REV01_2.125x5.375_75cc_FRONT_1440x_9efe1c49-595c-4d99-81e5-4487fcf2bcf4.webp?v=1764585926</image>
     <variant_title>Default Title</variant_title>
     <option1>Default Title</option1>
@@ -19364,7 +19364,7 @@
     <tags>low_vat_rate</tags>
     <price>50.31</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>super-enzymes-180-capsules-now-foods</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/Plytix_20Images_20-_202025-08-27T105526.408.webp?v=1764585738</image>
@@ -24257,24 +24257,8 @@
     <title>Magnesium Bisglycinate (Non-Buffered) - 90 Capsules | NuMatter</title>
     <vendor>NuMatter</vendor>
     <product_type/>
-    <description>&lt;p&gt;Not all magnesium is created equal — and the form matters as much as the dose. NuMatter Magnesium Bisglycinate uses Albion® TRAACS, a fully reacted, non-buffered chelate recognised for its high bioavailability. This bisglycinate structure is gentle on digestion, without the harsh laxative effect associated with some other magnesium forms.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Key Benefits of Magnesium Bisglycinate&lt;/b&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;
-&lt;b&gt;High absorption&lt;/b&gt; — The bisglycinate chelate helps magnesium pass through the digestive tract efficiently, making it one of the most bioavailable forms.&lt;/li&gt;
-&lt;li&gt;
-&lt;b&gt;Gentle on the stomach&lt;/b&gt; — Unlike magnesium oxide or citrate, bisglycinate is far less likely to cause digestive discomfort or laxative effects.&lt;/li&gt;
-&lt;li&gt;
-&lt;b&gt;Contributes to normal muscle function&lt;/b&gt; — Magnesium plays a key role in how muscles contract and relax.&lt;/li&gt;
-&lt;li&gt;
-&lt;b&gt;Contributes to normal nervous system function and normal psychological function&lt;/b&gt; — supporting the body's natural signalling processes.&lt;/li&gt;
-&lt;li&gt;
-&lt;b&gt;Helps reduce tiredness and fatigue&lt;/b&gt; — one of magnesium's core, well-established roles in the body.&lt;/li&gt;
-&lt;li&gt;
-&lt;b&gt;Contributes to normal energy-yielding metabolism&lt;/b&gt; — magnesium is required for the body's natural energy production processes.&lt;/li&gt;
-&lt;li&gt;
-&lt;b&gt;Contributes to normal protein synthesis and electrolyte balance&lt;/b&gt; — supporting everyday physiological function.&lt;/li&gt;
-&lt;li&gt;
-&lt;b&gt;Ideal for long-term use&lt;/b&gt; — Its gentle nature makes it suitable for daily supplementation without the side effects associated with harsher forms.&lt;/li&gt;
-&lt;/ul&gt;&lt;p&gt;NuMatter Magnesium Bisglycinate delivers pure, fully reacted Albion® TRAACS magnesium bisglycinate, a practitioner-trusted chelated form known for its excellent absorption and gentle digestive feel. Designed for customers who want a premium, stomach-friendly magnesium, it offers reliable bioavailability without the discomfort often associated with harsher magnesium types.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Non-buffered&lt;/strong&gt; on a supplement bottle means the mineral is provided in its &lt;strong&gt;pure form&lt;/strong&gt;, without being mixed or &quot;buffered&quot; with a cheaper, inorganic compound. This form is far less likely to cause digestive discomfort or laxative effects, making it ideal for consistent, long-term daily use.&lt;/p&gt;&lt;p&gt;Each capsule contains 500 mg of Albion® TRAACS magnesium bisglycinate, delivering 50 mg of fully chelated elemental magnesium. NuMatter prioritises purity, absorption and quality, offering a premium magnesium designed with real, well-substantiated benefits.&lt;/p&gt;</description>
+    <description>&lt;p&gt;Not all magnesium is created equal, and the form matters as much as the dose. &lt;strong&gt;NuMatter Magnesium Bisglycinate&lt;/strong&gt; uses Albion® TRAACS®, a fully reacted, non-buffered chelate known for its high bioavailability. This bisglycinate form is gentle on the stomach.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Key benefits of magnesium bisglycinate&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;  &lt;li&gt;High absorption: the bisglycinate chelate is a well-absorbed form of magnesium.&lt;/li&gt;  &lt;li&gt;Gentle on the stomach: a gentle form of magnesium, suitable for sensitive stomachs.&lt;/li&gt;  &lt;li&gt;Magnesium contributes to normal muscle function.&lt;/li&gt;  &lt;li&gt;Magnesium contributes to normal functioning of the nervous system and normal psychological function.&lt;/li&gt;  &lt;li&gt;Magnesium contributes to the reduction of tiredness and fatigue.&lt;/li&gt;  &lt;li&gt;Magnesium contributes to normal energy-yielding metabolism.&lt;/li&gt;  &lt;li&gt;Magnesium contributes to normal protein synthesis and electrolyte balance.&lt;/li&gt;  &lt;li&gt;Suitable for daily use: its gentle nature makes it suitable for daily supplementation.&lt;/li&gt;
+&lt;/ul&gt;&lt;p&gt;&lt;strong&gt;NuMatter Magnesium Bisglycinate&lt;/strong&gt; delivers fully reacted Albion® TRAACS® magnesium bisglycinate, a practitioner-trusted chelated form known for its absorption and gentle digestive feel. It is designed for customers who want a premium, stomach-friendly magnesium.&lt;/p&gt;&lt;p&gt;Non-buffered on a supplement bottle means the magnesium bisglycinate isn't mixed or &quot;buffered&quot; with an inorganic compound.&lt;/p&gt;&lt;p&gt;Each capsule contains 500 mg of Albion® TRAACS® magnesium bisglycinate, delivering 50 mg of fully chelated elemental magnesium. &lt;strong&gt;NuMatter&lt;/strong&gt; prioritises purity, absorption and quality.&lt;/p&gt;&lt;p&gt;A varied and balanced diet and a healthy lifestyle are important.&lt;/p&gt;</description>
     <tags>all_products_tag, low_vat_rate</tags>
     <price>26.99</price>
     <compare_at_price/>
