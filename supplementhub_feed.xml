@@ -626,7 +626,7 @@
   </product>
   <product>
     <sku>LTYG_17</sku>
-    <barcode>680132970961</barcode>
+    <barcode>850059492703</barcode>
     <title>Absorb Plus Unsweetened Chocolate - 1kg | Imix Nutrition</title>
     <vendor>Imix Nutrition</vendor>
     <product_type/>
@@ -637,7 +637,7 @@
     <available>false</available>
     <quantity>0</quantity>
     <handle>absorb-element-unsweetened-chocolate-1kg</handle>
-    <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/LTYG_17-Unsweetened-Choc_1_47773fcf-095f-4da9-8d3d-bee37a813291.png?v=1764585982</image>
+    <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/absorbplus_chocolate.webp?v=1796426459</image>
     <variant_title>Default Title</variant_title>
     <option1>Default Title</option1>
     <option2/>
@@ -13514,7 +13514,7 @@
     <tags>low_vat_rate</tags>
     <price>26.54</price>
     <compare_at_price>37.05</compare_at_price>
-    <available>true</available>
+    <available>false</available>
     <quantity>0</quantity>
     <handle>kids-multivitamin-chewable-mf-60-tablets-seeking-health</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/KIDS-MULTIMF-TAB_1_Front_1.webp?v=1780997101</image>
