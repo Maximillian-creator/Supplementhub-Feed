@@ -334,7 +334,7 @@
     <tags>low_vat_rate</tags>
     <price>47.03</price>
     <compare_at_price>50.13</compare_at_price>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>zinc-carnosine-60-capsules</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/Zinc_20Carnosine_20-_2060_20Capsules_20_20Seeking_20Health_01.webp?v=1764586484</image>
@@ -2038,7 +2038,7 @@
     <tags>low_vat_rate</tags>
     <price>23.97</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <quantity>0</quantity>
     <handle>zinc-30</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/PUR_0022-Zinc-30-60s_014f6bab-e63d-48c5-98dd-cc781d5a56e4.jpg?v=1764586144</image>
@@ -2685,7 +2685,7 @@
     <tags>low_vat_rate</tags>
     <price>28.94</price>
     <compare_at_price>30.30</compare_at_price>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>acetyl-l-carnitine-500mg-90-capsules</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/ACETYL-CAP_1_Front_R_678bc3ba-7230-4768-a1cc-289822121f92.png?v=1764585870</image>
@@ -2850,7 +2850,7 @@
     <tags>low_vat_rate</tags>
     <price>20.15</price>
     <compare_at_price>25.60</compare_at_price>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>adrenal-cortex-50mg-60-capsules</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/ACORTEX-CAP_1_Front_R_b117a135-72ec-4613-bbe6-bcc0350a2e65.png?v=1764586568</image>
@@ -3007,7 +3007,7 @@
     <tags>low_vat_rate</tags>
     <price>55.63</price>
     <compare_at_price>65.39</compare_at_price>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>histaminx-60-capsules</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/HISTA-X-CAP_1_Front_R.png?v=1764585964</image>
@@ -3034,7 +3034,7 @@
     <tags>low_vat_rate</tags>
     <price>24.35</price>
     <compare_at_price>26.15</compare_at_price>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>hydrox-adeno-b12-60-lozenges</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/HYA-B12-LOZ_1_Front_R_medium_20_281_29.webp?v=1764586854</image>
@@ -3505,7 +3505,7 @@
     <tags>low_vat_rate</tags>
     <price>39.90</price>
     <compare_at_price>50.13</compare_at_price>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>optimal-multivitamin-minus-one-45-capsules</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/MULTI-ONE-MF-CAP_1_Front_R_medium_26f9a0fb-855a-4cdc-b6e9-c328259e60a0.webp?v=1772666216</image>
@@ -3807,7 +3807,7 @@
     <tags>low_vat_rate</tags>
     <price>25.64</price>
     <compare_at_price>27.24</compare_at_price>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>trace-minerals-complex-ii-30-capsules</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/TRAC-MIN-II-CAP_1_Front_R.png?v=1764586565</image>
@@ -3992,7 +3992,7 @@
     <tags>low_vat_rate</tags>
     <price>57.40</price>
     <compare_at_price>61.03</compare_at_price>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>optimal-gi-150-capsules</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/GI-CAP_1_Front_1dc02b94-968c-4e94-8414-5c6bc6273494.png?v=1764586391</image>
@@ -4155,7 +4155,7 @@
     <tags>low_vat_rate</tags>
     <price>37.16</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <quantity>0</quantity>
     <handle>prenatal-essentials-methyl-free-60-capsules</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/Prenatal_20Essentials_20Methyl-Free_20-_2060_20Capsules_20_20Seeking_20Health_02.webp?v=1764586390</image>
@@ -4294,7 +4294,7 @@
     <tags>low_vat_rate</tags>
     <price>34.32</price>
     <compare_at_price>37.05</compare_at_price>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>prenatal-essentials-60-capsules</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/Prenatal_20Essentials_20-_2060_20Capsules_20_20Seeking_20Health_01.webp?v=1764586647</image>
@@ -4462,7 +4462,7 @@
     <tags>low_vat_rate</tags>
     <price>35.49</price>
     <compare_at_price>37.05</compare_at_price>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>b-complex-plus-methyl-free-100-capsules</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/B_20Complex_20MF_20_28Methyl-Free_29_20-_20100_20Capsules_20_20Seeking_20Health_01.webp?v=1764586132</image>
@@ -8075,7 +8075,7 @@
     <tags>low_vat_rate</tags>
     <price>45.22</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>adrenal-nutrients-90-capsules</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/Stress_20Nutrients_20_28formely_20Adrenal_20Nutrients_29_20-_2090_20Capsules_20_20Seeking_20Health_01.webp?v=1764586645</image>
@@ -10020,7 +10020,7 @@
     <tags>low_vat_rate</tags>
     <price>46.86</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>plant-digestive-enzymes-60-capsules</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/NUR-41-Plant-Digestive-Enzymes-60-Capsules.png?v=1764586833</image>
@@ -13071,7 +13071,7 @@
     <tags/>
     <price>27.24</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>pure-mct-creamer-250g-noordcode</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/Pure_20MCT_20creamer.png?v=1764586017</image>
@@ -13514,7 +13514,7 @@
     <tags>low_vat_rate</tags>
     <price>26.54</price>
     <compare_at_price>37.05</compare_at_price>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>kids-multivitamin-chewable-mf-60-tablets-seeking-health</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/KIDS-MULTIMF-TAB_1_Front_1.webp?v=1780997101</image>
@@ -16796,7 +16796,7 @@
     <tags>low_vat_rate</tags>
     <price>39.23</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <quantity>0</quantity>
     <handle>methylation-support-60-capsules-amy-myers-md</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/Methylation_20Support_20-_2060_20Capsules_20_20Amy_20Myers_20MD_01.webp?v=1764586525</image>
@@ -19519,7 +19519,7 @@
     <tags>low_vat_rate</tags>
     <price>54.16</price>
     <compare_at_price>50.13</compare_at_price>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>optimal-pc-90-softgels-seeking-health</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/OP-PC-SG_R_medium_20_281_29.webp?v=1764586521</image>
@@ -19690,7 +19690,7 @@
     <tags>low_vat_rate</tags>
     <price>24.15</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>melatonin-liquid-50-ml-new-roots-herbal</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/Plytix_20Images_20-_202025-10-03T145257.652.webp?v=1764586261</image>
@@ -22336,7 +22336,7 @@
     <tags>low_vat_rate</tags>
     <price>107.83</price>
     <compare_at_price>125.88</compare_at_price>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>dao-enzyme-formerly-histamine-digest™-90-capsules-seeking-health</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/HISTA-90-CAP_FrontPanel_REV042125.webp?v=1776118995</image>
@@ -24283,7 +24283,7 @@
     <tags/>
     <price>132.40</price>
     <compare_at_price>147.12</compare_at_price>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>preconception-and-pregnancy-nutrition-protocol</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/Preconception_Pregnancy_Nutrition_Protocol_1200x400_d3fe7692-8e07-463b-90f3-3db358e7b497.png?v=1790861262</image>
