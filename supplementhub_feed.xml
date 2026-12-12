@@ -3437,7 +3437,7 @@
     <tags>low_vat_rate</tags>
     <price>21.60</price>
     <compare_at_price>26.15</compare_at_price>
-    <available>true</available>
+    <available>false</available>
     <quantity>0</quantity>
     <handle>optimal-iron-plus-cofactors-90-capsules</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/Optimal_20Iron_20WIth_20Cofactors_20-_2090_20Capsules_20_20Seeking_20Health_91a4a2d4-30b5-4ebf-80b6-824db692551a.png?v=1764586734</image>
@@ -5552,7 +5552,7 @@
     <tags>low_vat_rate</tags>
     <price>44.68</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <quantity>0</quantity>
     <handle>r-form-lipoic-acid-100mg-60-capsules</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/VTL_93_ae46e0dc-2fd7-41d1-a1d3-1fdef0873f08.png?v=1764586646</image>
@@ -7129,30 +7129,6 @@
     <weight_unit>GRAMS</weight_unit>
   </product>
   <product>
-    <sku>SN_041</sku>
-    <barcode>794504890464</barcode>
-    <title>Japanese Knotweed Supreme (Polygonum cuspidatum) - 120 Capsules | Supreme Nutrition</title>
-    <vendor>Supreme Nutrition Products</vendor>
-    <product_type/>
-    <description>&lt;p&gt;&lt;strong&gt;Key benefits&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;Pure Polygonum cuspidatum (Japanese knotweed) powder&lt;/li&gt;
-&lt;li&gt;Naturally contains resveratrol and related stilbenes&lt;/li&gt;
-&lt;li&gt;Single-botanical formula in vegetable capsules&lt;/li&gt;
-&lt;/ul&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Japanese Knotweed Supreme™&lt;/strong&gt; by &lt;strong&gt;Supreme Nutrition&lt;/strong&gt; is a food supplement containing &lt;em&gt;Polygonum cuspidatum&lt;/em&gt;, a botanical rich in polyphenolic compounds.&lt;/p&gt;&lt;p&gt;Japanese knotweed naturally contains resveratrol together with related stilbenes and other phenolic constituents characteristic of the species. This capsule format presents the botanical as a focused single-ingredient preparation.&lt;/p&gt;&lt;p&gt;This formulation is produced without unnecessary additives. It is intended for use as part of a varied and balanced diet and healthy lifestyle.&lt;/p&gt;</description>
-    <tags>low_vat_rate, supreme_nutrition</tags>
-    <price>45.77</price>
-    <compare_at_price/>
-    <available>true</available>
-    <quantity>0</quantity>
-    <handle>japanese-knotweed-supreme-750mg-120-vcapsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/SN_041-Japanese-Knotweed-Supreme_fcd4a5f9-ff6d-4582-b678-5a9efb97e25e.png?v=1764585873</image>
-    <variant_title>Default Title</variant_title>
-    <option1>Default Title</option1>
-    <option2/>
-    <weight>89.0</weight>
-    <weight_unit>GRAMS</weight_unit>
-  </product>
-  <product>
     <sku>SN_039</sku>
     <barcode>794504890365</barcode>
     <title>Astragalus Supreme (Astragalus membranaceus) - 90 Capsules | Supreme Nutrition</title>
@@ -7227,30 +7203,6 @@
     <weight_unit>GRAMS</weight_unit>
   </product>
   <product>
-    <sku>SN_036</sku>
-    <barcode>794504890167</barcode>
-    <title>Vidanga Supreme (Embelia ribes) - 90 Capsules | Supreme Nutrition</title>
-    <vendor>Supreme Nutrition Products</vendor>
-    <product_type/>
-    <description>&lt;p&gt;&lt;strong&gt;Key benefits&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;Pure Embelia ribes (vidanga) powder&lt;/li&gt;
-&lt;li&gt;Naturally contains embelin&lt;/li&gt;
-&lt;li&gt;Single-botanical formula in vegetable capsules&lt;/li&gt;
-&lt;/ul&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Vidanga Supreme™&lt;/strong&gt; by &lt;strong&gt;Supreme Nutrition&lt;/strong&gt; is a food supplement containing &lt;em&gt;Embelia ribes&lt;/em&gt;, a botanical traditionally used in Ayurvedic herbal practice.&lt;/p&gt;&lt;p&gt;Vidanga naturally contains embelin and other plant constituents characteristic of the species. It is supplied in capsule format as a focused single-botanical preparation.&lt;/p&gt;&lt;p&gt;This formulation is produced without unnecessary additives. It is intended for use as part of a varied and balanced diet and healthy lifestyle.&lt;/p&gt;</description>
-    <tags>low_vat_rate, supreme_nutrition</tags>
-    <price>44.68</price>
-    <compare_at_price/>
-    <available>true</available>
-    <quantity>0</quantity>
-    <handle>vidanga-supreme-500mg-90-vcapsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/SN_036-Vidanga-Supreme_b05c4a78-bd41-4062-966d-8b2e7d22a158.png?v=1764586850</image>
-    <variant_title>Default Title</variant_title>
-    <option1>Default Title</option1>
-    <option2/>
-    <weight>84.0</weight>
-    <weight_unit>GRAMS</weight_unit>
-  </product>
-  <product>
     <sku>SN_034</sku>
     <barcode>794504889963</barcode>
     <title>Lectin Protect - 90 Capsules | Supreme Nutrition</title>
@@ -7298,66 +7250,6 @@
     <option1>Default Title</option1>
     <option2/>
     <weight>93.0</weight>
-    <weight_unit>GRAMS</weight_unit>
-  </product>
-  <product>
-    <sku>SN_032</sku>
-    <barcode>794504889765</barcode>
-    <title>Takesumi Supreme (Carbonized Bamboo) - 90 Capsules | Supreme Nutrition</title>
-    <vendor>Supreme Nutrition Products</vendor>
-    <product_type/>
-    <description>&lt;p&gt;&lt;strong&gt;Takesumi Supreme™&lt;/strong&gt; is a capsule preparation of carbonized bamboo presented as a single-ingredient formula.&lt;/p&gt;&lt;p&gt;Carbonized bamboo is known for its naturally porous structure, created through controlled heating of bamboo material. This capsule format provides the ingredient in a convenient daily presentation without unnecessary additives.&lt;/p&gt;&lt;p&gt;This formulation is intended for use as part of a varied and balanced diet and healthy lifestyle.&lt;/p&gt;</description>
-    <tags>low_vat_rate, supreme_nutrition</tags>
-    <price>35.96</price>
-    <compare_at_price/>
-    <available>true</available>
-    <quantity>0</quantity>
-    <handle>takesumi-supreme-carbonized-bamboo-390mg-90-vcapsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/SN_032-Takesumi-Supreme-Caps.png?v=1764585610</image>
-    <variant_title>Default Title</variant_title>
-    <option1>Default Title</option1>
-    <option2/>
-    <weight>86.0</weight>
-    <weight_unit>GRAMS</weight_unit>
-  </product>
-  <product>
-    <sku>SN_031</sku>
-    <barcode>794504889369</barcode>
-    <title>Woad Supreme (Isatis tinctoria) - 90 Capsules | Supreme Nutrition</title>
-    <vendor>Supreme Nutrition Products</vendor>
-    <product_type/>
-    <description>&lt;p&gt;&lt;strong&gt;Woad Supreme™&lt;/strong&gt; is a food supplement containing &lt;em&gt;Isatis tinctoria&lt;/em&gt;, a botanical used in Chinese herbal traditions.&lt;/p&gt;&lt;p&gt;Woad naturally contains indole alkaloids, flavonoids and phenolic compounds characteristic of the species. This capsule formulation presents the plant as a focused single-botanical preparation.&lt;/p&gt;&lt;p&gt;This product is produced without unnecessary additives and is intended for use as part of a varied and balanced diet and healthy lifestyle.&lt;/p&gt;</description>
-    <tags>low_vat_rate, supreme_nutrition</tags>
-    <price>35.96</price>
-    <compare_at_price/>
-    <available>true</available>
-    <quantity>0</quantity>
-    <handle>woad-supreme-isatis-tinctoria-90-capsules-supreme-nutrition-products</handle>
-    <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/SN_031-Woad-Supreme.png?v=1764586743</image>
-    <variant_title>Default Title</variant_title>
-    <option1>Default Title</option1>
-    <option2/>
-    <weight>89.0</weight>
-    <weight_unit>GRAMS</weight_unit>
-  </product>
-  <product>
-    <sku>SN_030</sku>
-    <barcode>794504889260</barcode>
-    <title>Wild Greens Supreme - 90g | Supreme Nutrition</title>
-    <vendor>Supreme Nutrition Products</vendor>
-    <product_type/>
-    <description>&lt;p&gt;&lt;strong&gt;Wild Greens Supreme™&lt;/strong&gt; is a powdered green food blend presented in a 90 g format.&lt;/p&gt;&lt;p&gt;The formulation combines equal amounts of five freeze-dried wild greens: dandelion (&lt;em&gt;Taraxacum officinale&lt;/em&gt;), chickweed (&lt;em&gt;Stellaria media&lt;/em&gt;), Siberian miner's lettuce (&lt;em&gt;Claytonia sibirica&lt;/em&gt;), couch grass (&lt;em&gt;Elymus repens&lt;/em&gt;) and nettle (&lt;em&gt;Urtica dioica&lt;/em&gt;). Together these provide chlorophyll-rich plant material and naturally occurring phytonutrients. Dandelion can support liver function and digestion&lt;sup&gt;1&lt;/sup&gt;.&lt;/p&gt;&lt;p&gt;The powder can be mixed with water or juice or added to a smoothie, and is intended for use as part of a varied and balanced diet and healthy lifestyle.&lt;/p&gt;&lt;p&gt;&lt;small&gt;&lt;sup&gt;1&lt;/sup&gt;Health claim pending European authorisation (ID 2570)&lt;/small&gt;&lt;/p&gt;</description>
-    <tags>low_vat_rate, supreme_nutrition</tags>
-    <price>58.85</price>
-    <compare_at_price/>
-    <available>true</available>
-    <quantity>0</quantity>
-    <handle>wild-greens-supreme-90g-powder</handle>
-    <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/SN_030-Wild-Greens-Supreme.png?v=1764586482</image>
-    <variant_title>Default Title</variant_title>
-    <option1>Default Title</option1>
-    <option2/>
-    <weight>160.0</weight>
     <weight_unit>GRAMS</weight_unit>
   </product>
   <product>
@@ -7418,26 +7310,6 @@
     <option1>Default Title</option1>
     <option2/>
     <weight>154.0</weight>
-    <weight_unit>GRAMS</weight_unit>
-  </product>
-  <product>
-    <sku>SN_026</sku>
-    <barcode>794504728538</barcode>
-    <title>Takesumi Supreme (Carbonized Bamboo) - 60g | Supreme Nutrition</title>
-    <vendor>Supreme Nutrition Products</vendor>
-    <product_type/>
-    <description>&lt;p&gt;&lt;strong&gt;Takesumi Supreme™&lt;/strong&gt; is a powdered preparation of carbonized bamboo presented as a single-ingredient 60 g formula.&lt;/p&gt;&lt;p&gt;Carbonized bamboo is known for its naturally porous structure, which is created through controlled heating of bamboo material. The powder format offers flexible use and contains no other ingredients.&lt;/p&gt;&lt;p&gt;This formulation is intended for use as part of a varied and balanced diet and healthy lifestyle.&lt;/p&gt;</description>
-    <tags>low_vat_rate, supreme_nutrition</tags>
-    <price>35.96</price>
-    <compare_at_price/>
-    <available>true</available>
-    <quantity>0</quantity>
-    <handle>takesumi-supreme-carbonized-bamboo-60g</handle>
-    <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/SN_026-Takesumi-Supreme-Powder_6cd0ae63-3b9b-4299-95df-4a5a0883baa7.png?v=1764585683</image>
-    <variant_title>Default Title</variant_title>
-    <option1>Default Title</option1>
-    <option2/>
-    <weight>98.0</weight>
     <weight_unit>GRAMS</weight_unit>
   </product>
   <product>
@@ -7601,66 +7473,6 @@
     <weight_unit>GRAMS</weight_unit>
   </product>
   <product>
-    <sku>SN_015</sku>
-    <barcode>794504889567</barcode>
-    <title>Mimosa Pudica (Mimosa pudica) - 90 Capsules | Supreme Nutrition</title>
-    <vendor>Supreme Nutrition Products</vendor>
-    <product_type/>
-    <description>&lt;p&gt;&lt;strong&gt;Mimosa Supreme™&lt;/strong&gt; is a food supplement containing &lt;em&gt;Mimosa pudica&lt;/em&gt;, a botanical used in traditional herbal practice.&lt;/p&gt;&lt;p&gt;Mimosa pudica naturally contains mucilage, tannins and other constituents characteristic of the species. It can support healthy skin&lt;sup&gt;1&lt;/sup&gt; and the urinary tract&lt;sup&gt;2&lt;/sup&gt;. It is supplied in capsule format as a focused single-botanical preparation.&lt;/p&gt;&lt;p&gt;This formulation is produced without unnecessary additives and is intended for use as part of a varied and balanced diet and healthy lifestyle.&lt;/p&gt;&lt;p&gt;&lt;small&gt;&lt;sup&gt;1&lt;/sup&gt;Health claim pending European authorisation (ID 4073)&lt;br&gt;&lt;sup&gt;2&lt;/sup&gt;Health claim pending European authorisation (ID 4074)&lt;/small&gt;&lt;/p&gt;</description>
-    <tags>low_vat_rate, supreme_nutrition</tags>
-    <price>37.05</price>
-    <compare_at_price/>
-    <available>true</available>
-    <quantity>0</quantity>
-    <handle>mimosa-supreme-mimosa-pudica-400mg-90-vcapsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/SN_015-Mimosa-Supreme_e23853ae-55c4-4c7f-b7c1-ca187295f0a2.png?v=1764586562</image>
-    <variant_title>Default Title</variant_title>
-    <option1>Default Title</option1>
-    <option2/>
-    <weight>76.0</weight>
-    <weight_unit>GRAMS</weight_unit>
-  </product>
-  <product>
-    <sku>SN_014</sku>
-    <barcode>794504727531</barcode>
-    <title>Melia Supreme (Neem Leaf) - 60 Capsules | Supreme Nutrition</title>
-    <vendor>Supreme Nutrition Products</vendor>
-    <product_type/>
-    <description>&lt;p&gt;&lt;strong&gt;Melia Supreme™&lt;/strong&gt; is a food supplement containing &lt;em&gt;Azadirachta indica&lt;/em&gt;, known as neem, a botanical widely used in Ayurvedic and traditional herbal practice.&lt;/p&gt;&lt;p&gt;Neem naturally contains limonoids, polyphenols, flavonoids and other plant constituents characteristic of the species. It can support digestion&lt;sup&gt;1&lt;/sup&gt;, can support the body's natural defences&lt;sup&gt;2&lt;/sup&gt; and has antioxidant properties&lt;sup&gt;3&lt;/sup&gt;. Each vegetable capsule contains pure neem powder as a single-botanical preparation, with nothing else added.&lt;/p&gt;&lt;p&gt;&lt;small&gt;&lt;sup&gt;1&lt;/sup&gt;Health claim pending European authorisation (ID 3266)&lt;br&gt;&lt;sup&gt;2&lt;/sup&gt;Health claim pending European authorisation (ID 3267)&lt;br&gt;&lt;sup&gt;3&lt;/sup&gt;Health claim pending European authorisation (ID 3984)&lt;/small&gt;&lt;/p&gt;</description>
-    <tags>low_vat_rate, supreme_nutrition</tags>
-    <price>34.87</price>
-    <compare_at_price/>
-    <available>true</available>
-    <quantity>0</quantity>
-    <handle>melia-supreme-neem-leaf-435mg-60-vcapsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/SN_014-Melia-Supreme_c5a9a1cf-435b-4013-a71f-798a6bcdfbf0.png?v=1764586135</image>
-    <variant_title>Default Title</variant_title>
-    <option1>Default Title</option1>
-    <option2/>
-    <weight>60.0</weight>
-    <weight_unit>GRAMS</weight_unit>
-  </product>
-  <product>
-    <sku>SN_013</sku>
-    <barcode>794504727432</barcode>
-    <title>Manjistha Supreme (Rubia cordifolia) - 90 Capsules | Supreme Nutrition</title>
-    <vendor>Supreme Nutrition Products</vendor>
-    <product_type/>
-    <description>&lt;p&gt;&lt;strong&gt;Manjistha Supreme™&lt;/strong&gt; is a food supplement containing &lt;em&gt;Rubia cordifolia&lt;/em&gt;, known as manjistha or Indian madder, a botanical traditionally used in Ayurvedic herbal practice.&lt;/p&gt;&lt;p&gt;Manjistha naturally contains anthraquinones, tannins and other phenolic compounds that are characteristic of the species. It can help you relax&lt;sup&gt;1&lt;/sup&gt;, can support the body's natural defences&lt;sup&gt;2&lt;/sup&gt; and can support digestion&lt;sup&gt;3&lt;/sup&gt;. Each vegetable capsule contains pure manjistha powder as a single-botanical preparation, without unnecessary additives.&lt;/p&gt;&lt;p&gt;&lt;small&gt;&lt;sup&gt;1&lt;/sup&gt;Health claim pending European authorisation (ID 4110)&lt;br&gt;&lt;sup&gt;2&lt;/sup&gt;Health claim pending European authorisation (ID 4109)&lt;br&gt;&lt;sup&gt;3&lt;/sup&gt;Health claim pending European authorisation (ID 4106)&lt;/small&gt;&lt;/p&gt;</description>
-    <tags>low_vat_rate, supreme_nutrition</tags>
-    <price>40.32</price>
-    <compare_at_price/>
-    <available>true</available>
-    <quantity>0</quantity>
-    <handle>manjistha-supreme-rubia-cordifolia-360mg-90-vcapsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/SN_013-Manjistha-Supreme.png?v=1764586395</image>
-    <variant_title>Default Title</variant_title>
-    <option1>Default Title</option1>
-    <option2/>
-    <weight>70.0</weight>
-    <weight_unit>GRAMS</weight_unit>
-  </product>
-  <product>
     <sku>SN_011</sku>
     <barcode>794504727234</barcode>
     <title>Illicium Supreme (Illicium verum) - 90 Capsules | Supreme Nutrition</title>
@@ -7718,26 +7530,6 @@
     <option1>Default Title</option1>
     <option2/>
     <weight>61.0</weight>
-    <weight_unit>GRAMS</weight_unit>
-  </product>
-  <product>
-    <sku>SN_008</sku>
-    <barcode>199874219257</barcode>
-    <title>Endo Supreme (Endopleura uchi) - 90 Capsules | Supreme Nutrition</title>
-    <vendor>Supreme Nutrition Products</vendor>
-    <product_type/>
-    <description>&lt;p&gt;&lt;strong&gt;Endo Supreme™&lt;/strong&gt; is a food supplement containing &lt;em&gt;Pfaffia paniculata&lt;/em&gt;, known as suma or Brazilian ginseng, a botanical traditionally used in South American herbal practice.&lt;/p&gt;&lt;p&gt;Suma naturally contains saponins (pfaffosides), ecdysteroids and other constituents that are characteristic of the plant. Each vegetable capsule contains pure suma powder as a single-herb preparation, without unnecessary additives.&lt;/p&gt;</description>
-    <tags>low_vat_rate, supreme_nutrition</tags>
-    <price>30.51</price>
-    <compare_at_price/>
-    <available>true</available>
-    <quantity>0</quantity>
-    <handle>endo-supreme-pfaffia-paniculata-330mg-90-vcapsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/SN_008-Endo-Supreme.png?v=1764586219</image>
-    <variant_title>Default Title</variant_title>
-    <option1>Default Title</option1>
-    <option2/>
-    <weight>68.0</weight>
     <weight_unit>GRAMS</weight_unit>
   </product>
   <product>
@@ -8049,7 +7841,13 @@
     <title>Castor Oil Pack - 250ml | Castorvida</title>
     <vendor>Castorvida</vendor>
     <product_type/>
-    <description>&lt;p style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;Castorvida Castor Oil Packs contain cold-pressed organic castor oil. &lt;/p&gt;&lt;p style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;br&gt;&lt;/p&gt;&lt;p style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;Castorvida’s castor oil packs are organic, sustainable, eco-friendly and produced in the United Kingdom. The castor oil is hexane free and sourced in India. The packs can be impregnated with the oil and placed on the area of your body that needs attention.&lt;/p&gt;&lt;p style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;br&gt;&lt;/p&gt;&lt;p style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;Reusable and easy to use.&lt;/p&gt;&lt;ul style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;li&gt;Castoroil assists detoxification and healing the skin&lt;span style=&quot;white-space: pre;&quot;&gt;	&lt;/span&gt;Health claim ID 3559 pending European approval.&lt;/li&gt;&lt;/ul&gt;&lt;p style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;*Please note that castor oil may stain. Wear suitable clothing when using your pack.&lt;/p&gt;&lt;p style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;Castorvida Castor Oil Packs bevatten koudgeperste biologische ricinusolie. &lt;/p&gt;&lt;p style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;b style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;*Disclaimer: &lt;/b&gt;&lt;span style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;Our supplements are trusted and selected by practitioners. Legislation limits the information we can share. For complete details, please refer to a medical library.&lt;/span&gt;&lt;/p&gt;</description>
+    <description>&lt;p&gt;&lt;strong&gt;Key benefits&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;Castor oil moisturises and conditions skin, hair and body&lt;/li&gt;
+&lt;li&gt;Includes 250ml of 100% pure, organic, cold-pressed castor oil&lt;/li&gt;
+&lt;li&gt;Reusable compress made from organic cotton fleece with a water-resistant backing&lt;/li&gt;
+&lt;li&gt;Hexane-free, with no other ingredients&lt;/li&gt;
+&lt;li&gt;Vegan&lt;/li&gt;
+&lt;/ul&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt; &lt;/p&gt;&lt;p&gt;The &lt;strong&gt;Castorvida&lt;/strong&gt; Castor Oil Pack combines a reusable compress with 250ml of &lt;strong&gt;Castorvida&lt;/strong&gt; castor oil for external application to the skin.&lt;/p&gt;&lt;p&gt;The compress is made from organic fleece cotton with a water-resistant polyurethane backing. It can be placed on different areas of the body, and is washable and reusable.&lt;/p&gt;&lt;p&gt;The castor oil is cold-pressed from organic castor seeds sourced in India and bottled in the United Kingdom. It is 100% pure and hexane-free, with no other ingredients.&lt;/p&gt;</description>
     <tags>low_vat_rate</tags>
     <price>111.69</price>
     <compare_at_price/>
@@ -10649,7 +10447,7 @@
     <tags>low_vat_rate</tags>
     <price>77.38</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <quantity>0</quantity>
     <handle>atrantil-pro-90-capsules</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/atrantil-pro_5b91d0d6-02ff-4a86-8054-4394453ff506.png?v=1764586247</image>
@@ -11046,7 +10844,7 @@
     <tags>low_vat_rate</tags>
     <price>38.14</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <quantity>0</quantity>
     <handle>hdt-microbiota-60-capsules-hifas-da-terra</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/HDT_29-HdT-Microbiota.png?v=1764586202</image>
@@ -11518,30 +11316,6 @@
     <weight_unit>GRAMS</weight_unit>
   </product>
   <product>
-    <sku>SN_061</sku>
-    <barcode>195893145003</barcode>
-    <title>Cissus Supreme (Cissus quadrangularis) - 90 Capsules | Supreme Nutrition</title>
-    <vendor>Supreme Nutrition Products</vendor>
-    <product_type/>
-    <description>&lt;p&gt;&lt;strong&gt;Key benefits&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;Pure Cissus quadrangularis (winged treebine) powder&lt;/li&gt;
-&lt;li&gt;Naturally contains flavonoids and plant sterols&lt;/li&gt;
-&lt;li&gt;Single-botanical formula in vegetable capsules&lt;/li&gt;
-&lt;/ul&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Cissus Supreme™&lt;/strong&gt; by &lt;strong&gt;Supreme Nutrition&lt;/strong&gt; is a food supplement containing &lt;em&gt;Cissus quadrangularis&lt;/em&gt;, also known as winged treebine, a botanical traditionally used in Ayurvedic practice.&lt;/p&gt;&lt;p&gt;Cissus naturally contains flavonoids, plant sterols and other constituents characteristic of the species. This capsule format presents cissus as a focused single-botanical preparation.&lt;/p&gt;&lt;p&gt;This formulation is produced without unnecessary additives. It is intended for use as part of a varied and balanced diet and healthy lifestyle.&lt;/p&gt;</description>
-    <tags>low_vat_rate, supreme_nutrition</tags>
-    <price>30.51</price>
-    <compare_at_price/>
-    <available>true</available>
-    <quantity>0</quantity>
-    <handle>cissus-supreme-90-capsules-supreme-nutrition-products</handle>
-    <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/SN_061-Cissus-Supreme_5f127bb3-5ac5-488a-952b-b1375b132833.png?v=1764586725</image>
-    <variant_title>Default Title</variant_title>
-    <option1>Default Title</option1>
-    <option2/>
-    <weight>80.0</weight>
-    <weight_unit>GRAMS</weight_unit>
-  </product>
-  <product>
     <sku>SN_063</sku>
     <barcode>196852796830</barcode>
     <title>Scutellaria Baicalensis Liquid (Scutellaria baicalensis) - 59ml | Supreme Nutrition</title>
@@ -11665,32 +11439,6 @@
     <option1>Default Title</option1>
     <option2/>
     <weight>85.0</weight>
-    <weight_unit>GRAMS</weight_unit>
-  </product>
-  <product>
-    <sku>SN_066</sku>
-    <barcode>197644469222</barcode>
-    <title>Usnea - 59ml | Supreme Nutrition</title>
-    <vendor>Supreme Nutrition Products</vendor>
-    <product_type/>
-    <description>&lt;p&gt;&lt;strong&gt;Key benefits&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;Usnea can support a healthy throat&lt;sup&gt;1&lt;/sup&gt;
-&lt;/li&gt;
-&lt;li&gt;Liquid extract of usnea lichen&lt;/li&gt;
-&lt;li&gt;Naturally contains usnic acid&lt;/li&gt;
-&lt;li&gt;Glycerine-based liquid with a dropper&lt;/li&gt;
-&lt;/ul&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Usnea&lt;/strong&gt; by &lt;strong&gt;Supreme Nutrition&lt;/strong&gt; is a liquid food supplement containing usnea lichen (&lt;em&gt;Usnea&lt;/em&gt; species), a material long used in traditional herbal preparations.&lt;/p&gt;&lt;p&gt;Usnea naturally contains usnic acid together with polyphenolic and lichen-derived constituents characteristic of the material. The lichen is extracted in water and alcohol and preserved in vegetable glycerine, providing the ingredient in a liquid presentation.&lt;/p&gt;&lt;p&gt;A varied and balanced diet and a healthy lifestyle are important.&lt;/p&gt;&lt;p&gt;&lt;small&gt;&lt;sup&gt;1&lt;/sup&gt;Health claim pending European authorisation (ID 3895)&lt;/small&gt;&lt;/p&gt;</description>
-    <tags>low_vat_rate, supreme_nutrition</tags>
-    <price>40.32</price>
-    <compare_at_price/>
-    <available>true</available>
-    <quantity>0</quantity>
-    <handle>usnea-59ml-supreme-nutrition-products</handle>
-    <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/SN_066-Usnea_988160f1-f89f-4c0e-80a3-5232d1d02ed6.jpg?v=1764585851</image>
-    <variant_title>Default Title</variant_title>
-    <option1>Default Title</option1>
-    <option2/>
-    <weight>90.0</weight>
     <weight_unit>GRAMS</weight_unit>
   </product>
   <product>
@@ -12091,7 +11839,7 @@
     <tags>low_vat_rate</tags>
     <price>37.05</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <quantity>0</quantity>
     <handle>super-curcumin-60-capsules-super-botanic</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/01.jpg?v=1764585580</image>
@@ -13974,7 +13722,7 @@
     <tags>all_products_tag, body_bio, low_vat_rate</tags>
     <price>67.57</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>tudca-tauroursodeoxycholic-acid-supplement-60-capsules-body-bio</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/TUDCA.webp?v=1774048710</image>
@@ -14527,30 +14275,6 @@
     <weight_unit>GRAMS</weight_unit>
   </product>
   <product>
-    <sku>SN_070</sku>
-    <barcode>198168148990</barcode>
-    <title>Cryptolepis Supreme (Cryptolepis sanguinolenta) - 90 Capsules | Supreme Nutrition</title>
-    <vendor>Supreme Nutrition Products</vendor>
-    <product_type/>
-    <description>&lt;p&gt;&lt;strong&gt;Key benefits&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;Pure Cryptolepis sanguinolenta powder&lt;/li&gt;
-&lt;li&gt;Naturally contains cryptolepine alkaloids&lt;/li&gt;
-&lt;li&gt;Single-botanical formula in vegetable capsules&lt;/li&gt;
-&lt;/ul&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Cryptolepis Supreme™&lt;/strong&gt; by &lt;strong&gt;Supreme Nutrition&lt;/strong&gt; is a food supplement containing &lt;em&gt;Cryptolepis sanguinolenta&lt;/em&gt;, a botanical traditionally used in West African herbal practice.&lt;/p&gt;&lt;p&gt;Cryptolepis naturally contains alkaloids including cryptolepine, together with other constituents characteristic of the species. This capsule format presents the botanical as a focused single-ingredient preparation.&lt;/p&gt;&lt;p&gt;This formulation is produced without unnecessary additives. It is intended for use as part of a varied and balanced diet and healthy lifestyle.&lt;/p&gt;</description>
-    <tags>low_vat_rate, supreme_nutrition</tags>
-    <price>43.59</price>
-    <compare_at_price/>
-    <available>true</available>
-    <quantity>0</quantity>
-    <handle>cryptolepis-supreme-90-capsules-supreme-nutrition-products</handle>
-    <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/Cryptolepis_20Supreme_20-_2090_20Capsules_20_20Supreme_20Nutrition_20Products.jpg?v=1764585653</image>
-    <variant_title>Default Title</variant_title>
-    <option1>Default Title</option1>
-    <option2/>
-    <weight>36.0</weight>
-    <weight_unit>GRAMS</weight_unit>
-  </product>
-  <product>
     <sku>SN_069</sku>
     <barcode>198168375419</barcode>
     <title>Black Cohosh Supreme - 90 Capsules | Supreme Nutrition</title>
@@ -14891,7 +14615,7 @@
     <tags>low_vat_rate</tags>
     <price>152.59</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <quantity>0</quantity>
     <handle>liposomal-urolithin-a-60-capsules-codeage</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/CA_009-1.png?v=1764585651</image>
@@ -17716,30 +17440,6 @@
     <option1>Default Title</option1>
     <option2/>
     <weight>191.0</weight>
-    <weight_unit>GRAMS</weight_unit>
-  </product>
-  <product>
-    <sku>SN_074</sku>
-    <barcode>199284167339</barcode>
-    <title>Alchornea Supreme - 90 Capsules | Supreme Nutrition</title>
-    <vendor>Supreme Nutrition Products</vendor>
-    <product_type/>
-    <description>&lt;p&gt;&lt;strong&gt;Key benefits&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;Pure Alchornea cordifolia powder&lt;/li&gt;
-&lt;li&gt;Naturally contains tannins and flavonoids&lt;/li&gt;
-&lt;li&gt;Single-botanical formula in vegetable capsules&lt;/li&gt;
-&lt;/ul&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Alchornea Supreme™&lt;/strong&gt; by &lt;strong&gt;Supreme Nutrition&lt;/strong&gt; is a food supplement containing &lt;em&gt;Alchornea cordifolia&lt;/em&gt;, a botanical traditionally used in African herbal practice.&lt;/p&gt;&lt;p&gt;Alchornea naturally contains tannins, flavonoids, alkaloids and other constituents characteristic of the species. This capsule format presents alchornea as a focused single-botanical preparation.&lt;/p&gt;&lt;p&gt;This formulation is produced without unnecessary additives. It is intended for use as part of a varied and balanced diet and healthy lifestyle.&lt;/p&gt;</description>
-    <tags>low_vat_rate, supreme_nutrition</tags>
-    <price>37.64</price>
-    <compare_at_price/>
-    <available>true</available>
-    <quantity>0</quantity>
-    <handle>alchornea-supreme-90-capsules-supreme-nutrition-products</handle>
-    <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/Alchornea_20Supreme_20-_2090_20capsules_20Supreme_20Nutrition_20Products_01.webp?v=1764586431</image>
-    <variant_title>Default Title</variant_title>
-    <option1>Default Title</option1>
-    <option2/>
-    <weight>200.0</weight>
     <weight_unit>GRAMS</weight_unit>
   </product>
   <product>
@@ -20764,7 +20464,7 @@
     <tags>all_products_tag, low_vat_rate</tags>
     <price>101.93</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <quantity>0</quantity>
     <handle>pcos-hormone-fertility-support</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/OmegaGenics_SPM_60_34560_20WEB.webp?v=1768433101</image>
@@ -23340,7 +23040,7 @@
     <tags>all_products_tag, low_vat_rate</tags>
     <price>54.38</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <quantity>0</quantity>
     <handle>megamag-kids-teens</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/NA_130-MegaMag-Kids-Teens.webp?v=1781043664</image>
@@ -24913,6 +24613,133 @@
     <option1>Default Title</option1>
     <option2/>
     <weight>81.0</weight>
+    <weight_unit>GRAMS</weight_unit>
+  </product>
+  <product>
+    <sku>CAS_002</sku>
+    <barcode>796548146873</barcode>
+    <title>Castor Oil Compress - 1 Piece | Castorvida</title>
+    <vendor>Castorvida</vendor>
+    <product_type/>
+    <description>&lt;p&gt;&lt;strong&gt;Key benefits&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;Made from soft, unbleached organic cotton fleece&lt;/li&gt;
+&lt;li&gt;Water-resistant outer layer and organic cotton straps&lt;/li&gt;
+&lt;li&gt;Washable and reusable&lt;/li&gt;
+&lt;li&gt;For use with &lt;strong&gt;Castorvida&lt;/strong&gt; castor oil (sold separately)&lt;/li&gt;
+&lt;/ul&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt; &lt;/p&gt;&lt;p&gt;Made from soft, unbleached organic fleece cotton with a water-resistant outer layer and organic cotton straps, the &lt;strong&gt;Castorvida&lt;/strong&gt; Compress is designed for comfortable and convenient castor oil application. It is washable and reusable. Castor oil is sold separately.&lt;/p&gt;</description>
+    <tags>all_products_tag</tags>
+    <price>0.00</price>
+    <compare_at_price/>
+    <available>false</available>
+    <quantity>0</quantity>
+    <handle>castor-oil-compress-castorvida</handle>
+    <image/>
+    <variant_title>Default Title</variant_title>
+    <option1>Default Title</option1>
+    <option2/>
+    <weight>200.0</weight>
+    <weight_unit>GRAMS</weight_unit>
+  </product>
+  <product>
+    <sku>CAS_006</sku>
+    <barcode>781005099144</barcode>
+    <title>Organic Castor Oil - 500ml | Castorvida</title>
+    <vendor>Castorvida</vendor>
+    <product_type/>
+    <description>&lt;p&gt;&lt;strong&gt;Key benefits&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;Castor oil moisturises and conditions skin, hair and body&lt;/li&gt;
+&lt;li&gt;100% pure, organic, cold-pressed castor oil&lt;/li&gt;
+&lt;li&gt;Hexane-free, with no other ingredients&lt;/li&gt;
+&lt;li&gt;For castor oil packing, massage, skin care and hair care&lt;/li&gt;
+&lt;li&gt;Vegan&lt;/li&gt;
+&lt;/ul&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt; &lt;/p&gt;&lt;p&gt;&lt;strong&gt;Castorvida&lt;/strong&gt; castor oil is 100% pure, organic, cold-pressed and hexane-free, with no other ingredients. It is sourced from India and bottled in the United Kingdom.&lt;/p&gt;&lt;p&gt;This versatile oil can be used for castor oil packing with a &lt;strong&gt;Castorvida&lt;/strong&gt; compress, for massage, and in skin and hair care routines.&lt;/p&gt;</description>
+    <tags>all_products_tag</tags>
+    <price>0.00</price>
+    <compare_at_price/>
+    <available>false</available>
+    <quantity>0</quantity>
+    <handle>organic-castor-oil-castorvida</handle>
+    <image/>
+    <variant_title>Default Title</variant_title>
+    <option1>Default Title</option1>
+    <option2/>
+    <weight>600.0</weight>
+    <weight_unit>GRAMS</weight_unit>
+  </product>
+  <product>
+    <sku>CAS_003</sku>
+    <barcode>796548146866</barcode>
+    <title>Mini Castor Oil Pack - 250ml Oil + Mini Compress | Castorvida</title>
+    <vendor>Castorvida</vendor>
+    <product_type/>
+    <description>&lt;p&gt;&lt;strong&gt;Key benefits&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;Castor oil moisturises and conditions skin, hair and body&lt;/li&gt;
+&lt;li&gt;Includes 250ml of 100% pure, organic, cold-pressed, hexane-free castor oil&lt;/li&gt;
+&lt;li&gt;Reusable Mini Compress for smaller areas such as the neck, wrists and ankles&lt;/li&gt;
+&lt;li&gt;Unbleached organic cotton fleece with a water-resistant outer layer&lt;/li&gt;
+&lt;li&gt;Vegan&lt;/li&gt;
+&lt;/ul&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt; &lt;/p&gt;&lt;p&gt;The &lt;strong&gt;Castorvida&lt;/strong&gt; Mini Castor Oil Pack includes 250ml of 100% pure, organic, cold-pressed, hexane-free castor oil and a reusable Mini Compress.&lt;/p&gt;&lt;p&gt;The Mini Compress is made from unbleached organic fleece cotton with a water-resistant outer layer and organic cotton straps. Its smaller size makes it suitable for application to areas such as the neck, wrists and ankles.&lt;/p&gt;</description>
+    <tags>all_products_tag</tags>
+    <price>0.00</price>
+    <compare_at_price/>
+    <available>false</available>
+    <quantity>0</quantity>
+    <handle>mini-castor-oil-pack-castorvida</handle>
+    <image/>
+    <variant_title>Default Title</variant_title>
+    <option1>Default Title</option1>
+    <option2/>
+    <weight>800.0</weight>
+    <weight_unit>GRAMS</weight_unit>
+  </product>
+  <product>
+    <sku>CAS_004</sku>
+    <barcode>796548452486</barcode>
+    <title>Mini Compress - 1 Piece | Castorvida</title>
+    <vendor>Castorvida</vendor>
+    <product_type/>
+    <description>&lt;p&gt;&lt;strong&gt;Key benefits&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;Sized for smaller areas such as the neck, wrists and ankles&lt;/li&gt;
+&lt;li&gt;Made from unbleached organic cotton fleece&lt;/li&gt;
+&lt;li&gt;Water-resistant outer layer and organic cotton straps&lt;/li&gt;
+&lt;li&gt;Washable and reusable&lt;/li&gt;
+&lt;/ul&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt; &lt;/p&gt;&lt;p&gt;The &lt;strong&gt;Castorvida&lt;/strong&gt; Mini Compress is designed for castor oil application to smaller areas of the body, such as the neck, wrists and ankles. It is made from unbleached organic fleece cotton with a water-resistant outer layer and organic cotton straps, and is comfortable, washable and reusable. Castor oil is sold separately.&lt;/p&gt;</description>
+    <tags>all_products_tag</tags>
+    <price>0.00</price>
+    <compare_at_price/>
+    <available>false</available>
+    <quantity>0</quantity>
+    <handle>mini-compress-castorvida</handle>
+    <image/>
+    <variant_title>Default Title</variant_title>
+    <option1>Default Title</option1>
+    <option2/>
+    <weight>100.0</weight>
+    <weight_unit>GRAMS</weight_unit>
+  </product>
+  <product>
+    <sku>CAS_005</sku>
+    <barcode>781005439834</barcode>
+    <title>Breast Compresses - 2 Pieces | Castorvida</title>
+    <vendor>Castorvida</vendor>
+    <product_type/>
+    <description>&lt;p&gt;&lt;strong&gt;Key benefits&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;Supplied as a pair&lt;/li&gt;
+&lt;li&gt;Fits comfortably inside a bra&lt;/li&gt;
+&lt;li&gt;Unbleached organic cotton fleece with a water-resistant outer layer&lt;/li&gt;
+&lt;li&gt;Washable and reusable&lt;/li&gt;
+&lt;/ul&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt; &lt;/p&gt;&lt;p&gt;Designed for comfortable castor oil application to the breast area, these reusable &lt;strong&gt;Castorvida&lt;/strong&gt; compresses are made from unbleached organic fleece cotton with a water-resistant outer layer. Supplied as a pair, they fit comfortably inside a bra. Castor oil is sold separately.&lt;/p&gt;</description>
+    <tags>all_products_tag</tags>
+    <price>0.00</price>
+    <compare_at_price/>
+    <available>false</available>
+    <quantity>0</quantity>
+    <handle>breast-compresses-castorvida</handle>
+    <image/>
+    <variant_title>Default Title</variant_title>
+    <option1>Default Title</option1>
+    <option2/>
+    <weight>200.0</weight>
     <weight_unit>GRAMS</weight_unit>
   </product>
 </products>
