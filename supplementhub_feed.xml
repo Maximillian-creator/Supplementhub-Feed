@@ -1797,7 +1797,7 @@
     <tags>low_vat_rate</tags>
     <price>25.64</price>
     <compare_at_price>28.33</compare_at_price>
-    <available>true</available>
+    <available>false</available>
     <quantity>0</quantity>
     <handle>no-iron-multivitamin-plus-topical-patch-30-day-supply-30-patches</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/Copy_20of_20NIMV-021_20UK_20PMD_20No_20Iron_20Multi_20Oct_202025-2.webp?v=1767881207</image>
@@ -14402,7 +14402,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>hyperbiotics-pro-15®-pre-probiotic-60-capsules-vital-nutrients</handle>
-    <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/VTL_100_FOP.webp?v=1796339993</image>
+    <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/VN_Mannose_Powder_100g_front_web.webp?v=1797290618</image>
     <variant_title>Default Title</variant_title>
     <option1>Default Title</option1>
     <option2/>
@@ -14594,35 +14594,6 @@
     <option1>Default Title</option1>
     <option2/>
     <weight>77.0</weight>
-    <weight_unit>GRAMS</weight_unit>
-  </product>
-  <product>
-    <sku>CA_009</sku>
-    <barcode>850043333845</barcode>
-    <title>Liposomal Urolithin A - 60 Capsules | Codeage</title>
-    <vendor>Codeage</vendor>
-    <product_type/>
-    <description>&lt;div&gt;Codeage Liposomal Urolithin A supplement features a blend of Urolithin A, resveratrol, betaine anhydrous, and CoQ10. This supplement also includes a liposomal delivery.&lt;/div&gt;&lt;ul&gt;
-&lt;li&gt;This Urolithin A supplement provides 500 mg of Urolithin A per serving, combined with trans-resveratrol from Japanese Knotweed, betaine anhydrous, and CoQ10.&lt;/li&gt;
-&lt;li&gt;Codeage Liposomal Urolithin A formula features a liposomal delivery using non-GMO sunflower oil.&lt;/li&gt;
-&lt;li&gt;Urolithin A (UA) is a metabolite produced during the digestion of ellagitannins, which can be obtained from fruits and nuts such as pomegranates, strawberries, and walnuts.&lt;/li&gt;
-&lt;li&gt;Codeage Liposomal Urolithin A is non-GMO, gluten-free, soy-free, dairy-free, and keto-friendly. It is also vegan-friendly.&lt;/li&gt;
-&lt;li&gt;This urolithin supplement is manufactured in the USA with global ingredients in a cGMP-certified facility for quality and purity. Each bottle contains 30 servings for a 1-month supply.&lt;/li&gt;
-&lt;li&gt;Betaine contributes to normal homocysteine metabolism&lt;/li&gt;
-&lt;li&gt;Japanese knotweed dumps menopause symptoms&lt;span style=&quot;white-space:pre&quot;&gt;	&lt;/span&gt;Health claim ID 4463 pending European approval.&lt;/li&gt;
-&lt;li&gt;Resveratrol is for cardiovascular health.&lt;span style=&quot;white-space:pre&quot;&gt;	&lt;/span&gt;Health claim ID 1849 pending European approval.&lt;/li&gt;
-&lt;/ul&gt;&lt;b&gt;*Disclaimer:&lt;/b&gt; Our supplements are trusted and selected by practitioners. Legislation limits the information we can share. For complete details, please refer to a medical library.</description>
-    <tags>low_vat_rate</tags>
-    <price>152.59</price>
-    <compare_at_price/>
-    <available>false</available>
-    <quantity>0</quantity>
-    <handle>liposomal-urolithin-a-60-capsules-codeage</handle>
-    <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/CA_009-1.png?v=1764585651</image>
-    <variant_title>Default Title</variant_title>
-    <option1>Default Title</option1>
-    <option2/>
-    <weight>80.0</weight>
     <weight_unit>GRAMS</weight_unit>
   </product>
   <product>
@@ -24082,7 +24053,7 @@
     <product_type/>
     <description>&lt;p&gt;Not all magnesium is created equal, and the form matters as much as the dose. &lt;strong&gt;NuMatter Magnesium Bisglycinate&lt;/strong&gt; uses Albion® TRAACS®, a fully reacted, non-buffered chelate known for its high bioavailability. This bisglycinate form is gentle on the stomach.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Key benefits of magnesium bisglycinate&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;  &lt;li&gt;High absorption: the bisglycinate chelate is a well-absorbed form of magnesium.&lt;/li&gt;  &lt;li&gt;Gentle on the stomach: a gentle form of magnesium, suitable for sensitive stomachs.&lt;/li&gt;  &lt;li&gt;Magnesium contributes to normal muscle function.&lt;/li&gt;  &lt;li&gt;Magnesium contributes to normal functioning of the nervous system and normal psychological function.&lt;/li&gt;  &lt;li&gt;Magnesium contributes to the reduction of tiredness and fatigue.&lt;/li&gt;  &lt;li&gt;Magnesium contributes to normal energy-yielding metabolism.&lt;/li&gt;  &lt;li&gt;Magnesium contributes to normal protein synthesis and electrolyte balance.&lt;/li&gt;  &lt;li&gt;Suitable for daily use: its gentle nature makes it suitable for daily supplementation.&lt;/li&gt;
 &lt;/ul&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;NuMatter Magnesium Bisglycinate&lt;/strong&gt; delivers fully reacted Albion® TRAACS® magnesium bisglycinate, a practitioner-trusted chelated form known for its absorption and gentle digestive feel. It is designed for customers who want a premium, stomach-friendly magnesium.&lt;/p&gt;&lt;p&gt;Non-buffered on a supplement bottle means the magnesium bisglycinate isn't mixed or &quot;buffered&quot; with an inorganic compound.&lt;/p&gt;&lt;p&gt;Each capsule contains 500 mg of Albion® TRAACS® magnesium bisglycinate, delivering 50 mg of fully chelated elemental magnesium. &lt;strong&gt;NuMatter&lt;/strong&gt; prioritises purity, absorption and quality.&lt;/p&gt;&lt;p&gt;A varied and balanced diet and a healthy lifestyle are important.&lt;/p&gt;</description>
-    <tags>all_products_tag, low_vat_rate</tags>
+    <tags>all_products_tag, low_vat_rate, New_product</tags>
     <price>26.99</price>
     <compare_at_price/>
     <available>true</available>
@@ -24588,7 +24559,7 @@
     <available>false</available>
     <quantity>0</quantity>
     <handle>immune-support-daily-defense-drops-hifas-da-terra</handle>
-    <image/>
+    <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/TMP_Daily_Defense_30ml_front_web_20_281_29.webp?v=1797290593</image>
     <variant_title>Default Title</variant_title>
     <option1>Default Title</option1>
     <option2/>
@@ -24608,7 +24579,7 @@
     <available>false</available>
     <quantity>0</quantity>
     <handle>positive-energy-be-active-drops-hifas-da-terra</handle>
-    <image/>
+    <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/TMP_Be_Active_30ml_front_web.webp?v=1797290497</image>
     <variant_title>Default Title</variant_title>
     <option1>Default Title</option1>
     <option2/>
@@ -24633,7 +24604,7 @@
     <available>false</available>
     <quantity>0</quantity>
     <handle>castor-oil-compress-castorvida</handle>
-    <image/>
+    <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/Castorvida_castor_oil_pack_web.webp?v=1797290304</image>
     <variant_title>Default Title</variant_title>
     <option1>Default Title</option1>
     <option2/>
@@ -24685,7 +24656,7 @@
     <available>false</available>
     <quantity>0</quantity>
     <handle>mini-castor-oil-pack-castorvida</handle>
-    <image/>
+    <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/Castorvida_oil_and_pack_web.webp?v=1797290590</image>
     <variant_title>Default Title</variant_title>
     <option1>Default Title</option1>
     <option2/>
