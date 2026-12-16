@@ -634,7 +634,7 @@
     <tags>low_vat_rate</tags>
     <price>123.16</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>absorb-element-unsweetened-chocolate-1kg</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/absorbplus_chocolate.webp?v=1796426459</image>
@@ -5795,7 +5795,7 @@
     <tags>low_vat_rate</tags>
     <price>43.59</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <quantity>0</quantity>
     <handle>bio-me-s-boulardii-60-capsules</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/S.Boulardii_Web.png?v=1764585906</image>
@@ -10310,7 +10310,7 @@
     <tags>low_vat_rate</tags>
     <price>77.38</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>atrantil-pro-90-capsules</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/atrantil-pro_5b91d0d6-02ff-4a86-8054-4394453ff506.png?v=1764586247</image>
@@ -11144,7 +11144,7 @@
     <tags>low_vat_rate</tags>
     <price>65.66</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>n-acetyl-l-cysteine-nac-600mg-200-capsules-vital-nutrients</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/VTL_35-200_22aa265e-446e-4685-a5bb-42aa9e6202d7.png?v=1764585582</image>
@@ -13585,7 +13585,7 @@
     <tags>all_products_tag, body_bio, low_vat_rate</tags>
     <price>67.57</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>tudca-tauroursodeoxycholic-acid-supplement-60-capsules-body-bio</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/TUDCA.webp?v=1774048710</image>
@@ -13744,7 +13744,7 @@
     <tags>all_products_tag, body_bio, low_vat_rate</tags>
     <price>73.02</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>fish-oil-60-softgels-body-bio</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/Plytix_20Images_20-_202025-09-25T133249.028.webp?v=1764586891</image>
@@ -15880,7 +15880,7 @@
     <tags>low_vat_rate</tags>
     <price>88.28</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>liposomal-magtein-quicksilver-scientific</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/Liposomal_20Magtein_20_20Quicksilver_20Scientific_01.webp?v=1764586008</image>
