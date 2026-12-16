@@ -1314,7 +1314,7 @@
     <tags>low_vat_rate</tags>
     <price>29.42</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>multivitamin-plus-topical-patch-30-day-supply-30-patches</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/Copy_20of_20MV-001_20UK_20PMD_20MultiVit_20Nov_202025-2.webp?v=1768000792</image>
@@ -3430,17 +3430,23 @@
   <product>
     <sku>SH_072</sku>
     <barcode>810007520544</barcode>
-    <title>Optimal Iron WIth Cofactors - 90 Capsules | Seeking Health</title>
+    <title>Iron With Cofactors - 90 Capsules | Seeking Health</title>
     <vendor>Seeking Health</vendor>
     <product_type/>
-    <description>&lt;p&gt;Optimal Iron with Cofactors provides a well-tolerated form of iron with nutrients that support healthy iron metabolism and utilisation.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;li&gt;Copper contributes to maintenance of normal connective tissues&lt;/li&gt;&lt;li&gt;Copper contributes to normal energy-yielding metabolism&lt;/li&gt;&lt;li&gt;Copper contributes to normal functioning of the nervous system&lt;/li&gt;&lt;li&gt;Copper contributes to normal iron transport in the body&lt;/li&gt;&lt;li&gt;Copper contributes to the normal function of the immune system&lt;/li&gt;&lt;li&gt;Copper contributes to the protection of cells from oxidative stress&lt;/li&gt;&lt;li&gt;Copper contributes to normal hair &amp;amp; skin pigmentation&lt;/li&gt;&lt;li&gt;Iron contributes to normal cognitive development of children.&lt;/li&gt;&lt;li&gt;Iron contributes to normal cognitive function.&lt;/li&gt;&lt;li&gt;Iron contributes to normal energy-yielding metabolism.&lt;/li&gt;&lt;li&gt;Iron contributes to normal formation of red blood cells and haemoglobin.&lt;/li&gt;&lt;li&gt;Iron contributes to normal oxygen transport in the body.&lt;/li&gt;&lt;li&gt;Iron has a role in the process of cell division.&lt;/li&gt;&lt;li&gt;Iron contributes to the normal function of the immune system.&lt;/li&gt;&lt;li&gt;Iron contributes to the reduction of tiredness and fatigue.&lt;/li&gt;&lt;li&gt;Vitamin A contributes to normal iron metabolism.&lt;/li&gt;&lt;li&gt;Vitamin A contributes to the maintenance of normal mucous membranes, skin, and vision.&lt;/li&gt;&lt;li&gt;Vitamin A contributes to the normal function of the immune system.&lt;/li&gt;&lt;li&gt;Vitamin A has a role in the process of cell specialization.&lt;/li&gt;&lt;li&gt;Riboflavin contributes to normal energy-yielding metabolism.&lt;/li&gt;&lt;li&gt;Riboflavin contributes to normal functioning of the nervous system.&lt;/li&gt;&lt;li&gt;Riboflavin contributes to the maintenance of normal mucous membranes, skin, vision, and red blood cells.&lt;/li&gt;&lt;li&gt;Riboflavin contributes to the normal metabolism of iron.&lt;/li&gt;&lt;li&gt;Riboflavin contributes to the protection of cells from oxidative stress.&lt;/li&gt;&lt;li&gt;Riboflavin contributes to the reduction of tiredness and fatigue.&lt;/li&gt;&lt;li&gt;Vitamin C contributes to maintaining the normal function of the immune system during and after intense physical exercise.&lt;/li&gt;&lt;li&gt;Vitamin C contributes to normal collagen formation for the normal function of blood vessels, bones, cartilage, skin, teeth, and gums.&lt;/li&gt;&lt;li&gt;Vitamin C contributes to normal energy-yielding metabolism.&lt;/li&gt;&lt;li&gt;Vitamin C contributes to normal functioning of the nervous system.&lt;/li&gt;&lt;li&gt;Vitamin C contributes to normal psychological function.&lt;/li&gt;&lt;li&gt;Vitamin C contributes to the normal function of the immune system.&lt;/li&gt;&lt;li&gt;Vitamin C contributes to the reduction of tiredness and fatigue.&lt;/li&gt;&lt;li&gt;Vitamin C contributes to the regeneration of the reduced form of Vitamin E.&lt;/li&gt;&lt;li&gt;Vitamin C increases iron absorption. &lt;/li&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;A standalone iron supplement is not always beneficial as it can be difficult for the body to absorb and utilise. The form of iron used in this formula is Ferrochel® Ferrous Bisglycinate Chelate, a patented form that is gentle on the stomach and well tolerated by those sensitive to iron supplementation. This supplement also includes vitamins and minerals as cofactors needed for absorption of iron. It contains Vitamin C, and Vitamin A to support absorption, as well as betaine HCL.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;b&gt;*Disclaimer:&lt;/b&gt; Our supplements are trusted and selected by practitioners. Legislation limits the information we can share. For complete details, please refer to a medical library.</description>
+    <description>&lt;p&gt;&lt;strong&gt;Key benefits&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;Iron contributes to normal formation of red blood cells and haemoglobin&lt;/li&gt;
+&lt;li&gt;Iron contributes to normal oxygen transport in the body&lt;/li&gt;
+&lt;li&gt;Vitamin C increases iron absorption&lt;/li&gt;
+&lt;li&gt;Copper contributes to normal iron transport in the body&lt;/li&gt;
+&lt;li&gt;Vitamin A contributes to normal iron metabolism&lt;/li&gt;
+&lt;/ul&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Seeking Health&lt;/strong&gt; Iron with Cofactors combines chelated iron with a selection of vitamins and minerals involved in iron metabolism, in one capsule a day.&lt;/p&gt;&lt;p&gt;Iron is provided as ferrous bisglycinate (Ferrochel®), iron bound to the amino acid glycine, developed by Albion® Minerals. Each capsule provides 29 mg of iron. Iron contributes to the reduction of tiredness and fatigue and to normal energy-yielding metabolism.&lt;/p&gt;&lt;p&gt;Alongside iron, the formula contains vitamin C as ascorbic acid, copper as copper bisglycinate (Albion®), and vitamin A from both beta-carotene and retinyl palmitate. Riboflavin, as riboflavin 5'-phosphate, contributes to the normal metabolism of iron. Biotin contributes to normal energy-yielding metabolism. The formula also contains betaine hydrochloride and the enzyme lipase.&lt;/p&gt;&lt;p&gt;Iron with Cofactors is suitable for vegans and contains no dairy, eggs, fish, shellfish, tree nuts, peanuts, wheat, soy, sesame, gluten, GMO, artificial colours or artificial flavours.&lt;/p&gt;</description>
     <tags>low_vat_rate</tags>
     <price>21.60</price>
     <compare_at_price>26.15</compare_at_price>
     <available>false</available>
     <quantity>0</quantity>
     <handle>optimal-iron-plus-cofactors-90-capsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/Optimal_20Iron_20WIth_20Cofactors_20-_2090_20Capsules_20_20Seeking_20Health_91a4a2d4-30b5-4ebf-80b6-824db692551a.png?v=1764586734</image>
+    <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/IRON-COF-CAP_yf4cgt.webp?v=1797377065</image>
     <variant_title>Default Title</variant_title>
     <option1>Default Title</option1>
     <option2/>
@@ -4020,149 +4026,6 @@
     <option1>Default Title</option1>
     <option2/>
     <weight>31.0</weight>
-    <weight_unit>GRAMS</weight_unit>
-  </product>
-  <product>
-    <sku>SH_154</sku>
-    <barcode>810007521596</barcode>
-    <title>Prenatal Essentials Methyl-Free - 60 Capsules | Seeking Health</title>
-    <vendor>Seeking Health</vendor>
-    <product_type/>
-    <description>&lt;p data-mce-fragment=&quot;1&quot;&gt;Prenatal Essentials Methyl-Free by Seeking Health is a high quality prenatal multivitamin that includes all the essential nutrients and is suitable for those who experience side effects from taking methylated nutrients.&lt;/p&gt;&lt;ul&gt;
-&lt;li style=&quot;line-height: 2;&quot;&gt;Contains nutrients in bio-available, methyl-free forms&lt;/li&gt;
-&lt;li style=&quot;line-height: 2;&quot;&gt;Contains folate, as folinic acid (calcium folinate)&lt;/li&gt;
-&lt;li style=&quot;line-height: 2;&quot;&gt;Contains essential vitamins, minerals, and nutrients&lt;/li&gt;
-&lt;li style=&quot;line-height: 2;&quot;&gt;Can be taken before, during, and after pregnancy and throughout breastfeeding&lt;/li&gt;
-&lt;/ul&gt;&lt;p data-mce-fragment=&quot;1&quot;&gt;Prenatal Essentials MF is a great choice for women who are looking for an affordable, high-quality, methyl-free prenatal multivitamin. Some women experience side effects when taking methylated forms of nutrients such as folate and B12. This supplement supports methylation, by providing essential nutrients in forms that are highly bioavailable, yet methyl-free, preventing side effects in sensitive individuals.&lt;/p&gt;&lt;ul style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Tagetes contributets to improving the visual acuity.&lt;span style=&quot;white-space: pre;&quot;&gt;	&lt;/span&gt;Health claim ID 4487 pending European approval.&lt;span style=&quot;letter-spacing: 0px;&quot;&gt;&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Zinc contributes to the normal function of the immune system&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Zinc contributes to the maintenance of normal testosterone levels in the blood&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Zinc contributes to normal protein &amp;amp; DNA synthesis&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Zinc contributes to normal metabolism of fatty acids &amp;amp; vitamin A&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Zinc contributes to normal macronutrient, carbohydrate &amp;amp; acid-base metabolism&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Zinc has a role in the process of cell division&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Zinc contributes to the protection of cells from oxidative stress&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Iodine contributes to normal cognitive function&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Iodine contributes to normal energy-yielding metabolism&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Iodine contributes to normal functioning of the nervous system&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Iodine contributes to the normal growth of children&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Iodine contributes to the maintenance of normal skin&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Iodine contributes to the normal production of thyroid hormones and normal thyroid function&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Magnesium contributes to a reduction of tiredness and fatigue&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Magnesium contributes to normal muscle function&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Magnesium has a role in the process of cell division&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Magnesium contributes to normal psychological function&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Magnesium contributes to normal protein synthesis&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Magnesium contributes to the maintenance of normal bones &amp;amp; teeth&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Magnesium contributes to normal energy-yielding metabolism&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Magnesium contributes to electrolyte balance&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Magnesium contributes to normal functioning of the nervous system&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Manganese contributes to normal energy-yielding metabolism&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Manganese contributes to the maintenance of normal bones&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Manganese contributes to the normal formation of connective tissue&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Manganese contributes to the protection of cells from oxidative stress&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Copper contributes to maintenance of normal connective tissues&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Copper contributes to normal energy-yielding metabolism&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Copper contributes to normal functioning of the nervous system&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Copper contributes to normal iron transport in the body&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Copper contributes to the normal function of the immune system&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Copper contributes to the protection of cells from oxidative stress&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Copper contributes to normal hair &amp;amp; skin pigmentation&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Calcium and vitamin D help to reduce the loss of bone mineral in post-menopausal women. &lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Calcium and vitamin D are needed for normal growth and development of bone in children.&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Calcium contributes to normal blood clotting&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Calcium contributes to normal energy-yielding metabolism&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Calcium contributes to normal muscle function&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Calcium contributes to normal neurotransmission&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Calcium contributes to the normal function of digestive enzymes&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Calcium has a role in the process of cell division and specialisation&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Calcium is needed for the maintenance of normal bones&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Calcium is needed for the maintenance of normal teeth&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Chromium contributes to normal macronutrient metabolism&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Chromium contributes to the maintenance of normal blood glucose levels&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Molybdenum contributes to normal sulphur amino acid metabolism&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Selenium contributes to normal spermatogenesis&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Selenium contributes to the maintenance of normal hair &amp;amp; nails&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;span style=&quot;letter-spacing: 0px;&quot;&gt;Vitamin A contributes to normal iron metabolism&lt;/span&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin A contributes to the maintenance of normal mucous membranes, skin &amp;amp; vision&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin A contributes to the normal function of the immune system&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin A has a role in the process of cell specialisation&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Thiamine contributes to normal energy-yielding metabolism&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Thiamine contributes to normal functioning of the nervous system&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Thiamine contributes to normal psychological function&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Thiamine contributes to the normal function of the heart&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Riboflavin contributes to normal energy-yielding metabolism&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Riboflavin contributes to normal functioning of the nervous system&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Riboflavin contributes to the maintenance of normal mucous membranes, skin, vision &amp;amp; red blood cells&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Riboflavin contributes to the normal metabolism of iron&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Riboflavin contributes to the protection of cells from oxidative stress&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Riboflavin contributes to the reduction of tiredness and fatigue&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Niacin contributes to normal psychological function&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Niacin contributes to normal energy-yielding metabolism&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Niacin contributes to normal functioning of the nervous system&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Niacin contributes to the maintenance of normal mucous membranes &amp;amp; skin&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Niacin contributes to the reduction of tiredness and fatigue&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Pantothenic acid contributes to normal synthesis and metabolism of steroid hormones, vitamin D and some neurotransmitters&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin B6 contributes to normal homocysteine,  energy-yielding , protein and glycogen metabolism&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin B6 contributes to normal psychological function&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin B6 contributes to normal red blood cell formation&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin B6 contributes to the normal function of the immune &amp;amp; nervous system&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin B6 contributes to the reduction of tiredness and fatigue&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin B6 contributes to the regulation of hormonal activity&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin B6 contributes to normal cysteine synthesis&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Biotin contributes to normal energy-yielding metabolism&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Biotin contributes to normal functioning of the nervous system&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Biotin contributes to the maintenance of normal mucous membranes&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Biotin contributes to normal macronutrient metabolism&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Biotin contributes to normal psychological function&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Biotin contributes to the maintenance of normal hair &amp;amp; skin&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Folate contributes to maternal tissue growth during pregnancy&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Folate contributes to normal amino acid synthesis&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Folate contributes to normal blood formation&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Folate contributes to normal homocysteine metabolism&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Folate contributes to normal psychological function&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Folate contributes to the normal function of the immune system&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Folate contributes to the reduction of tiredness and fatigue&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Folate has a role in the process of cell division&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Supplemental folic acid intake increases maternal folate status. Low maternal folate status is a risk factor in the development of neural tube defects in the developing foetus.&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin B12 contributes to normal functioning of the nervous &amp;amp; immune system&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin B12 contributes to normal psychological function&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin B12 contributes to normal energy-yielding &amp;amp; homocysteine metabolism&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin B12 contributes to normal red blood cell formation&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin B12 contributes to the reduction of tiredness and fatigue&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin B12 has a role in the process of cell division&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin C contributes to maintain the normal function of the immune system during and after intense physical exercise&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin C contributes to normal collagen formation for the normal function of blood vessels, bones, cartilage, skin, teeth &amp;amp; gums&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin C contributes to normal energy-yielding metabolism&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin C contributes to normal functioning of the nervous system&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin C contributes to normal psychological function&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin C contributes to the normal function of the immune system&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin C contributes to the reduction of tiredness and fatigue&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin C contributes to the regeneration of the reduced form of vitamin E&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin C increases iron absorption&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin D contributes to normal absorption of calcium and phosphorus&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin D contributes to normal blood calcium levels&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin D contributes to the maintenance of normal bones&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin D contributes to the maintenance of normal muscle function&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin D contributes to the maintenance of normal teeth&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin D contributes to the normal function of the immune system&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin D has a role in the process of cell division&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin D contributes to the normal function of the immune system in children.&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin E contributes to the protection of cells from oxidative stress&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin K contributes to normal blood clotting&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin K contributes to the maintenance of normal bones&lt;/font&gt;&lt;/li&gt;
-&lt;/ul&gt;&lt;b&gt;*Disclaimer: &lt;/b&gt;Our supplements are trusted and selected by practitioners. Legislation limits the information we can share. For complete details, please refer to a medical library.</description>
-    <tags>low_vat_rate</tags>
-    <price>37.16</price>
-    <compare_at_price/>
-    <available>false</available>
-    <quantity>0</quantity>
-    <handle>prenatal-essentials-methyl-free-60-capsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/Prenatal_20Essentials_20Methyl-Free_20-_2060_20Capsules_20_20Seeking_20Health_02.webp?v=1764586390</image>
-    <variant_title>Default Title</variant_title>
-    <option1>Default Title</option1>
-    <option2/>
-    <weight>129.0</weight>
     <weight_unit>GRAMS</weight_unit>
   </product>
   <product>
@@ -15117,7 +14980,7 @@
     <tags>low_vat_rate, Practitioner Only</tags>
     <price>26.15</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <quantity>0</quantity>
     <handle>profloragg-25b-30-capsules-pure-encapsulations</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/PUR_0180-ProFloraGG-25B.png?v=1738238809</image>
@@ -24711,6 +24574,84 @@
     <option1>Default Title</option1>
     <option2/>
     <weight>200.0</weight>
+    <weight_unit>GRAMS</weight_unit>
+  </product>
+  <product>
+    <sku>NC_038</sku>
+    <barcode>8720648640575</barcode>
+    <title>Daily Electrolytes Cucumber Mint - 180g | NoordCode</title>
+    <vendor>NoordCode</vendor>
+    <product_type/>
+    <description>&lt;p&gt;&lt;strong&gt;Key benefits&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;Potassium contributes to normal muscle function&lt;/li&gt;
+&lt;li&gt;Potassium contributes to normal functioning of the nervous system&lt;/li&gt;
+&lt;li&gt;Magnesium contributes to electrolyte balance&lt;/li&gt;
+&lt;li&gt;Magnesium contributes to a reduction of tiredness and fatigue&lt;/li&gt;
+&lt;li&gt;Sugar-free, with a subtle cucumber and mint flavour&lt;/li&gt;
+&lt;/ul&gt;&lt;p&gt; &lt;/p&gt;&lt;p&gt;&lt;strong&gt;NoordCode&lt;/strong&gt; Daily Electrolytes Cucumber Mint is a sugar-free electrolyte powder for daily use. Each serving provides potassium, magnesium, sodium and chloride, and dissolves easily in water for a lightly flavoured drink.&lt;/p&gt;&lt;p&gt;The formula mainly contains potassium and magnesium, with a potassium-to-sodium ratio of 10:1, inspired by natural sources such as coconut water. Potassium is provided as potassium citrate. Magnesium comes from Aquamin™ Mg Soluble, a magnesium citrate derived from sea minerals that naturally contains trace minerals. Magnesium also contributes to normal muscle function and to the maintenance of normal bones.&lt;/p&gt;&lt;p&gt;Sodium and chloride come from unrefined sea salt. With its relatively low sodium content, Daily Electrolytes is designed for everyday use.&lt;/p&gt;&lt;p&gt;The drink is sweetened with steviol glycosides from stevia. Natural flavouring gives it a subtle cucumber and mint taste, and its mild acidity makes it pleasant for regular use. One 180 g jar provides 60 servings.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;NoordCode&lt;/strong&gt; is a Dutch brand. Daily Electrolytes is produced in Europe.&lt;/p&gt;&lt;p&gt;A varied and balanced diet and a healthy lifestyle are important.&lt;/p&gt;</description>
+    <tags>all_products_tag, low_vat_rate</tags>
+    <price>0.00</price>
+    <compare_at_price/>
+    <available>true</available>
+    <quantity>0</quantity>
+    <handle>daily-electrolytes-cucumber-mint-180g</handle>
+    <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/DailyElectrolytesCucumberMint180gNoordCode_01.webp?v=1797376694</image>
+    <variant_title>Default Title</variant_title>
+    <option1>Default Title</option1>
+    <option2/>
+    <weight>230.0</weight>
+    <weight_unit>GRAMS</weight_unit>
+  </product>
+  <product>
+    <sku>NC_037</sku>
+    <barcode>8720648640582</barcode>
+    <title>Daily Electrolytes Passionfruit Papaya - 180g | NoordCode</title>
+    <vendor>NoordCode</vendor>
+    <product_type/>
+    <description>&lt;p&gt;&lt;strong&gt;Key benefits&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;Potassium contributes to normal muscle function&lt;/li&gt;
+&lt;li&gt;Potassium contributes to normal functioning of the nervous system&lt;/li&gt;
+&lt;li&gt;Magnesium contributes to electrolyte balance&lt;/li&gt;
+&lt;li&gt;Magnesium contributes to a reduction of tiredness and fatigue&lt;/li&gt;
+&lt;li&gt;Sugar-free, with a subtle passionfruit and papaya flavour&lt;/li&gt;
+&lt;/ul&gt;&lt;p&gt; &lt;/p&gt;&lt;p&gt;&lt;strong&gt;NoordCode&lt;/strong&gt; Daily Electrolytes Passionfruit Papaya is a sugar-free electrolyte powder for daily use. Each serving provides potassium, magnesium, sodium and chloride, and dissolves easily in water for a lightly flavoured drink.&lt;/p&gt;&lt;p&gt;The formula mainly contains potassium and magnesium, with a potassium-to-sodium ratio of 10:1, inspired by natural sources such as coconut water. Potassium is provided as potassium citrate. Magnesium comes from Aquamin™ Mg Soluble, a magnesium citrate derived from sea minerals that naturally contains trace minerals. Magnesium also contributes to normal muscle function and to the maintenance of normal bones.&lt;/p&gt;&lt;p&gt;Sodium and chloride come from unrefined sea salt. With its relatively low sodium content, Daily Electrolytes is designed for everyday use.&lt;/p&gt;&lt;p&gt;The drink is sweetened with steviol glycosides from stevia. Natural flavouring gives it a subtle passionfruit and papaya taste, and its mild acidity makes it pleasant for regular use. One 180 g jar provides 60 servings.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;NoordCode&lt;/strong&gt; is a Dutch brand. Daily Electrolytes is produced in Europe.&lt;/p&gt;&lt;p&gt;A varied and balanced diet and a healthy lifestyle are important.&lt;/p&gt;</description>
+    <tags>all_products_tag, low_vat_rate</tags>
+    <price>0.00</price>
+    <compare_at_price/>
+    <available>true</available>
+    <quantity>0</quantity>
+    <handle>daily-electrolytes-passionfruit-papaya-180g</handle>
+    <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/DailyElectrolytesPassionfruitPapaya180gNoordCode_01.webp?v=1797376931</image>
+    <variant_title>Default Title</variant_title>
+    <option1>Default Title</option1>
+    <option2/>
+    <weight>230.0</weight>
+    <weight_unit>GRAMS</weight_unit>
+  </product>
+  <product>
+    <sku>NC_039</sku>
+    <barcode>8720648640759</barcode>
+    <title>Ultimate EAA Formula Blackcurrant Raspberry - 210g | NoordCode</title>
+    <vendor>NoordCode</vendor>
+    <product_type/>
+    <description>&lt;p&gt;&lt;strong&gt;Key benefits&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;Protein contributes to a growth in muscle mass&lt;/li&gt;
+&lt;li&gt;Protein contributes to the maintenance of muscle mass&lt;/li&gt;
+&lt;li&gt;Protein contributes to the maintenance of normal bones&lt;/li&gt;
+&lt;li&gt;All nine essential amino acids in free form&lt;/li&gt;
+&lt;li&gt;Sugar-free, with a blackcurrant raspberry flavour&lt;/li&gt;
+&lt;/ul&gt;&lt;p&gt; &lt;/p&gt;&lt;p&gt;&lt;strong&gt;NoordCode&lt;/strong&gt; Ultimate EAA Formula Blackcurrant Raspberry provides all nine essential amino acids (EAAs) in one fully transparent formula, with 5 g of free-form essential amino acids per serving. Every amino acid is listed with its own amount, without proprietary blends.&lt;/p&gt;&lt;p&gt;Essential amino acids are the nine amino acids the body cannot make itself, so they must come from the diet. Each serving is built around L-leucine, together with L-lysine, L-isoleucine, L-valine, L-threonine, L-phenylalanine, L-histidine, L-tryptophan and L-methionine.&lt;/p&gt;&lt;p&gt;Because the amino acids are already in free form, Ultimate EAA Formula is a lighter alternative to a protein shake. It can be taken before or during training, or between meals. EAAs are not a replacement for protein-rich foods or a complete protein shake.&lt;/p&gt;&lt;p&gt;Amino acids naturally taste bitter. Natural flavouring and steviol glycosides from stevia give the drink a fresh blackcurrant raspberry taste. One 210 g jar provides 30 servings.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;NoordCode&lt;/strong&gt; is a Dutch brand. Ultimate EAA Formula is made in Europe.&lt;/p&gt;&lt;p&gt;A varied and balanced diet and a healthy lifestyle are important.&lt;/p&gt;</description>
+    <tags>all_products_tag, low_vat_rate</tags>
+    <price>0.00</price>
+    <compare_at_price/>
+    <available>true</available>
+    <quantity>0</quantity>
+    <handle>ultimate-eaa-formula-blackcurrant-raspberry-210g</handle>
+    <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/UltimateEAAFormulaBlackcurrantRaspberry210gNoordCode_01.webp?v=1797376966</image>
+    <variant_title>Default Title</variant_title>
+    <option1>Default Title</option1>
+    <option2/>
+    <weight>281.0</weight>
     <weight_unit>GRAMS</weight_unit>
   </product>
 </products>
