@@ -135,7 +135,7 @@
     <tags>low_vat_rate</tags>
     <price>62.12</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <quantity>0</quantity>
     <handle>seriphos-100-capsules</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/71448.webp?v=1780957104</image>
@@ -1314,7 +1314,7 @@
     <tags>low_vat_rate</tags>
     <price>29.42</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <quantity>0</quantity>
     <handle>multivitamin-plus-topical-patch-30-day-supply-30-patches</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/Copy_20of_20MV-001_20UK_20PMD_20MultiVit_20Nov_202025-2.webp?v=1768000792</image>
@@ -4777,7 +4777,7 @@
     <tags>low_vat_rate</tags>
     <price>35.63</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>b-12-methyl-folate-1-000-mcg-800mcg-100-capsules</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/VTL_06-B12-Methyl-Folate_94d0d264-47e5-4836-942e-8e7b3b1d5b73.png?v=1764586728</image>
@@ -4817,7 +4817,7 @@
     <tags>low_vat_rate</tags>
     <price>67.57</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>blood-sugar-support</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/VTL_11_a8939dec-290e-43e3-ab08-fc63a210a4ae.png?v=1764585868</image>
@@ -4888,7 +4888,7 @@
     <tags>low_vat_rate</tags>
     <price>41.08</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>dgl-powder-deglycyrrhizinated-licorice-120g</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/VTL_17_81ff979e-3406-434f-947a-ddda23aeb0f7.png?v=1764586121</image>
@@ -5200,7 +5200,7 @@
     <tags>low_vat_rate</tags>
     <price>34.87</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>taurine-1000mg-120-capsules</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/VN_AmazonSlides_VNTAU1.REV01_NEWLOOK_20_281_29.jpg?v=1764586036</image>
@@ -10434,7 +10434,7 @@
     <tags>low_vat_rate</tags>
     <price>42.50</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <quantity>0</quantity>
     <handle>curcumasorb-90-capsules</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/PUR_0166-CurcumaSorb-90s_84698bf5-18ae-4859-9398-0dd83d72ec4a.png?v=1764585701</image>
@@ -13396,22 +13396,24 @@
   <product>
     <sku>OH_02</sku>
     <barcode>617270077290</barcode>
-    <title>Primeadine® GF Gluten-Free Spermidine Supplements - 60 Tablets | Oxford Healthspan</title>
+    <title>Primeadine® GF Gluten-Free Spermidine Supplements - 120 Tablets | Oxford Healthspan</title>
     <vendor>Oxford Healthspan</vendor>
     <product_type/>
-    <description>&lt;div&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Primeadine® GF is a completely plant-based spermidine supplement that is gluten-free, sourced and crafted in the longevity islands of Okinawa, Japan – a region known for harboring some of the world's longest-lived individuals. Each serving delivers 1.2mg of the purest and most readily absorbed spermidine, along with additional autophagy inducers derived from a distinctive blend of Okinawan chlorella, Shikuwasa lime, and turmeric.&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;What are the benefits?&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;&lt;ul&gt;
-&lt;li&gt;Sounder, deeper sleep&lt;/li&gt;
-&lt;li&gt;Stronger, healthier hair, skin, and nails&lt;/li&gt;
-&lt;li&gt;Elevated energy and vitality&lt;/li&gt;
-&lt;/ul&gt;
-&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;For those who are gluten-sensitive or have Celiac disease but still seek the healthspan-promoting benefits of plant-derived spermidine, Primeadine® GF provides an ideal solution.&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;&lt;i&gt;To fully experience the comprehensive benefits, we recommend consistent use of Primeadine® GF for a minimum of 12 weeks. The most favorable outcomes are observed with continuous and regular usage.&lt;br&gt;&lt;/i&gt;&lt;/font&gt;&lt;/div&gt;</description>
+    <description>&lt;p&gt;&lt;strong&gt;Key benefits&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;Vitamin D contributes to the process of cell division&lt;/li&gt;
+&lt;li&gt;Turmeric contributes to healthy skin&lt;sup&gt;1&lt;/sup&gt;
+&lt;/li&gt;
+&lt;li&gt;Whole-food spermidine from chlorella, shikuwasa lime peel and turmeric&lt;/li&gt;
+&lt;li&gt;Ingredients sourced in Okinawa, Japan&lt;/li&gt;
+&lt;li&gt;Gluten-free&lt;/li&gt;
+&lt;/ul&gt;&lt;p&gt; &lt;/p&gt;&lt;p&gt;Primeadine® GF by &lt;strong&gt;Oxford Healthspan&lt;/strong&gt; is a gluten-free, whole-food spermidine supplement sourced from Okinawa, Japan. It combines broken cell wall chlorella, shikuwasa lime peel and autumn turmeric.&lt;/p&gt;&lt;p&gt;Together, these whole foods provide 1.3 mg of naturally occurring spermidine per daily portion of 4 tablets, as well as lutein, vitamin D, vitamin K and folate. There are no added synthetic vitamins or isolated nutrients.&lt;/p&gt;&lt;p&gt;A varied and balanced diet and a healthy lifestyle are important.&lt;/p&gt;&lt;p&gt;&lt;small&gt;&lt;sup&gt;1&lt;/sup&gt;Health claim pending European authorisation (ID 4008)&lt;/small&gt;&lt;/p&gt;</description>
     <tags>low_vat_rate</tags>
     <price>98.09</price>
     <compare_at_price/>
     <available>false</available>
     <quantity>0</quantity>
     <handle>primeadine®-gf-gluten-free-spermidine-supplements-60-tablets-oxford-healthspan-1</handle>
-    <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/primeadine-gf-bottles-tablets-oxford-healthspan_grande_84f529c9-25ed-474a-bc3c-639dcd7e217e.webp?v=1764585764</image>
+    <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/OH_02_Primeadine_GF_FOP.webp?v=1797549772</image>
     <variant_title>Default Title</variant_title>
     <option1>Default Title</option1>
     <option2/>
@@ -13424,19 +13426,19 @@
     <title>Primeadine® Original Spermidine Supplements - 90 Capsules | Oxford Healthspan</title>
     <vendor>Oxford Healthspan</vendor>
     <product_type/>
-    <description>&lt;div&gt;Primeadine® Original is a completely plant-based spermidine supplement designed to promote healthy aging and stimulate cellular renewal, specifically autophagy. Each serving contains 1mg of the purest and most easily absorbed spermidine sourced from concentrated and defatted Japanese wheat germ extract.&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;What are the benefits?&lt;br&gt;
-&lt;/div&gt;&lt;div&gt;&lt;ul&gt;
-&lt;li&gt;Sounder, deeper sleep&lt;/li&gt;
-&lt;li&gt;Stronger, healthier hair, skin, and nails&lt;/li&gt;
-&lt;li&gt;Elevated energy and vitality&lt;/li&gt;
-&lt;/ul&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;The entirely food-derived spermidine found in Primeadine® Original is accompanied by naturally occurring polyamines such as putrescine and spermine. In addition, the supplement includes a unique prebiotic fiber that supports spermidine production in your gut biome. This combination of extra polyamines and prebiotic fiber forms a beneficial recycling loop, assisting your body in generating more spermidine.&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;i&gt;For optimal results, we recommend consistently taking Primeadine® for a minimum of 12 weeks to fully experience its benefits. Continuous use is key to achieving the best outcomes.&lt;/i&gt;&lt;/div&gt;</description>
+    <description>&lt;p&gt;&lt;strong&gt;Key benefits&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;Spermidine-rich wheat germ extract, sourced in Japan&lt;/li&gt;
+&lt;li&gt;1 mg naturally occurring spermidine per daily portion&lt;/li&gt;
+&lt;li&gt;Naturally contains the polyamines spermine and putrescine&lt;/li&gt;
+&lt;li&gt;Wheat germ defatted for a stable extract&lt;/li&gt;
+&lt;/ul&gt;&lt;p&gt; &lt;/p&gt;&lt;p&gt;Primeadine® Original by &lt;strong&gt;Oxford Healthspan&lt;/strong&gt; is a whole-food spermidine supplement made from concentrated, defatted wheat germ extract, sourced in Japan.&lt;/p&gt;&lt;p&gt;Each daily portion of 3 capsules provides 1 mg of spermidine, a polyamine that occurs naturally in wheat germ. The extract also naturally contains the polyamines spermine and putrescine.&lt;/p&gt;&lt;p&gt;The wheat germ is defatted to remove polyunsaturated fatty acids (PUFAs), which helps keep the extract stable.&lt;/p&gt;</description>
     <tags>low_vat_rate</tags>
     <price>97.00</price>
     <compare_at_price/>
     <available>true</available>
     <quantity>0</quantity>
     <handle>primeadine®-original-spermidine-supplements-90-capsules-oxford-healthspan-1</handle>
-    <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/primeadine-original-oxford-healthspan_3b1ec5fb-67a0-4bb0-bc44-da122713e763.webp?v=1764586370</image>
+    <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/OH_01_Primeadine_Original_FOP.webp?v=1797549547</image>
     <variant_title>Default Title</variant_title>
     <option1>Default Title</option1>
     <option2/>
@@ -17232,7 +17234,7 @@
     <tags>low_vat_rate</tags>
     <price>47.48</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>once-daily-multivitamin-60-capsules-vital-nutrients</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/VNONE60.REV00_Front.jpg?v=1764585831</image>
