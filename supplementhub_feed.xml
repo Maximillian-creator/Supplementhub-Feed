@@ -1938,7 +1938,7 @@
     <tags>low_vat_rate</tags>
     <price>46.86</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <quantity>0</quantity>
     <handle>digestive-enzymes-ultra-90-capsules</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/PUR_0006-Digestive-Enzymes-Ultra_ebe7b4f1-5011-4ecf-951b-7cfcd4aa6fef.jpg?v=1764586316</image>
@@ -5386,26 +5386,6 @@
     <weight_unit>GRAMS</weight_unit>
   </product>
   <product>
-    <sku>VTL_92</sku>
-    <barcode>693465437117</barcode>
-    <title>Mannose Powder (Urinary Tract Support) - 50g | Vital Nutrients</title>
-    <vendor>Vital Nutrients</vendor>
-    <product_type/>
-    <description>&lt;p&gt;Mannose Powder contains D-Mannose which is a sugar found in many foods such as cranberries. It a natural product and safe for long-term use.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Suggested use is from ¼ to 1 teaspoon three times daily, dissolved in water in between or with meals, or as directed by a healthcare practitioner.&lt;/p&gt;</description>
-    <tags>low_vat_rate</tags>
-    <price>22.88</price>
-    <compare_at_price>58.85</compare_at_price>
-    <available>false</available>
-    <quantity>0</quantity>
-    <handle>mannose-powder-50g</handle>
-    <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/VTL_92_4ac8f932-df88-4599-85af-c99366cd0d28.png?v=1764586117</image>
-    <variant_title>Default Title</variant_title>
-    <option1>Default Title</option1>
-    <option2/>
-    <weight>81.0</weight>
-    <weight_unit>GRAMS</weight_unit>
-  </product>
-  <product>
     <sku>VTL_93</sku>
     <barcode>693465431115</barcode>
     <title>R-Form Alpha Lipoic Acid 200mg - 60 Capsules | Vital Nutrients</title>
@@ -8187,26 +8167,6 @@
     <option1>Default Title</option1>
     <option2/>
     <weight>157.0</weight>
-    <weight_unit>GRAMS</weight_unit>
-  </product>
-  <product>
-    <sku>NORD_07</sku>
-    <barcode>768990017438</barcode>
-    <title>DHA 830mg (Strawberry Flavour) - 90 Softgels | Nordic Naturals</title>
-    <vendor>Nordic Naturals</vendor>
-    <product_type/>
-    <description>&lt;p data-mce-fragment=&quot;1&quot;&gt;DHA by Nordic Naturals is a potent formula of 480 mg of pure Omega 3 DHA. DHA contributes to maintaining normal brain function, vision, and riglyceride levels in the blood. It also contains EPA and in combination with DHA this contributes to normal heart function, and maintenance of normal blood pressure.&lt;/p&gt;&lt;p data-mce-fragment=&quot;1&quot;&gt;&lt;br&gt;&lt;/p&gt;&lt;p data-mce-fragment=&quot;1&quot;&gt;*Made exclusively from 100% wild-caught anchovies and sardines, in the triglyceride molecular form, the form naturally found in fish, and the form your body most easily absorbs. In a delicious strawberry flavour.&lt;/p&gt;&lt;p data-mce-fragment=&quot;1&quot;&gt;&lt;br&gt;&lt;/p&gt;&lt;p data-mce-fragment=&quot;1&quot;&gt;Suggested use is 2 softgels daily.&lt;/p&gt;</description>
-    <tags>low_vat_rate</tags>
-    <price>44.68</price>
-    <compare_at_price/>
-    <available>false</available>
-    <quantity>0</quantity>
-    <handle>dha-830mg-strawberry-flavour-90-softgels</handle>
-    <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/NORD_07-DHA-90s_d05f845e-12b5-4e8e-941a-ab2861527ae8.jpg?v=1764585715</image>
-    <variant_title>Default Title</variant_title>
-    <option1>Default Title</option1>
-    <option2/>
-    <weight>98.0</weight>
     <weight_unit>GRAMS</weight_unit>
   </product>
   <product>
@@ -11479,7 +11439,7 @@
     <tags>low_vat_rate</tags>
     <price>43.59</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <quantity>0</quantity>
     <handle>thiamega-high-dose-thiamine-complex-60-capsules-objective-nutrients</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/Thiamega_20transparent.webp?v=1769728898</image>
@@ -11757,7 +11717,7 @@
     <tags>low_vat_rate</tags>
     <price>39.23</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <quantity>0</quantity>
     <handle>berberine-advanced-60-capsules-super-botanic</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/Berberine_2001_20_281_29.jpg?v=1764585850</image>
@@ -18582,51 +18542,6 @@
     <option1>Default Title</option1>
     <option2/>
     <weight>145.0</weight>
-    <weight_unit>GRAMS</weight_unit>
-  </product>
-  <product>
-    <sku>THO_067</sku>
-    <barcode>693749255024</barcode>
-    <title>Chromium Picolinate - 60 Capsules | Thorne</title>
-    <vendor>Thorne</vendor>
-    <product_type/>
-    <description>&lt;div&gt;&lt;span style=&quot;font-family: noto-sans;&quot;&gt;Refined flour and refined sugar is significantly depleted of chromium. In addition, metabolic stress, strenuous exercise, and pregnancy can all increase chromium needs.&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-family: noto-sans;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-family: noto-sans;&quot;&gt;&lt;b&gt;Thorne's Chromium Picolinate&lt;/b&gt; provides chromium that is bound to picolinic acid, which facilitates its absorption, so you get chromium's full benefit.&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-family: noto-sans;&quot;&gt;Chromium in the form of picolinate has been widely studied for its support of blood sugar metabolism and insulin sensitivity.&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-family: noto-sans;&quot;&gt;Picolinic acid, a natural mineral chelator produced in the body, is made from the amino acid tryptophan in the liver and kidneys and is transported to the pancreas. During digestion, picolinic acid is secreted from the pancreas into the small intestine.&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-family: noto-sans;&quot;&gt;This product has been third-party tested and certified to verify what's in the package matches what's on the label and to confirm it contains no unsafe levels of contaminants, such as heavy metals, pesticides, and microorganisms.&lt;/span&gt;&lt;/div&gt;&lt;ul&gt;
-&lt;li&gt;&lt;font face=&quot;noto-sans&quot;&gt;Chromium contributes to normal macronutrient metabolism&lt;/font&gt;&lt;/li&gt;
-&lt;li&gt;&lt;font face=&quot;noto-sans&quot;&gt;Chromium contributes to the maintenance of normal blood glucose levels&lt;/font&gt;&lt;/li&gt;
-&lt;/ul&gt;&lt;div style=&quot;&quot;&gt;
-&lt;b style=&quot;font-family: noto-sans; letter-spacing: 0px;&quot;&gt;*Disclaimer: &lt;/b&gt;&lt;span style=&quot;font-family: noto-sans; letter-spacing: 0px;&quot;&gt;Our supplements are trusted and selected by practitioners. Legislation limits the information we can share. For complete details, please refer to a medical library.&lt;/span&gt;
-&lt;/div&gt;</description>
-    <tags>low_vat_rate</tags>
-    <price>34.87</price>
-    <compare_at_price/>
-    <available>false</available>
-    <quantity>0</quantity>
-    <handle>chromium-picolinate-60-capsules-thorne</handle>
-    <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/Plytix_20Images_20-_202025-08-08T141017.488.webp?v=1764585829</image>
-    <variant_title>Default Title</variant_title>
-    <option1>Default Title</option1>
-    <option2/>
-    <weight>42.0</weight>
-    <weight_unit>GRAMS</weight_unit>
-  </product>
-  <product>
-    <sku>THO_070</sku>
-    <barcode>693749519027</barcode>
-    <title>L-Glutamine pulver - 407 g| Thorne</title>
-    <vendor>Thorne</vendor>
-    <product_type/>
-    <description>&lt;div&gt;&lt;span style=&quot;font-family: noto-sans;&quot;&gt;&lt;b&gt;Thorne's L-Glutamine Powder&lt;/b&gt; is NSF Certified for Sport®. Evidence suggests supplemental L-glutamine benefits gastrointestinal health, supports cellular repair and collagen formation after surgery or repair, maintains immune health, and helps restore plasma glutamine levels depleted after periods of physical stress, such as prolonged exhaustive exercise.&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-family: noto-sans;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-family: noto-sans;&quot;&gt;L-glutamine is the most prevalent amino acid in the bloodstream. It is found in high concentration in the gastrointestinal tract, which is its greatest user. Various stress factors – such as trauma, infection, malnutrition, chemotherapy, injury, and high-level athletic training – can adversely affect absorption in the small intestine, leading to food allergies. &lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-family: noto-sans;&quot;&gt;Skeletal muscles contain the greatest intracellular concentration of L-glutamine. But that concentration can be adversely affected by various insults, including injury, infection, chronic stress, malnutrition, and glucocorticoid use. Intense exercise lowers blood levels of glutamine, which can remain low if intense training is repeated without adequate recovery. Research indicates L-glutamine supplementation can offset these conditions.&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-family: noto-sans;&quot;&gt;Because athletes need to know their supplements are trustworthy and compliant, every batch of an NSF Certified for Sport® product is tested for compliance with label claims and to ensure the absence of nearly 300 substances banned by many major athletic organizations.&lt;/span&gt;&lt;/div&gt;</description>
-    <tags>low_vat_rate</tags>
-    <price>114.44</price>
-    <compare_at_price/>
-    <available>false</available>
-    <quantity>0</quantity>
-    <handle>l-glutamine-pulver-504-g-thorne</handle>
-    <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/Plytix_20Images_20-_202025-08-08T153423.110.webp?v=1764586522</image>
-    <variant_title>Default Title</variant_title>
-    <option1>Default Title</option1>
-    <option2/>
-    <weight>407.0</weight>
     <weight_unit>GRAMS</weight_unit>
   </product>
   <product>
