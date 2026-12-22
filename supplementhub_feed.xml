@@ -614,7 +614,7 @@
     <tags>low_vat_rate</tags>
     <price>123.16</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>absorb-element-unsweetened-vanilla-1kg</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/LTYG_11-Unsweetened-Vanilla_1_13be8ee8-70a6-4715-8a5f-2ce80da9781a.png?v=1764585719</image>
