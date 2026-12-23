@@ -11439,7 +11439,7 @@
     <tags>low_vat_rate</tags>
     <price>43.59</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>thiamega-high-dose-thiamine-complex-60-capsules-objective-nutrients</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/Thiamega_20transparent.webp?v=1769728898</image>
@@ -13788,69 +13788,6 @@
     <option1>Default Title</option1>
     <option2/>
     <weight>408.0</weight>
-    <weight_unit>GRAMS</weight_unit>
-  </product>
-  <product>
-    <sku>BBO_012</sku>
-    <barcode>743474993378</barcode>
-    <title>Evening Primrose Oil Liquid - 236.59 ml | Body Bio</title>
-    <vendor>Body Bio</vendor>
-    <product_type/>
-    <description>&lt;div style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;
-&lt;div&gt;Evening primrose oil is extracted from the seeds of evening primrose, which contains gamma-linolenic acid (GLA), an omega-6 fatty acid.&lt;/div&gt;
-&lt;div&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;
-&lt;div&gt;&lt;b&gt;Evening Primrose Oil Uses&lt;/b&gt;&lt;/div&gt;
-&lt;div&gt;&lt;br&gt;&lt;/div&gt;
-&lt;div&gt;Evening primrose oil has long been used as an effective treatment for a variety of ailments. &lt;/div&gt;
-&lt;div&gt;&lt;br&gt;&lt;/div&gt;
-&lt;div&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;span style=&quot;letter-spacing: 0px;&quot;&gt;Evening primrose is a p&lt;/span&gt;recursor of prostaglandins wich are regulators associated with many of the body's metabolic functions*&lt;/li&gt;
-&lt;li&gt;Evening primrose helps maintain hormonal balance.**&lt;/li&gt;
-&lt;li&gt;
-&lt;span style=&quot;letter-spacing: 0px;&quot;&gt;Evening primrose h&lt;/span&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot; style=&quot;letter-spacing: 0px;&quot;&gt;elps maintain healthy skin.***&lt;/font&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;span style=&quot;letter-spacing: 0px;&quot;&gt;Evening primrose e&lt;/span&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot; style=&quot;letter-spacing: 0px;&quot;&gt;nsures an intake of polyunsaturated fatty acids that support a normal, healthy attitude during the menstrual cycle.#&lt;/font&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;span style=&quot;letter-spacing: 0px;&quot;&gt;Evening primrose&lt;/span&gt;&lt;span style=&quot;letter-spacing: 0px;&quot;&gt;upplies polyunsaturated fatty acids (PUFA) needed for &lt;/span&gt;&lt;span style=&quot;letter-spacing: 0px;&quot;&gt;important physiological processes including normal skin &lt;/span&gt;&lt;span style=&quot;letter-spacing: 0px;&quot;&gt;and hair growth/important for healthy, problem-free skin.##&lt;/span&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;span style=&quot;letter-spacing: 0px;&quot;&gt;Evening primrose &lt;/span&gt;&lt;span style=&quot;letter-spacing: 0px;&quot;&gt;supplies polyunsaturated fatty acids needed for important &lt;/span&gt;physiological processes including cholesterol, &lt;span style=&quot;letter-spacing: 0px;&quot;&gt;metabolism and helps maintain heart and vessel health.###&lt;/span&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;div&gt;
-&lt;span style=&quot;letter-spacing: 0px;&quot;&gt;*Health claim ID 2864 pending European approval.&lt;/span&gt;&lt;br&gt;
-&lt;/div&gt;
-&lt;div&gt;**Health claim ID 693 pending European approval.&lt;/div&gt;
-&lt;div&gt;*&lt;span style=&quot;letter-spacing: 0px;&quot;&gt;**Health claim ID 1550 pending European approval.&lt;/span&gt;
-&lt;/div&gt;
-&lt;div&gt;
-&lt;span style=&quot;letter-spacing: 0px;&quot;&gt;#&lt;/span&gt;&lt;span style=&quot;letter-spacing: 0px;&quot;&gt;Health claim ID 1551 pending European approval.&lt;/span&gt;
-&lt;/div&gt;
-&lt;div&gt;
-&lt;span style=&quot;letter-spacing: 0px;&quot;&gt;#&lt;/span&gt;&lt;span style=&quot;letter-spacing: 0px;&quot;&gt;#&lt;/span&gt;&lt;span style=&quot;letter-spacing: 0px;&quot;&gt;Health claim ID 2099 pending European approval.&lt;/span&gt;
-&lt;/div&gt;
-&lt;div&gt;
-&lt;span style=&quot;letter-spacing: 0px;&quot;&gt;#&lt;/span&gt;&lt;span style=&quot;letter-spacing: 0px;&quot;&gt;#&lt;/span&gt;&lt;span style=&quot;letter-spacing: 0px;&quot;&gt;#&lt;/span&gt;&lt;span style=&quot;letter-spacing: 0px;&quot;&gt;Health claim ID 2100 pending European approval.&lt;/span&gt;
-&lt;/div&gt;
-&lt;div&gt;&lt;span style=&quot;letter-spacing: 0px;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;
-&lt;/div&gt;
-&lt;b&gt;*Disclaimer:&lt;/b&gt; Our supplements are trusted and selected by practitioners. Legislation limits the information we can share. For complete details, please refer to a medical library.&lt;br&gt;
-&lt;/div&gt;</description>
-    <tags>all_products_tag, body_bio, low_vat_rate</tags>
-    <price>24.02</price>
-    <compare_at_price>54.49</compare_at_price>
-    <available>false</available>
-    <quantity>0</quantity>
-    <handle>evening-primrose-oil-liquid-236-59-ml-body-bio</handle>
-    <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/Plytix_20Images_20-_202025-09-25T141542.631.webp?v=1764586095</image>
-    <variant_title>Default Title</variant_title>
-    <option1>Default Title</option1>
-    <option2/>
-    <weight>386.0</weight>
     <weight_unit>GRAMS</weight_unit>
   </product>
   <product>
