@@ -5755,7 +5755,7 @@
     <tags>low_vat_rate</tags>
     <price>43.59</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>bio-revive-beta-immune-30-capsules</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/BetaImmune__Web_ProductRender_4127dd7c-ea23-4131-af2d-d25e4dad6cad.png?v=1764586077</image>
@@ -5775,7 +5775,7 @@
     <tags>low_vat_rate</tags>
     <price>43.59</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>bio-me-s-boulardii-60-capsules</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/S.Boulardii_Web.png?v=1764585906</image>
@@ -5815,7 +5815,7 @@
     <tags>low_vat_rate</tags>
     <price>54.49</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>bio-me-barrier-90-capsules</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/Barrier90c_Web.png?v=1764586417</image>
@@ -5875,7 +5875,7 @@
     <tags>low_vat_rate</tags>
     <price>55.58</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>bio-revive-digestive-90-capsules</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/bio-revive-digestive-INVIVO_22_a44e735c-8d81-4fb3-ad54-dd377f14cdf8.png?v=1764585903</image>
@@ -7105,7 +7105,7 @@
     <tags>low_vat_rate, supreme_nutrition</tags>
     <price>45.77</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <quantity>0</quantity>
     <handle>vital-guard-supreme-chrysanthemum-morifolium-335mg-160-capsules</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/SN_029-Vital-Guard-Supreme_c8feb69f-abe4-435e-ad41-ac60676a6d8f.png?v=1764586304</image>
@@ -11439,7 +11439,7 @@
     <tags>low_vat_rate</tags>
     <price>43.59</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <quantity>0</quantity>
     <handle>thiamega-high-dose-thiamine-complex-60-capsules-objective-nutrients</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/Thiamega_20transparent.webp?v=1769728898</image>
@@ -11682,7 +11682,7 @@
     <tags>low_vat_rate</tags>
     <price>37.05</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>super-curcumin-60-capsules-super-botanic</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/01.jpg?v=1764585580</image>
@@ -11717,7 +11717,7 @@
     <tags>low_vat_rate</tags>
     <price>39.23</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>berberine-advanced-60-capsules-super-botanic</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/Berberine_2001_20_281_29.jpg?v=1764585850</image>
@@ -20172,7 +20172,7 @@
     <tags>all_products_tag, low_vat_rate</tags>
     <price>101.93</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>pcos-hormone-fertility-support</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/OmegaGenics_SPM_60_34560_20WEB.webp?v=1768433101</image>
@@ -22748,7 +22748,7 @@
     <tags>all_products_tag, low_vat_rate</tags>
     <price>54.38</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>megamag-kids-teens</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/NA_130-MegaMag-Kids-Teens.webp?v=1781043664</image>
