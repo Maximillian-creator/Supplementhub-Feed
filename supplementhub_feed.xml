@@ -2038,7 +2038,7 @@
     <tags>low_vat_rate</tags>
     <price>23.97</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>zinc-30</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/PUR_0022-Zinc-30-60s_014f6bab-e63d-48c5-98dd-cc781d5a56e4.jpg?v=1764586144</image>
@@ -8489,7 +8489,7 @@
     <tags>low_vat_rate</tags>
     <price>28.33</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>folate-400-90-capsules</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/FOL49UK_RGB.jpg?v=1764586148</image>
@@ -14899,7 +14899,7 @@
     <tags>low_vat_rate, Practitioner Only</tags>
     <price>26.15</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>profloragg-25b-30-capsules-pure-encapsulations</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/PUR_0180-ProFloraGG-25B.png?v=1738238809</image>
@@ -19452,7 +19452,7 @@
     <tags>all_products_tag, low_vat_rate</tags>
     <price>48.35</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <quantity>0</quantity>
     <handle>niacitol-500mg-60-capsules</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/1025948114_max.webp?v=1765754647</image>
