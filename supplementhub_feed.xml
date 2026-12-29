@@ -1354,7 +1354,7 @@
     <tags>low_vat_rate</tags>
     <price>28.33</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <quantity>0</quantity>
     <handle>vitamin-c-plus-topical-patch-30-day-supply-30-patches</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/Copy_20of_20VC-014_20UK_20PMD_20Vitamin_20C_20Oct_202025-2.webp?v=1768000596</image>
@@ -4031,136 +4031,17 @@
   <product>
     <sku>SH_155</sku>
     <barcode>810007521527</barcode>
-    <title>Prenatal Essentials - 60 Capsules | Seeking Health</title>
+    <title>Prenatal Essentials - 90 Capsules | Seeking Health</title>
     <vendor>Seeking Health</vendor>
     <product_type/>
-    <description>&lt;p&gt;Prenatal Essentials contains vitamins and minerals and o&lt;span style=&quot;letter-spacing: 0px;&quot;&gt;ffers bioavailable forms of key nutrients&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Prenatal Essentials can be taken before, during and after pregnancy. It contains folate and also contains the active form of vitamin B12. Does not contain iron, so that you can customise your intake by supplementing according to your needs.&lt;/p&gt;&lt;ul style=&quot;&quot;&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Tagetes contributets to improving the visual acuity.&lt;span style=&quot;white-space: pre;&quot;&gt;	&lt;/span&gt;Health claim ID 4487 pending European approval.&lt;span style=&quot;letter-spacing: 0px;&quot;&gt;&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Zinc contributes to the normal function of the immune system&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Zinc contributes to the maintenance of normal testosterone levels in the blood&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Zinc contributes to normal protein &amp;amp; DNA synthesis&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Zinc contributes to normal metabolism of fatty acids &amp;amp; vitamin A&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Zinc contributes to normal macronutrient, carbohydrate &amp;amp; acid-base metabolism&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Zinc has a role in the process of cell division&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Zinc contributes to the protection of cells from oxidative stress&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Iodine contributes to normal cognitive function&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Iodine contributes to normal energy-yielding metabolism&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Iodine contributes to normal functioning of the nervous system&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Iodine contributes to the normal growth of children&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Iodine contributes to the maintenance of normal skin&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Iodine contributes to the normal production of thyroid hormones and normal thyroid function&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Magnesium contributes to a reduction of tiredness and fatigue&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Magnesium contributes to normal muscle function&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Magnesium has a role in the process of cell division&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Magnesium contributes to normal psychological function&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Magnesium contributes to normal protein synthesis&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Magnesium contributes to the maintenance of normal bones &amp;amp; teeth&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Magnesium contributes to normal energy-yielding metabolism&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Magnesium contributes to electrolyte balance&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Magnesium contributes to normal functioning of the nervous system&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Manganese contributes to normal energy-yielding metabolism&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Manganese contributes to the maintenance of normal bones&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Manganese contributes to the normal formation of connective tissue&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Manganese contributes to the protection of cells from oxidative stress&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Copper contributes to maintenance of normal connective tissues&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Copper contributes to normal energy-yielding metabolism&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Copper contributes to normal functioning of the nervous system&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Copper contributes to normal iron transport in the body&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Copper contributes to the normal function of the immune system&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Copper contributes to the protection of cells from oxidative stress&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Copper contributes to normal hair &amp;amp; skin pigmentation&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Calcium and vitamin D help to reduce the loss of bone mineral in post-menopausal women. &lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Calcium and vitamin D are needed for normal growth and development of bone in children.&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Calcium contributes to normal blood clotting&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Calcium contributes to normal energy-yielding metabolism&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Calcium contributes to normal muscle function&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Calcium contributes to normal neurotransmission&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Calcium contributes to the normal function of digestive enzymes&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Calcium has a role in the process of cell division and specialisation&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Calcium is needed for the maintenance of normal bones&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Calcium is needed for the maintenance of normal teeth&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Chromium contributes to normal macronutrient metabolism&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Chromium contributes to the maintenance of normal blood glucose levels&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Molybdenum contributes to normal sulphur amino acid metabolism&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Selenium contributes to normal spermatogenesis&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Selenium contributes to the maintenance of normal hair &amp;amp; nails&lt;/font&gt;&lt;/li&gt;
-&lt;li style=&quot;&quot;&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot; style=&quot;&quot;&gt;Betaine contributes to normal homocysteine metabolism&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;span style=&quot;letter-spacing: 0px;&quot;&gt;Vitamin A contributes to normal iron metabolism&lt;/span&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin A contributes to the maintenance of normal mucous membranes, skin &amp;amp; vision&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin A contributes to the normal function of the immune system&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin A has a role in the process of cell specialisation&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Thiamine contributes to normal energy-yielding metabolism&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Thiamine contributes to normal functioning of the nervous system&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Thiamine contributes to normal psychological function&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Thiamine contributes to the normal function of the heart&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Riboflavin contributes to normal energy-yielding metabolism&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Riboflavin contributes to normal functioning of the nervous system&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Riboflavin contributes to the maintenance of normal mucous membranes, skin, vision &amp;amp; red blood cells&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Riboflavin contributes to the normal metabolism of iron&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Riboflavin contributes to the protection of cells from oxidative stress&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Riboflavin contributes to the reduction of tiredness and fatigue&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Niacin contributes to normal psychological function&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Niacin contributes to normal energy-yielding metabolism&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Niacin contributes to normal functioning of the nervous system&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Niacin contributes to the maintenance of normal mucous membranes &amp;amp; skin&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Niacin contributes to the reduction of tiredness and fatigue&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Pantothenic acid contributes to normal synthesis and metabolism of steroid hormones, vitamin D and some neurotransmitters&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin B6 contributes to normal homocysteine,  energy-yielding , protein and glycogen metabolism&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin B6 contributes to normal psychological function&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin B6 contributes to normal red blood cell formation&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin B6 contributes to the normal function of the immune &amp;amp; nervous system&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin B6 contributes to the reduction of tiredness and fatigue&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin B6 contributes to the regulation of hormonal activity&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin B6 contributes to normal cysteine synthesis&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Biotin contributes to normal energy-yielding metabolism&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Biotin contributes to normal functioning of the nervous system&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Biotin contributes to the maintenance of normal mucous membranes&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Biotin contributes to normal macronutrient metabolism&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Biotin contributes to normal psychological function&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Biotin contributes to the maintenance of normal hair &amp;amp; skin&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Folate contributes to maternal tissue growth during pregnancy&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Folate contributes to normal amino acid synthesis&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Folate contributes to normal blood formation&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Folate contributes to normal homocysteine metabolism&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Folate contributes to normal psychological function&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Folate contributes to the normal function of the immune system&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Folate contributes to the reduction of tiredness and fatigue&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Folate has a role in the process of cell division&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Supplemental folic acid intake increases maternal folate status. Low maternal folate status is a risk factor in the development of neural tube defects in the developing foetus.&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin B12 contributes to normal functioning of the nervous &amp;amp; immune system&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin B12 contributes to normal psychological function&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin B12 contributes to normal energy-yielding &amp;amp; homocysteine metabolism&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin B12 contributes to normal red blood cell formation&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin B12 contributes to the reduction of tiredness and fatigue&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin B12 has a role in the process of cell division&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin C contributes to maintain the normal function of the immune system during and after intense physical exercise&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin C contributes to normal collagen formation for the normal function of blood vessels, bones, cartilage, skin, teeth &amp;amp; gums&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin C contributes to normal energy-yielding metabolism&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin C contributes to normal functioning of the nervous system&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin C contributes to normal psychological function&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin C contributes to the normal function of the immune system&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin C contributes to the reduction of tiredness and fatigue&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin C contributes to the regeneration of the reduced form of vitamin E&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin C increases iron absorption&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin D contributes to normal absorption of calcium and phosphorus&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin D contributes to normal blood calcium levels&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin D contributes to the maintenance of normal bones&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin D contributes to the maintenance of normal muscle function&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin D contributes to the maintenance of normal teeth&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin D contributes to the normal function of the immune system&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin D has a role in the process of cell division&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin D contributes to the normal function of the immune system in children.&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin E contributes to the protection of cells from oxidative stress&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin K contributes to normal blood clotting&lt;/font&gt;&lt;/li&gt;
-&lt;li style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;&lt;font color=&quot;#1b0c31&quot; face=&quot;noto-sans, Noto Sans, Helvetica, Arial, sans-serif&quot;&gt;Vitamin K contributes to the maintenance of normal bones&lt;/font&gt;&lt;/li&gt;
-&lt;/ul&gt;&lt;p&gt;&lt;b style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;*Disclaimer: &lt;/b&gt;&lt;span style='color: rgb(27, 12, 49); font-family: noto-sans, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif;'&gt;Our supplements are trusted and selected by practitioners. Legislation limits the information we can share. For complete details, please refer to a medical library.&lt;/span&gt;&lt;/p&gt;</description>
+    <description>&lt;p&gt;&lt;strong&gt;Key benefits&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Folate contributes to maternal tissue growth during pregnancy&lt;/li&gt;&lt;li&gt;Iodine contributes to normal cognitive function&lt;/li&gt;&lt;li&gt;Vitamin D and zinc contribute to the normal function of the immune system&lt;/li&gt;&lt;li&gt;Folate as Quatrefolic® and vitamin B12 as methylcobalamin and adenosylcobalamin&lt;/li&gt;&lt;li&gt;Minerals as Albion® chelates&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;Prenatal Essentials by &lt;strong&gt;Seeking Health&lt;/strong&gt; is a multivitamin and mineral formula for use before, during and after pregnancy. The daily portion is 3 capsules, taken with a meal.&lt;/p&gt;&lt;p&gt;Folate is provided as Quatrefolic® and calcium folinate, and vitamin B12 as methylcobalamin and adenosylcobalamin (MecobalActive®). Folate contributes to maternal tissue growth during pregnancy. The formula also provides 250 mg of choline, and choline contributes to normal lipid metabolism.&lt;/p&gt;&lt;p&gt;Calcium, magnesium, zinc, copper, manganese, selenium, chromium and molybdenum are included as Albion® chelates, together with iodine. Iodine contributes to normal cognitive function. Vitamin D3, vitamin K2, vitamin A, vitamin C and vitamin E complete the formula. Vitamin D and zinc contribute to the normal function of the immune system.&lt;/p&gt;&lt;p&gt;Prenatal Essentials also contains lutein and zeaxanthin from marigold, ginger extract (Ginfort®), inositol and S-acetyl-L-glutathione. It contains no iron, so iron can be added separately if needed.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Seeking Health&lt;/strong&gt; is a US supplement brand founded by Dr. Ben Lynch.&lt;/p&gt;&lt;p&gt;A varied and balanced diet and a healthy lifestyle are important.&lt;/p&gt;</description>
     <tags>low_vat_rate</tags>
     <price>34.32</price>
     <compare_at_price>37.05</compare_at_price>
     <available>true</available>
     <quantity>0</quantity>
     <handle>prenatal-essentials-60-capsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/Prenatal_20Essentials_20-_2060_20Capsules_20_20Seeking_20Health_01.webp?v=1764586647</image>
+    <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/PREN-ESS-CAP_1_Front.webp?v=1798500253</image>
     <variant_title>Default Title</variant_title>
     <option1>Default Title</option1>
     <option2/>
@@ -4298,17 +4179,17 @@
   <product>
     <sku>SH_161</sku>
     <barcode>810007521589</barcode>
-    <title>Histamine Nutrients (formely Histamine Block Plus) - 60 Capsules | Seeking Health</title>
+    <title>Histamine Nutrients (formerly Histamine Block Plus) - 60 Capsules | Seeking Health</title>
     <vendor>Seeking Health</vendor>
     <product_type/>
-    <description>&lt;p&gt;Histamine Nutrients can benefit those with histamine sensitivity, experiencing seasonal discomfort or reacting to high histamine foods.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Contains natural cofactors like riboflavin&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;More information about this product&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Unfortunately, due to legislation concerning supplements, we are not allowed to provide (complete) information about this product. For more information we refer you to a library of medicine&lt;/p&gt;</description>
+    <description>&lt;p&gt;&lt;strong&gt;Key benefits&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Vitamin B6 and riboflavin contribute to the reduction of tiredness and fatigue&lt;/li&gt;&lt;li&gt;Vitamin C and zinc contribute to the normal function of the immune system&lt;/li&gt;&lt;li&gt;B vitamins with magnesium, zinc and copper&lt;/li&gt;&lt;li&gt;With alpha-ketoglutaric acid, SAMe, S-acetyl-L-glutathione and DAO&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;Histamine Nutrients by &lt;strong&gt;Seeking Health&lt;/strong&gt;, formerly Histamine Block Plus, combines B vitamins, vitamin C, magnesium, zinc and copper with a blend of alpha-ketoglutaric acid, S-adenosyl-L-methionine (SAMe), S-acetyl-L-glutathione (Emothion®) and diamine oxidase (DAO) from protein extract from pig kidneys (DAO2™).&lt;/p&gt;&lt;p&gt;The B vitamins are included as thiamine hydrochloride, riboflavin 5'-phosphate, nicotinic acid, pyridoxal 5'-phosphate and calcium D-pantothenate, and magnesium is provided as Albion® magnesium dimalate. Vitamin B6 and riboflavin contribute to the reduction of tiredness and fatigue. Vitamin C and zinc contribute to the normal function of the immune system.&lt;/p&gt;&lt;p&gt;DAO is an enzyme that occurs naturally in the digestive tract. Each serving of 2 capsules provides a DAO activity of 15,000 HDU.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Seeking Health&lt;/strong&gt; is a US supplement brand founded by Dr. Ben Lynch.&lt;/p&gt;&lt;p&gt;A varied and balanced diet and a healthy lifestyle are important.&lt;/p&gt;</description>
     <tags>low_vat_rate</tags>
     <price>72.47</price>
     <compare_at_price/>
     <available>true</available>
     <quantity>0</quantity>
     <handle>histamine-block-plus-60-capsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/HISTA-P-CAP_FrontPanel_REV042125_600x600_b1c81151-ade2-4ece-aafe-e8bad6e626a4.webp?v=1781129799</image>
+    <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/HISTA-P-CAP_1_Front.webp?v=1798499921</image>
     <variant_title>Default Title</variant_title>
     <option1>Default Title</option1>
     <option2/>
@@ -11439,7 +11320,7 @@
     <tags>low_vat_rate</tags>
     <price>43.59</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>thiamega-high-dose-thiamine-complex-60-capsules-objective-nutrients</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/Thiamega_20transparent.webp?v=1769728898</image>
@@ -12644,7 +12525,7 @@
     <tags>low_vat_rate</tags>
     <price>44.68</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>immune-rmor-90-capsules-vervita</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/1024x1024AllProductImages_16_5000x_bc851945-9706-4cb1-a004-8891363d8e17.webp?v=1764586097</image>
@@ -13943,7 +13824,7 @@
     <tags>all_products_tag, body_bio, low_vat_rate</tags>
     <price>107.90</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <quantity>0</quantity>
     <handle>bodybio-pc-softgels-phosphatidylcholine-100-softgels-body-bio</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/Reishi_20extract_20-_20100_20ml_20_20Foodsporen_20_281_29.webp?v=1764586809</image>
@@ -16391,7 +16272,7 @@
     <tags>low_vat_rate</tags>
     <price>39.23</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>methylation-support-60-capsules-amy-myers-md</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/Methylation_20Support_20-_2060_20Capsules_20_20Amy_20Myers_20MD_01.webp?v=1764586525</image>
@@ -16545,7 +16426,7 @@
     <tags>low_vat_rate</tags>
     <price>55.58</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>biofilm-disruptor-60-capsules-amy-myers-md</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/Biofilm_20Disruptor_20-_2060_20Capsules_20Amy_20Myers_20MD_01.webp?v=1764585921</image>
@@ -22188,7 +22069,7 @@
     <tags>low_vat_rate</tags>
     <price>67.57</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>dfh-complete-multi-iron-copper-free-120-capsules-designs-for-health</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/DFH_26-DFH-Complete-Multi_soz0gw.png?v=1775254868</image>
@@ -24526,6 +24407,46 @@
     <option1>Default Title</option1>
     <option2/>
     <weight>281.0</weight>
+    <weight_unit>GRAMS</weight_unit>
+  </product>
+  <product>
+    <sku>BCARE_024</sku>
+    <barcode>5033290006396</barcode>
+    <title>Magnesium Glycinate Gummies - 30 Gummies | BioCare</title>
+    <vendor>BioCare</vendor>
+    <product_type/>
+    <description>&lt;p&gt;&lt;strong&gt;Key benefits&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Magnesium contributes to normal functioning of the nervous system&lt;/li&gt;&lt;li&gt;Magnesium contributes to normal psychological function&lt;/li&gt;&lt;li&gt;Magnesium contributes to the reduction of tiredness and fatigue&lt;/li&gt;&lt;li&gt;70 mg magnesium as magnesium bisglycinate per gummy&lt;/li&gt;&lt;li&gt;Suitable from 3 years, vegetarian and vegan&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;Magnesium Glycinate Gummies from &lt;strong&gt;BioCare&lt;/strong&gt; are strawberry-flavoured gummies for the whole family, suitable from 3 years. Each gummy provides 614 mg of magnesium glycinate, delivering 70 mg of magnesium bound to the amino acid glycine.&lt;/p&gt;&lt;p&gt;Children aged 3 to 8 take 1 gummy a day, from age 9 it is 2 gummies, and adults take 3 gummies (210 mg magnesium). Magnesium contributes to normal functioning of the nervous system and to normal psychological function, and to the reduction of tiredness and fatigue.&lt;/p&gt;&lt;p&gt;The gummies are sweetened with sweeteners instead of sugar and are suitable for vegetarians and vegans.&lt;/p&gt;&lt;p&gt;A varied and balanced diet and a healthy lifestyle are important.&lt;/p&gt;</description>
+    <tags>all_products_tag</tags>
+    <price>0.00</price>
+    <compare_at_price/>
+    <available>false</available>
+    <quantity>0</quantity>
+    <handle>magnesium-glycinate-gummies-30-gummies-biocare</handle>
+    <image/>
+    <variant_title>Default Title</variant_title>
+    <option1>Default Title</option1>
+    <option2/>
+    <weight>363.0</weight>
+    <weight_unit>GRAMS</weight_unit>
+  </product>
+  <product>
+    <sku>HG_08</sku>
+    <barcode>860007205859</barcode>
+    <title>HistaHarmony DAO Enzyme - 60 Tablets | Healthy Gut</title>
+    <vendor>Healthy Gut</vendor>
+    <product_type/>
+    <description>&lt;p&gt;&lt;strong&gt;Key benefits&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Diamine oxidase (DAO) enzyme from protein extract from pig kidneys&lt;/li&gt;&lt;li&gt;30,000 HDU DAO activity per tablet&lt;/li&gt;&lt;li&gt;Delayed-release, enteric-coated tablet&lt;/li&gt;&lt;li&gt;Individually blister-packed&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;HistaHarmony™ DAO Enzyme by &lt;strong&gt;Healthy Gut&lt;/strong&gt; contains diamine oxidase (DAO), an enzyme that occurs naturally in the digestive tract. Each tablet provides 4.2 mg of protein extract from pig kidneys (ProDAOX™) with a DAO activity of 30,000 HDU.&lt;/p&gt;&lt;p&gt;The tablets have a delayed-release, enteric coating, so the enzyme is released in the small intestine. Each tablet is individually blister-packed to protect the enzyme. Take 1 tablet 20 minutes before a meal, up to 3 tablets a day.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Healthy Gut&lt;/strong&gt; is a US supplement brand that focuses on digestive health products.&lt;/p&gt;</description>
+    <tags>all_products_tag</tags>
+    <price>0.00</price>
+    <compare_at_price/>
+    <available>false</available>
+    <quantity>0</quantity>
+    <handle>histaharmony-dao-enzyme-60-tablets-healthy-gut</handle>
+    <image/>
+    <variant_title>Default Title</variant_title>
+    <option1>Default Title</option1>
+    <option2/>
+    <weight>23.0</weight>
     <weight_unit>GRAMS</weight_unit>
   </product>
 </products>
