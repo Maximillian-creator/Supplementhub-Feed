@@ -1938,7 +1938,7 @@
     <tags>low_vat_rate</tags>
     <price>46.86</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>digestive-enzymes-ultra-90-capsules</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/PUR_0006-Digestive-Enzymes-Ultra_ebe7b4f1-5011-4ecf-951b-7cfcd4aa6fef.jpg?v=1764586316</image>
@@ -3443,7 +3443,7 @@
     <tags>low_vat_rate</tags>
     <price>21.60</price>
     <compare_at_price>26.15</compare_at_price>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>optimal-iron-plus-cofactors-90-capsules</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/IRON-COF-CAP_yf4cgt.webp?v=1797377065</image>
@@ -3531,7 +3531,7 @@
     <tags>low_vat_rate</tags>
     <price>58.85</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <quantity>0</quantity>
     <handle>prenatal-essentials-chewable-60-tablets</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/PREN-ES-TAB_R_medium_20_281_29.jpg?v=1764586057</image>
@@ -5276,7 +5276,7 @@
     <tags>low_vat_rate</tags>
     <price>44.68</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>r-form-lipoic-acid-100mg-60-capsules</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/VTL_93_ae46e0dc-2fd7-41d1-a1d3-1fdef0873f08.png?v=1764586646</image>
@@ -10255,7 +10255,7 @@
     <tags>low_vat_rate</tags>
     <price>64.30</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>dim-ultra-60-capsules</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/PUR_0098-DIM-Ultra.jpg?v=1764586855</image>
@@ -11229,7 +11229,7 @@
     <tags>low_vat_rate</tags>
     <price>51.22</price>
     <compare_at_price>56.67</compare_at_price>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>dopamine-nutrients-60-capsules-seeking-health</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/DOPA-NUT-CAPS_1_Front_R_medium_750d5aa4-4939-4f35-ab2a-3621786e0c31.webp?v=1764586369</image>
@@ -13995,7 +13995,7 @@
     <tags>all_products_tag, low_vat_rate</tags>
     <price>63.21</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>vascanox-hp-60-capsules-calroy-health-sciences</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/CURRENT_20Vascanox-HP-bottle-front_cd677110-1c69-4986-bc4d-b9ef742fbb8a.jpg?v=1764586439</image>
@@ -14048,17 +14048,11 @@
   </product>
   <product>
     <sku>VTL_100</sku>
-    <barcode>693465437216</barcode>
+    <barcode>9506000058504</barcode>
     <title>Hyperbiotics Pro-15® Pre &amp; Probiotic – 60 Tablets | Vital Nutrients</title>
     <vendor>Vital Nutrients</vendor>
     <product_type/>
-    <description>&lt;p&gt;&lt;strong&gt;Key benefits&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;15 strains of live bacteria cultures from the Lactobacillus, Bifidobacterium and Streptococcus genera&lt;/li&gt;
-&lt;li&gt;Combined with fructooligosaccharides (FOS)&lt;/li&gt;
-&lt;li&gt;Small time-release pearl tablet, one per day&lt;/li&gt;
-&lt;li&gt;Shelf-stable, no refrigeration required&lt;/li&gt;
-&lt;li&gt;Suitable for vegans&lt;/li&gt;
-&lt;/ul&gt;&lt;p&gt;&lt;strong&gt;Vital Nutrients&lt;/strong&gt; Hyperbiotics Pro-15® Pre + Probiotic combines 15 strains of live bacteria cultures with fructooligosaccharides (FOS) in a small, easy-to-swallow pearl tablet.&lt;/p&gt;&lt;p&gt;The blend contains 9 Lactobacillus strains, 5 Bifidobacterium strains and 1 Streptococcus strain. Each pearl tablet is made with BIO-tract®, a proprietary time-release format, and provides a minimum of 1.5 billion CFU at the end of shelf life.&lt;/p&gt;&lt;p&gt;The pearl tablets are shelf-stable and are taken once a day.&lt;/p&gt;</description>
+    <description>&lt;p&gt;&lt;strong&gt;Key benefits&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;15 strains of live bacteria cultures from the Lactobacillus, Bifidobacterium and Streptococcus genera&lt;/li&gt;&lt;li&gt;Combined with fructooligosaccharides (FOS)&lt;/li&gt;&lt;li&gt;Small time-release pearl tablet, one per day&lt;/li&gt;&lt;li&gt;Shelf-stable, no refrigeration required&lt;/li&gt;&lt;li&gt;Suitable for vegans&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;strong&gt;Vital Nutrients&lt;/strong&gt; Hyperbiotics Pro-15® Pre + Probiotic combines 15 strains of live bacteria cultures with fructooligosaccharides (FOS) in a small, easy-to-swallow pearl tablet.&lt;/p&gt;&lt;p&gt;The blend contains 9 Lactobacillus strains, 5 Bifidobacterium strains and 1 Streptococcus strain. Each pearl tablet is made with BIO-tract®, a proprietary time-release format, and provides a minimum of 1.5 billion CFU at the end of shelf life.&lt;/p&gt;&lt;p&gt;The pearl tablets are shelf-stable and are taken once a day.&lt;/p&gt;</description>
     <tags/>
     <price>34.01</price>
     <compare_at_price/>
@@ -14598,7 +14592,7 @@
     <tags>low_vat_rate</tags>
     <price>82.28</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>ultimate-omega-2x-with-vitamin-2150mg-lemon-flavour-60-softgels</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/Ultimate_20Omega_202X_202150mg_20_28Lemon_20Flavour_29_20-_2060_20Softgels_20_20Nordic_20Naturals_01.webp?v=1764585714</image>
@@ -15545,7 +15539,7 @@
     <tags>low_vat_rate</tags>
     <price>19.70</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>pregnenolone-10mg-60-capsules-vital-nutrients</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/VN_AmazonSlides_VNPRG.REV01_NEWLOOK_20_281_29.jpg?v=1764586729</image>
@@ -16852,7 +16846,7 @@
     <tags>low_vat_rate</tags>
     <price>49.04</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>ultimate-omega-d3-1280mg-omega-3-plus-1000iu-d3-lemon-60-softgels-nordic-naturals</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/nn-0241_front_neu__1__16159_1000x1000_jpg.jpg?v=1764586431</image>
@@ -19154,7 +19148,7 @@
     <tags>low_vat_rate</tags>
     <price>56.51</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>dao-enzyme-formerly-histamine-digest™-30-capsules-seeking-health</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/HIST-DIG-CAP_1_White.webp?v=1776118746</image>
@@ -23013,7 +23007,7 @@
     <tags>all_products_tag, low_vat_rate</tags>
     <price>46.36</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>kids-optimal-focus-60-chewable-tablets-seeking-health</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/KIDS-OP-FOC-TAB_1_Front_5eeae434-6084-4e84-983f-6e984f8d255a.webp?v=1781216421</image>
@@ -23533,7 +23527,7 @@
     <tags>all_products_tag, low_vat_rate</tags>
     <price>110.82</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>ubiquinol-pqq-complex-60-softgel-puro-omega</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/UbiquinolPQQComplex60softgelPuroOmega_01.webp?v=1790029627</image>
