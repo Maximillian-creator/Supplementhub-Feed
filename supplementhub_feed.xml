@@ -24341,7 +24341,7 @@
     <tags>all_products_tag, low_vat_rate</tags>
     <price>0.00</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <quantity>0</quantity>
     <handle>daily-electrolytes-cucumber-mint-180g</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/DailyElectrolytesCucumberMint180gNoordCode_01.webp?v=1797376694</image>
@@ -24367,7 +24367,7 @@
     <tags>all_products_tag, low_vat_rate</tags>
     <price>0.00</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <quantity>0</quantity>
     <handle>daily-electrolytes-passionfruit-papaya-180g</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/DailyElectrolytesPassionfruitPapaya180gNoordCode_01.webp?v=1797376931</image>
@@ -24393,7 +24393,7 @@
     <tags>all_products_tag, low_vat_rate</tags>
     <price>0.00</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <quantity>0</quantity>
     <handle>ultimate-eaa-formula-blackcurrant-raspberry-210g</handle>
     <image>https://cdn.shopify.com/s/files/1/0589/9078/8776/files/UltimateEAAFormulaBlackcurrantRaspberry210gNoordCode_01.webp?v=1797376966</image>
